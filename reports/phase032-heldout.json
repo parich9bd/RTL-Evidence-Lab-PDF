@@ -1,0 +1,4174 @@
+{
+  "totals": {
+    "frozen": {
+      "expected": 96,
+      "emitted": 114,
+      "assigned": 37,
+      "abstained": 77,
+      "characters": 576,
+      "edits": 267,
+      "numeric_exact": 54,
+      "header_correct": 29,
+      "pairs": 18,
+      "seconds": 1.2394613320011558,
+      "extra": 18
+    },
+    "repaired": {
+      "expected": 96,
+      "emitted": 114,
+      "assigned": 37,
+      "abstained": 77,
+      "characters": 576,
+      "edits": 267,
+      "numeric_exact": 54,
+      "header_correct": 29,
+      "pairs": 18,
+      "seconds": 1.2149549989999286,
+      "extra": 18
+    }
+  },
+  "runs": [
+    {
+      "file": "cedar-1.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 13,
+        "numeric_exact": 5,
+        "header_correct": 8,
+        "pairs": 5,
+        "seconds": 0.1195817090001583
+      },
+      "failures": [
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              71.22302158273381,
+              264.6,
+              81.65467625899281
+            ],
+            "text": "ooPoo)",
+            "header": "Count",
+            "confidence": 60.656364,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              111.15107913669065,
+              416.16,
+              121.58273381294964
+            ],
+            "text": "ooWolP",
+            "header": "شماره",
+            "confidence": 13.387117,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              151.0791366906475,
+              265.68,
+              161.5107913669065
+            ],
+            "text": "۰۳۰۲۱",
+            "header": "Count",
+            "confidence": 52.093559,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "cedar-1.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 13,
+        "numeric_exact": 5,
+        "header_correct": 8,
+        "pairs": 5,
+        "seconds": 0.09950754100009362
+      },
+      "failures": [
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              71.22302158273381,
+              264.6,
+              81.65467625899281
+            ],
+            "text": "ooPoo)",
+            "header": "Count",
+            "confidence": 60.656364,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              111.15107913669065,
+              416.16,
+              121.58273381294964
+            ],
+            "text": "ooWolP",
+            "header": "شماره",
+            "confidence": 13.387117,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              151.0791366906475,
+              265.68,
+              161.5107913669065
+            ],
+            "text": "۰۳۰۲۱",
+            "header": "Count",
+            "confidence": 52.093559,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "cedar-2.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 10,
+        "assigned": 0,
+        "abstained": 10,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 4,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 2,
+        "seconds": 0.0997155830000338
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              71.22302158273381,
+              415.44,
+              81.65467625899281
+            ],
+            "text": "«۳۱9۲",
+            "header": null,
+            "confidence": 23.695002,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003101"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              70.14388489208633,
+              272.52,
+              81.65467625899281
+            ],
+            "text": "003101",
+            "header": null,
+            "confidence": 96.046539,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              52.92,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              57.24,
+              71.22302158273381,
+              73.8,
+              81.65467625899281
+            ],
+            "text": "joo",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "003112"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              109.71223021582733,
+              425.52,
+              121.58273381294964
+            ],
+            "text": "003112",
+            "header": null,
+            "confidence": 96.521255,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "003110"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              109.71223021582733,
+              85.32,
+              121.58273381294964
+            ],
+            "text": "003110",
+            "header": null,
+            "confidence": 95.87719,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              151.0791366906475,
+              416.88,
+              161.5107913669065
+            ],
+            "text": "۳۲",
+            "header": null,
+            "confidence": 56.701736,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003121"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              149.64028776978418,
+              272.52,
+              161.5107913669065
+            ],
+            "text": "003121",
+            "header": null,
+            "confidence": 96.128769,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              52.92,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 36.249157,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              59.76,
+              151.0791366906475,
+              75.24,
+              161.5107913669065
+            ],
+            "text": "Po",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "cedar-2.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 10,
+        "assigned": 0,
+        "abstained": 10,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 4,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 2,
+        "seconds": 0.1000850000000355
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              71.22302158273381,
+              415.44,
+              81.65467625899281
+            ],
+            "text": "«۳۱9۲",
+            "header": null,
+            "confidence": 23.695002,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003101"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              70.14388489208633,
+              272.52,
+              81.65467625899281
+            ],
+            "text": "003101",
+            "header": null,
+            "confidence": 96.046539,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              52.92,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              57.24,
+              71.22302158273381,
+              73.8,
+              81.65467625899281
+            ],
+            "text": "joo",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "003112"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              109.71223021582733,
+              425.52,
+              121.58273381294964
+            ],
+            "text": "003112",
+            "header": null,
+            "confidence": 96.521255,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "003110"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              109.71223021582733,
+              85.32,
+              121.58273381294964
+            ],
+            "text": "003110",
+            "header": null,
+            "confidence": 95.87719,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              151.0791366906475,
+              416.88,
+              161.5107913669065
+            ],
+            "text": "۳۲",
+            "header": null,
+            "confidence": 56.701736,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003121"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              149.64028776978418,
+              272.52,
+              161.5107913669065
+            ],
+            "text": "003121",
+            "header": null,
+            "confidence": 96.128769,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              52.92,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 36.249157,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              59.76,
+              151.0791366906475,
+              75.24,
+              161.5107913669065
+            ],
+            "text": "Po",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "cedar-3.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 11,
+        "assigned": 0,
+        "abstained": 11,
+        "characters": 48,
+        "edits": 27,
+        "numeric_exact": 5,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 3,
+        "seconds": 0.10119679099989298
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "003202"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              69.7841726618705,
+              424.44,
+              81.65467625899281
+            ],
+            "text": "003202",
+            "header": null,
+            "confidence": 96.756676,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              71.22302158273381,
+              243.72,
+              81.65467625899281
+            ],
+            "text": "cof",
+            "header": null,
+            "confidence": 46.288296,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              247.68,
+              71.22302158273381,
+              266.04,
+              81.65467625899281
+            ],
+            "text": "Po)",
+            "header": null,
+            "confidence": 46.288296,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "003200"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              69.7841726618705,
+              84.24,
+              81.65467625899281
+            ],
+            "text": "003200",
+            "header": null,
+            "confidence": 96.878708,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003211"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              109.71223021582733,
+              272.16,
+              121.58273381294964
+            ],
+            "text": "003211",
+            "header": null,
+            "confidence": 96.636635,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              53.64,
+              121.58273381294964
+            ],
+            "text": "cof",
+            "header": null,
+            "confidence": 47.838417,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              57.6,
+              111.15107913669065,
+              75.6,
+              121.58273381294964
+            ],
+            "text": "Plo",
+            "header": null,
+            "confidence": 47.838417,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "003222"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              150.0,
+              424.44,
+              161.8705035971223
+            ],
+            "text": "003222",
+            "header": null,
+            "confidence": 96.852531,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              151.0791366906475,
+              243.0,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 15.703268,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              248.04,
+              151.0791366906475,
+              267.12,
+              161.8705035971223
+            ],
+            "text": "PP)",
+            "header": null,
+            "confidence": 15.703268,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "003220"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              150.0,
+              84.24,
+              161.8705035971223
+            ],
+            "text": "003220",
+            "header": null,
+            "confidence": 96.715973,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "cedar-3.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 11,
+        "assigned": 0,
+        "abstained": 11,
+        "characters": 48,
+        "edits": 27,
+        "numeric_exact": 5,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 3,
+        "seconds": 0.10158516699993925
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "003202"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              69.7841726618705,
+              424.44,
+              81.65467625899281
+            ],
+            "text": "003202",
+            "header": null,
+            "confidence": 96.756676,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              71.22302158273381,
+              243.72,
+              81.65467625899281
+            ],
+            "text": "cof",
+            "header": null,
+            "confidence": 46.288296,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              247.68,
+              71.22302158273381,
+              266.04,
+              81.65467625899281
+            ],
+            "text": "Po)",
+            "header": null,
+            "confidence": 46.288296,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "003200"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              69.7841726618705,
+              84.24,
+              81.65467625899281
+            ],
+            "text": "003200",
+            "header": null,
+            "confidence": 96.878708,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003211"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              109.71223021582733,
+              272.16,
+              121.58273381294964
+            ],
+            "text": "003211",
+            "header": null,
+            "confidence": 96.636635,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              53.64,
+              121.58273381294964
+            ],
+            "text": "cof",
+            "header": null,
+            "confidence": 47.838417,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              57.6,
+              111.15107913669065,
+              75.6,
+              121.58273381294964
+            ],
+            "text": "Plo",
+            "header": null,
+            "confidence": 47.838417,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "003222"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              150.0,
+              424.44,
+              161.8705035971223
+            ],
+            "text": "003222",
+            "header": null,
+            "confidence": 96.852531,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              151.0791366906475,
+              243.0,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 15.703268,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              248.04,
+              151.0791366906475,
+              267.12,
+              161.8705035971223
+            ],
+            "text": "PP)",
+            "header": null,
+            "confidence": 15.703268,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "003220"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              150.0,
+              84.24,
+              161.8705035971223
+            ],
+            "text": "003220",
+            "header": null,
+            "confidence": 96.715973,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "cedar-4.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 10,
+        "assigned": 0,
+        "abstained": 10,
+        "characters": 48,
+        "edits": 28,
+        "numeric_exact": 3,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 2,
+        "seconds": 0.10903666600006545
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              71.22302158273381,
+              393.84,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 35.309891,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              398.52,
+              71.22302158273381,
+              421.56,
+              81.65467625899281
+            ],
+            "text": "PoP",
+            "header": null,
+            "confidence": 35.309891,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              69.7841726618705,
+              272.88,
+              82.01438848920863
+            ],
+            "text": "003301",
+            "header": null,
+            "confidence": 96.699806,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              54.0,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              58.32,
+              71.22302158273381,
+              79.56,
+              81.65467625899281
+            ],
+            "text": "Poo",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "003312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              109.71223021582733,
+              425.52,
+              121.58273381294964
+            ],
+            "text": "003312",
+            "header": null,
+            "confidence": 96.607025,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              111.15107913669065,
+              264.96,
+              121.58273381294964
+            ],
+            "text": "۰۳۳۱۱",
+            "header": null,
+            "confidence": 59.188164,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              151.0791366906475,
+              423.0,
+              161.5107913669065
+            ],
+            "text": "«۳۳۳۲",
+            "header": null,
+            "confidence": 17.423363,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              149.64028776978418,
+              272.88,
+              161.5107913669065
+            ],
+            "text": "003321",
+            "header": null,
+            "confidence": 96.779343,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              81.36,
+              161.5107913669065
+            ],
+            "text": "ooo",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "cedar-4.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 10,
+        "assigned": 0,
+        "abstained": 10,
+        "characters": 48,
+        "edits": 28,
+        "numeric_exact": 3,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 2,
+        "seconds": 0.10644249999950262
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              71.22302158273381,
+              393.84,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 35.309891,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              398.52,
+              71.22302158273381,
+              421.56,
+              81.65467625899281
+            ],
+            "text": "PoP",
+            "header": null,
+            "confidence": 35.309891,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              69.7841726618705,
+              272.88,
+              82.01438848920863
+            ],
+            "text": "003301",
+            "header": null,
+            "confidence": 96.699806,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              54.0,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              58.32,
+              71.22302158273381,
+              79.56,
+              81.65467625899281
+            ],
+            "text": "Poo",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "003312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              109.71223021582733,
+              425.52,
+              121.58273381294964
+            ],
+            "text": "003312",
+            "header": null,
+            "confidence": 96.607025,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۰۳۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              223.2,
+              111.15107913669065,
+              264.96,
+              121.58273381294964
+            ],
+            "text": "۰۳۳۱۱",
+            "header": null,
+            "confidence": 59.188164,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۳۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              151.0791366906475,
+              423.0,
+              161.5107913669065
+            ],
+            "text": "«۳۳۳۲",
+            "header": null,
+            "confidence": 17.423363,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "003321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              222.84,
+              149.64028776978418,
+              272.88,
+              161.5107913669065
+            ],
+            "text": "003321",
+            "header": null,
+            "confidence": 96.779343,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              81.36,
+              161.5107913669065
+            ],
+            "text": "ooo",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "lunar-1.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 10,
+        "numeric_exact": 6,
+        "header_correct": 5,
+        "pairs": 4,
+        "seconds": 0.09979554200072016
+      },
+      "failures": [
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.56,
+              71.22302158273381,
+              218.52,
+              81.65467625899281
+            ],
+            "text": "۴۰",
+            "header": "عیمت",
+            "confidence": 63.115295,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              111.15107913669065,
+              424.8,
+              121.58273381294964
+            ],
+            "text": "cofolP",
+            "header": "تعداد",
+            "confidence": 11.056156,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004011"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              110.07194244604317,
+              227.16,
+              121.58273381294964
+            ],
+            "text": "004011",
+            "header": "عیمت",
+            "confidence": 96.605965,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.56,
+              151.0791366906475,
+              219.6,
+              161.5107913669065
+            ],
+            "text": "۰۰۴۰۲۱",
+            "header": "عیمت",
+            "confidence": 66.457138,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "lunar-1.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 10,
+        "numeric_exact": 6,
+        "header_correct": 5,
+        "pairs": 4,
+        "seconds": 0.09870629099987127
+      },
+      "failures": [
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.56,
+              71.22302158273381,
+              218.52,
+              81.65467625899281
+            ],
+            "text": "۴۰",
+            "header": "عیمت",
+            "confidence": 63.115295,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              111.15107913669065,
+              424.8,
+              121.58273381294964
+            ],
+            "text": "cofolP",
+            "header": "تعداد",
+            "confidence": 11.056156,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004011"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              110.07194244604317,
+              227.16,
+              121.58273381294964
+            ],
+            "text": "004011",
+            "header": "عیمت",
+            "confidence": 96.605965,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.56,
+              151.0791366906475,
+              219.6,
+              161.5107913669065
+            ],
+            "text": "۰۰۴۰۲۱",
+            "header": "عیمت",
+            "confidence": 66.457138,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "lunar-2.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 12,
+        "assigned": 0,
+        "abstained": 12,
+        "characters": 48,
+        "edits": 36,
+        "numeric_exact": 4,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 4,
+        "seconds": 0.09915154100053769
+      },
+      "failures": [
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              71.22302158273381,
+              401.4,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              405.72,
+              71.22302158273381,
+              423.72,
+              81.65467625899281
+            ],
+            "text": "lop",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004101"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              70.14388489208633,
+              227.52,
+              81.65467625899281
+            ],
+            "text": "004101",
+            "header": null,
+            "confidence": 96.3489,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              69.7841726618705,
+              50.4,
+              83.81294964028777
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 11.419792,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              55.08,
+              71.22302158273381,
+              72.0,
+              81.65467625899281
+            ],
+            "text": "loo",
+            "header": null,
+            "confidence": 11.419792,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "004112"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              109.71223021582733,
+              435.24,
+              121.58273381294964
+            ],
+            "text": "004112",
+            "header": null,
+            "confidence": 96.412186,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "004110"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              109.71223021582733,
+              85.32,
+              121.58273381294964
+            ],
+            "text": "004110",
+            "header": null,
+            "confidence": 96.658821,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              150.71942446043167,
+              402.48,
+              161.5107913669065
+            ],
+            "text": "ooF",
+            "header": null,
+            "confidence": 74.496346,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              406.44,
+              151.0791366906475,
+              425.16,
+              161.5107913669065
+            ],
+            "text": "IPP",
+            "header": null,
+            "confidence": 46.739708,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004121"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              149.64028776978418,
+              227.52,
+              161.5107913669065
+            ],
+            "text": "004121",
+            "header": null,
+            "confidence": 96.181938,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              51.48,
+              161.5107913669065
+            ],
+            "text": "col",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              55.8,
+              151.0791366906475,
+              73.8,
+              161.5107913669065
+            ],
+            "text": "|Po",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "lunar-2.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 12,
+        "assigned": 0,
+        "abstained": 12,
+        "characters": 48,
+        "edits": 36,
+        "numeric_exact": 4,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 4,
+        "seconds": 0.09722020800018072
+      },
+      "failures": [
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              71.22302158273381,
+              401.4,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              405.72,
+              71.22302158273381,
+              423.72,
+              81.65467625899281
+            ],
+            "text": "lop",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004101"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              70.14388489208633,
+              227.52,
+              81.65467625899281
+            ],
+            "text": "004101",
+            "header": null,
+            "confidence": 96.3489,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              69.7841726618705,
+              50.4,
+              83.81294964028777
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 11.419792,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              55.08,
+              71.22302158273381,
+              72.0,
+              81.65467625899281
+            ],
+            "text": "loo",
+            "header": null,
+            "confidence": 11.419792,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "004112"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              109.71223021582733,
+              435.24,
+              121.58273381294964
+            ],
+            "text": "004112",
+            "header": null,
+            "confidence": 96.412186,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "004110"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              109.71223021582733,
+              85.32,
+              121.58273381294964
+            ],
+            "text": "004110",
+            "header": null,
+            "confidence": 96.658821,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              150.71942446043167,
+              402.48,
+              161.5107913669065
+            ],
+            "text": "ooF",
+            "header": null,
+            "confidence": 74.496346,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              406.44,
+              151.0791366906475,
+              425.16,
+              161.5107913669065
+            ],
+            "text": "IPP",
+            "header": null,
+            "confidence": 46.739708,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004121"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              149.64028776978418,
+              227.52,
+              161.5107913669065
+            ],
+            "text": "004121",
+            "header": null,
+            "confidence": 96.181938,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              51.48,
+              161.5107913669065
+            ],
+            "text": "col",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              55.8,
+              151.0791366906475,
+              73.8,
+              161.5107913669065
+            ],
+            "text": "|Po",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "lunar-3.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 10,
+        "assigned": 0,
+        "abstained": 10,
+        "characters": 48,
+        "edits": 18,
+        "numeric_exact": 6,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 2,
+        "seconds": 0.10081762499976321
+      },
+      "failures": [
+        {
+          "expected": [
+            "تعداد",
+            "004202"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              69.7841726618705,
+              434.52,
+              81.65467625899281
+            ],
+            "text": "004202",
+            "header": null,
+            "confidence": 96.235329,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.2,
+              71.22302158273381,
+              197.64,
+              81.65467625899281
+            ],
+            "text": "cof",
+            "header": null,
+            "confidence": 68.381844,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              202.32,
+              71.22302158273381,
+              219.96,
+              81.65467625899281
+            ],
+            "text": "Po)",
+            "header": null,
+            "confidence": 60.554371,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "004200"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              69.7841726618705,
+              84.24,
+              81.65467625899281
+            ],
+            "text": "004200",
+            "header": null,
+            "confidence": 96.621521,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004211"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              109.71223021582733,
+              227.16,
+              121.58273381294964
+            ],
+            "text": "004211",
+            "header": null,
+            "confidence": 96.443924,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              52.56,
+              121.58273381294964
+            ],
+            "text": "cof",
+            "header": null,
+            "confidence": 59.015598,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              57.24,
+              111.15107913669065,
+              74.52,
+              121.58273381294964
+            ],
+            "text": "Plo",
+            "header": null,
+            "confidence": 68.204216,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "004222"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              150.0,
+              434.52,
+              161.8705035971223
+            ],
+            "text": "004222",
+            "header": null,
+            "confidence": 96.583992,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.2,
+              151.0791366906475,
+              221.04,
+              161.8705035971223
+            ],
+            "text": "۰۰۴۲۲۱",
+            "header": null,
+            "confidence": 70.171234,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "004220"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              150.0,
+              84.24,
+              161.8705035971223
+            ],
+            "text": "004220",
+            "header": null,
+            "confidence": 96.462677,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "lunar-3.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 10,
+        "assigned": 0,
+        "abstained": 10,
+        "characters": 48,
+        "edits": 18,
+        "numeric_exact": 6,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 2,
+        "seconds": 0.102563000000373
+      },
+      "failures": [
+        {
+          "expected": [
+            "تعداد",
+            "004202"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              69.7841726618705,
+              434.52,
+              81.65467625899281
+            ],
+            "text": "004202",
+            "header": null,
+            "confidence": 96.235329,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.2,
+              71.22302158273381,
+              197.64,
+              81.65467625899281
+            ],
+            "text": "cof",
+            "header": null,
+            "confidence": 68.381844,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              202.32,
+              71.22302158273381,
+              219.96,
+              81.65467625899281
+            ],
+            "text": "Po)",
+            "header": null,
+            "confidence": 60.554371,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "004200"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              69.7841726618705,
+              84.24,
+              81.65467625899281
+            ],
+            "text": "004200",
+            "header": null,
+            "confidence": 96.621521,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004211"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              109.71223021582733,
+              227.16,
+              121.58273381294964
+            ],
+            "text": "004211",
+            "header": null,
+            "confidence": 96.443924,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              52.56,
+              121.58273381294964
+            ],
+            "text": "cof",
+            "header": null,
+            "confidence": 59.015598,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              57.24,
+              111.15107913669065,
+              74.52,
+              121.58273381294964
+            ],
+            "text": "Plo",
+            "header": null,
+            "confidence": 68.204216,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "004222"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              150.0,
+              434.52,
+              161.8705035971223
+            ],
+            "text": "004222",
+            "header": null,
+            "confidence": 96.583992,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.2,
+              151.0791366906475,
+              221.04,
+              161.8705035971223
+            ],
+            "text": "۰۰۴۲۲۱",
+            "header": null,
+            "confidence": 70.171234,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "004220"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              150.0,
+              84.24,
+              161.8705035971223
+            ],
+            "text": "004220",
+            "header": null,
+            "confidence": 96.462677,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "lunar-4.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 12,
+        "assigned": 0,
+        "abstained": 12,
+        "characters": 48,
+        "edits": 35,
+        "numeric_exact": 4,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 4,
+        "seconds": 0.10239254200041614
+      },
+      "failures": [
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              70.86330935251799,
+              404.28,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 53.034592,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              407.88,
+              71.22302158273381,
+              429.84,
+              81.65467625899281
+            ],
+            "text": "PoP",
+            "header": null,
+            "confidence": 53.034592,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              69.7841726618705,
+              227.88,
+              81.65467625899281
+            ],
+            "text": "004301",
+            "header": null,
+            "confidence": 96.667259,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              70.86330935251799,
+              53.64,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 38.693943,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              57.96,
+              71.22302158273381,
+              78.12,
+              81.65467625899281
+            ],
+            "text": "Poo",
+            "header": null,
+            "confidence": 38.693943,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "004312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              109.71223021582733,
+              435.24,
+              121.58273381294964
+            ],
+            "text": "004312",
+            "header": null,
+            "confidence": 96.146729,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.2,
+              110.79136690647482,
+              218.52,
+              121.58273381294964
+            ],
+            "text": "۰۰۴۳۱۱",
+            "header": null,
+            "confidence": 72.693321,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              150.71942446043167,
+              404.28,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 72.150879,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              409.32,
+              151.0791366906475,
+              431.28,
+              161.5107913669065
+            ],
+            "text": "PPP",
+            "header": null,
+            "confidence": 57.728008,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              149.64028776978418,
+              227.88,
+              161.5107913669065
+            ],
+            "text": "004321",
+            "header": null,
+            "confidence": 96.749992,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              150.71942446043167,
+              54.36,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 50.282093,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              61.92,
+              151.0791366906475,
+              79.56,
+              161.5107913669065
+            ],
+            "text": "Po",
+            "header": null,
+            "confidence": 21.842089,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "lunar-4.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 12,
+        "assigned": 0,
+        "abstained": 12,
+        "characters": 48,
+        "edits": 35,
+        "numeric_exact": 4,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 4,
+        "seconds": 0.103165333999641
+      },
+      "failures": [
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              70.86330935251799,
+              404.28,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 53.034592,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              407.88,
+              71.22302158273381,
+              429.84,
+              81.65467625899281
+            ],
+            "text": "PoP",
+            "header": null,
+            "confidence": 53.034592,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              69.7841726618705,
+              227.88,
+              81.65467625899281
+            ],
+            "text": "004301",
+            "header": null,
+            "confidence": 96.667259,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              70.86330935251799,
+              53.64,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 38.693943,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              57.96,
+              71.22302158273381,
+              78.12,
+              81.65467625899281
+            ],
+            "text": "Poo",
+            "header": null,
+            "confidence": 38.693943,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "004312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              109.71223021582733,
+              435.24,
+              121.58273381294964
+            ],
+            "text": "004312",
+            "header": null,
+            "confidence": 96.146729,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۴۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              178.2,
+              110.79136690647482,
+              218.52,
+              121.58273381294964
+            ],
+            "text": "۰۰۴۳۱۱",
+            "header": null,
+            "confidence": 72.693321,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۴۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              150.71942446043167,
+              404.28,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 72.150879,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              409.32,
+              151.0791366906475,
+              431.28,
+              161.5107913669065
+            ],
+            "text": "PPP",
+            "header": null,
+            "confidence": 57.728008,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "004321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              177.84,
+              149.64028776978418,
+              227.88,
+              161.5107913669065
+            ],
+            "text": "004321",
+            "header": null,
+            "confidence": 96.749992,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Lot",
+            "۰۰۴۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              150.71942446043167,
+              54.36,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 50.282093,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              61.92,
+              151.0791366906475,
+              79.56,
+              161.5107913669065
+            ],
+            "text": "Po",
+            "header": null,
+            "confidence": 21.842089,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "tulip-1.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 10,
+        "numeric_exact": 5,
+        "header_correct": 5,
+        "pairs": 3,
+        "seconds": 0.09966129200074647
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "005002"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              70.14388489208633,
+              424.44,
+              81.65467625899281
+            ],
+            "text": "005002",
+            "header": "dS",
+            "confidence": 96.310196,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              193.32,
+              71.22302158273381,
+              233.28,
+              81.65467625899281
+            ],
+            "text": "۵۰۰",
+            "header": "Price",
+            "confidence": 67.156227,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              111.15107913669065,
+              414.72,
+              121.58273381294964
+            ],
+            "text": "coQolP",
+            "header": "dS",
+            "confidence": 17.024641,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "005022"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              150.0,
+              424.44,
+              161.5107913669065
+            ],
+            "text": "005022",
+            "header": "dS",
+            "confidence": 96.281387,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              193.32,
+              151.0791366906475,
+              234.36,
+              161.5107913669065
+            ],
+            "text": "۰۵۰۲۱",
+            "header": "Price",
+            "confidence": 71.306076,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "tulip-1.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 10,
+        "numeric_exact": 5,
+        "header_correct": 5,
+        "pairs": 3,
+        "seconds": 0.09790170799988118
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "005002"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              70.14388489208633,
+              424.44,
+              81.65467625899281
+            ],
+            "text": "005002",
+            "header": "dS",
+            "confidence": 96.310196,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              193.32,
+              71.22302158273381,
+              233.28,
+              81.65467625899281
+            ],
+            "text": "۵۰۰",
+            "header": "Price",
+            "confidence": 67.156227,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              111.15107913669065,
+              414.72,
+              121.58273381294964
+            ],
+            "text": "coQolP",
+            "header": "dS",
+            "confidence": 17.024641,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "005022"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              150.0,
+              424.44,
+              161.5107913669065
+            ],
+            "text": "005022",
+            "header": "dS",
+            "confidence": 96.281387,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              193.32,
+              151.0791366906475,
+              234.36,
+              161.5107913669065
+            ],
+            "text": "۰۵۰۲۱",
+            "header": "Price",
+            "confidence": 71.306076,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "tulip-2.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 5,
+        "abstained": 3,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 4,
+        "header_correct": 5,
+        "pairs": 3,
+        "seconds": 0.09726633299942478
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              71.22302158273381,
+              414.36,
+              81.65467625899281
+            ],
+            "text": "coQ\\oP",
+            "header": "کد",
+            "confidence": 16.181622,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              72.72,
+              81.65467625899281
+            ],
+            "text": "ooQ\\oo",
+            "header": null,
+            "confidence": 19.945803,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "005110"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              109.71223021582733,
+              85.32,
+              121.58273381294964
+            ],
+            "text": "005110",
+            "header": null,
+            "confidence": 96.586693,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              151.0791366906475,
+              415.8,
+              161.5107913669065
+            ],
+            "text": "oof\\PP",
+            "header": "کد",
+            "confidence": 49.278622,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              74.16,
+              161.5107913669065
+            ],
+            "text": "cof\\Po",
+            "header": null,
+            "confidence": 35.61776,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "tulip-2.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 5,
+        "abstained": 3,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 4,
+        "header_correct": 5,
+        "pairs": 3,
+        "seconds": 0.09734095800013165
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              71.22302158273381,
+              414.36,
+              81.65467625899281
+            ],
+            "text": "coQ\\oP",
+            "header": "کد",
+            "confidence": 16.181622,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              72.72,
+              81.65467625899281
+            ],
+            "text": "ooQ\\oo",
+            "header": null,
+            "confidence": 19.945803,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "005110"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              109.71223021582733,
+              85.32,
+              121.58273381294964
+            ],
+            "text": "005110",
+            "header": null,
+            "confidence": 96.586693,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              151.0791366906475,
+              415.8,
+              161.5107913669065
+            ],
+            "text": "oof\\PP",
+            "header": "کد",
+            "confidence": 49.278622,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              74.16,
+              161.5107913669065
+            ],
+            "text": "cof\\Po",
+            "header": null,
+            "confidence": 35.61776,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "tulip-3.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 9,
+        "numeric_exact": 5,
+        "header_correct": 6,
+        "pairs": 3,
+        "seconds": 0.10267058299996279
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "005202"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              69.7841726618705,
+              424.44,
+              81.65467625899281
+            ],
+            "text": "005202",
+            "header": "Bey",
+            "confidence": 96.581024,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              71.22302158273381,
+              234.72,
+              81.65467625899281
+            ],
+            "text": "۵۲۰۱",
+            "header": "Price",
+            "confidence": 67.945114,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              74.52,
+              121.58273381294964
+            ],
+            "text": "cofPlo",
+            "header": "مقدار",
+            "confidence": 29.519205,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "005222"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              150.0,
+              424.44,
+              161.8705035971223
+            ],
+            "text": "005222",
+            "header": "Bey",
+            "confidence": 96.829613,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              151.0791366906475,
+              235.8,
+              161.8705035971223
+            ],
+            "text": "۰۵۲۲۱",
+            "header": "Price",
+            "confidence": 50.080753,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "tulip-3.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 9,
+        "numeric_exact": 5,
+        "header_correct": 6,
+        "pairs": 3,
+        "seconds": 0.10530908300006558
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "005202"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              69.7841726618705,
+              424.44,
+              81.65467625899281
+            ],
+            "text": "005202",
+            "header": "Bey",
+            "confidence": 96.581024,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              71.22302158273381,
+              234.72,
+              81.65467625899281
+            ],
+            "text": "۵۲۰۱",
+            "header": "Price",
+            "confidence": 67.945114,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              74.52,
+              121.58273381294964
+            ],
+            "text": "cofPlo",
+            "header": "مقدار",
+            "confidence": 29.519205,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "005222"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              150.0,
+              424.44,
+              161.8705035971223
+            ],
+            "text": "005222",
+            "header": "Bey",
+            "confidence": 96.829613,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              151.0791366906475,
+              235.8,
+              161.8705035971223
+            ],
+            "text": "۰۵۲۲۱",
+            "header": "Price",
+            "confidence": 50.080753,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "tulip-4.pdf",
+      "method": "frozen",
+      "counts": {
+        "expected": 8,
+        "emitted": 9,
+        "assigned": 0,
+        "abstained": 9,
+        "characters": 48,
+        "edits": 33,
+        "numeric_exact": 3,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 1,
+        "seconds": 0.10817512499943405
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              71.22302158273381,
+              393.84,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 8.251352,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              397.08,
+              71.22302158273381,
+              420.48,
+              81.65467625899281
+            ],
+            "text": "PoP",
+            "header": null,
+            "confidence": 8.251352,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "005301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.6,
+              69.7841726618705,
+              242.64,
+              82.01438848920863
+            ],
+            "text": "005301",
+            "header": null,
+            "confidence": 96.438179,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              78.84,
+              81.65467625899281
+            ],
+            "text": "oofPoo",
+            "header": null,
+            "confidence": 9.077072,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "005312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              109.71223021582733,
+              425.52,
+              121.58273381294964
+            ],
+            "text": "005312",
+            "header": null,
+            "confidence": 96.291847,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              111.15107913669065,
+              234.0,
+              121.58273381294964
+            ],
+            "text": "oof)",
+            "header": null,
+            "confidence": 36.249889,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              151.0791366906475,
+              421.92,
+              161.5107913669065
+            ],
+            "text": "oofPPP",
+            "header": null,
+            "confidence": 27.534189,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "005321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.6,
+              149.64028776978418,
+              242.64,
+              161.5107913669065
+            ],
+            "text": "005321",
+            "header": null,
+            "confidence": 96.356018,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              80.28,
+              161.5107913669065
+            ],
+            "text": "coho",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "tulip-4.pdf",
+      "method": "repaired",
+      "counts": {
+        "expected": 8,
+        "emitted": 9,
+        "assigned": 0,
+        "abstained": 9,
+        "characters": 48,
+        "edits": 33,
+        "numeric_exact": 3,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 1,
+        "seconds": 0.10512820900021325
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              71.22302158273381,
+              393.84,
+              81.65467625899281
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 8.251352,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              397.08,
+              71.22302158273381,
+              420.48,
+              81.65467625899281
+            ],
+            "text": "PoP",
+            "header": null,
+            "confidence": 8.251352,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "005301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.6,
+              69.7841726618705,
+              242.64,
+              82.01438848920863
+            ],
+            "text": "005301",
+            "header": null,
+            "confidence": 96.438179,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              78.84,
+              81.65467625899281
+            ],
+            "text": "oofPoo",
+            "header": null,
+            "confidence": 9.077072,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "005312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              109.71223021582733,
+              425.52,
+              121.58273381294964
+            ],
+            "text": "005312",
+            "header": null,
+            "confidence": 96.291847,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۵۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              111.15107913669065,
+              234.0,
+              121.58273381294964
+            ],
+            "text": "oof)",
+            "header": null,
+            "confidence": 36.249889,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۵۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              151.0791366906475,
+              421.92,
+              161.5107913669065
+            ],
+            "text": "oofPPP",
+            "header": null,
+            "confidence": 27.534189,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "005321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.6,
+              149.64028776978418,
+              242.64,
+              161.5107913669065
+            ],
+            "text": "005321",
+            "header": null,
+            "confidence": 96.356018,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مقدار",
+            "۰۰۵۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              80.28,
+              161.5107913669065
+            ],
+            "text": "coho",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    }
+  ]
+}

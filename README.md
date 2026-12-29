@@ -116,3 +116,17 @@ python fixtures/phase031/generate.py
 python -m evaluation.phase031 --fresh
 python -m pytest -q
 ```
+
+## Phase 03.2 · Strict TSV parsing
+
+The new `src/ocr32.py` candidate retains the Phase 03.1 OCR and layout algorithm and uses `src/tsv.py` to parse Tesseract output as physical tab-separated lines. Quotes are literal. A malformed schema, record, confidence or coordinate raises a line-numbered error instead of silently merging records. The Phase 03.1 implementation and reports remain unchanged. The saved regression fixture reproduces the unmatched quote from `quartz-2.pdf`.
+
+The [development](reports/phase032-dev.json) and [fresh held-out](reports/phase032-heldout.json) results were identical between the frozen and repaired candidates on aggregate. No quote-merging case occurred in those evaluation splits. The [freeze record](docs/phase032-freeze.md) documents the candidate before fresh fixtures were created. These scans remain synthetic and share a renderer and font. Scanned results remain experimental and require human review.
+
+```bash
+export TESSDATA_PREFIX="$PWD/tmp/tessdata"
+python -m evaluation.phase032
+python fixtures/phase032/generate.py
+python -m evaluation.phase032 --fresh
+python -m pytest -q
+```

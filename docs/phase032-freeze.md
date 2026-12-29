@@ -1,0 +1,3 @@
+# Phase 03.2 freeze
+
+The candidate changes only parsing of TSV from the frozen Phase 03.1 sparse method. Literal quotes are not treated as CSV quoting. Malformed rows raise a line-numbered error and abort extraction. On the Phase 03 development split, the frozen and repaired outputs had identical aggregate metrics. Before creating the fresh fixtures, the frozen hashes were `f394c524f13be72b79c0d88d832c2e2a8ccf87eabf16c35b26c793bafea1bb7b` for `src/ocr32.py` and `b59001c4d0589219fdad3f41dfcc04c23466cda12f0afb41d0625b4de29fedfa` for `src/tsv.py`. The fresh set is evaluated without adapting the candidate to its output.
