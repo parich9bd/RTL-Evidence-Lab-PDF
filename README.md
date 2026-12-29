@@ -192,3 +192,7 @@ Each cell ID combines the SHA-256 fingerprint of the original PDF bytes, one-bas
 Scanned pages remain unsupported for extraction: OCR is experimental and no scanned values can be approved in this workspace. The text-presence heuristic can misclassify mixed pages; all evidence still requires human verification. Exports are local files selected by the user and are not an authentication or tamper-proof audit system. The application is intended for a single local user; do not expose either service on the network.
 
 The browser tests use separate loopback ports 13000 and 18000; keep those ports free when running `PLAYWRIGHT_CHROME=1 npm run test:e2e`. The frontend's optional `NEXT_PUBLIC_API_PORT` changes only the loopback API port and must be set at build time for production builds.
+
+## Phase 06 · Renderer-transfer evaluation
+
+The frozen LibreOffice-authored synthetic benchmark, criteria, per-document results and mixed-page limitation are documented in [the Phase 06 research report](docs/phase06-renderer-transfer.md). The pre-evaluation manifest and original PDFs are committed under `fixtures/phase06`; previous reports and extraction algorithms remain unchanged. Run `.venv313/bin/python -m evaluation.phase06` from the repository root to verify their hashes and reproduce the saved aggregate and failures.

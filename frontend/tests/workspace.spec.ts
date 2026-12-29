@@ -103,3 +103,33 @@ test('reports invalid and unsupported PDFs without retaining a review', async ({
   await expect(page.getByTestId('progress')).toHaveCount(0);
   await expect(page.getByTestId('highlight')).toHaveCount(0);
 });
+
+test('editing an approved header revokes approval and same-name PDFs reset review', async ({ page }) => {
+  await page.goto('/');
+  const first = await readFile(path.resolve('../fixtures/pdf/ledger-1.pdf'));
+  const second = await readFile(path.resolve('../fixtures/pdf/stock-1.pdf'));
+  const input = page.locator('input[type=file]');
+  await input.setInputFiles({ name: 'same-name.pdf', mimeType: 'application/pdf', buffer: first });
+  await expect(page.getByRole('status')).toHaveText('Document ready');
+  await page.getByRole('region', { name: 'Extracted values' }).getByRole('button').first().click();
+  const panel = page.getByRole('region', { name: 'Human review' });
+  await panel.getByRole('button', { name: 'Approve', exact: true }).click();
+  await expect(page.getByTestId('progress')).toContainText('Approved: 1');
+  await panel.getByLabel('Proposed header').fill('Revised header');
+  await expect(page.getByTestId('progress')).toContainText('Approved: 0');
+  await expect(panel.getByRole('button', { name: 'Mark unreviewed' })).toHaveAttribute('aria-pressed', 'true');
+  const [before] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download audit JSON' }).click()]);
+  const firstAudit = JSON.parse(await readFile(await before.path(), 'utf8'));
+  expect(firstAudit.cells[0].proposed_header).toBe('Revised header');
+  expect(firstAudit.cells[0].decision).toBe('unreviewed');
+  expect(firstAudit.cells[0].original_header).not.toBe('Revised header');
+  page.once('dialog', dialog => dialog.accept());
+  await input.setInputFiles({ name: 'same-name.pdf', mimeType: 'application/pdf', buffer: second });
+  await expect(page.getByRole('status')).toHaveText('Document ready');
+  await expect(page.getByTestId('progress')).toContainText('Approved: 0');
+  const [after] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download audit JSON' }).click()]);
+  const secondAudit = JSON.parse(await readFile(await after.path(), 'utf8'));
+  expect(secondAudit.document_id).not.toBe(firstAudit.document_id);
+  expect(secondAudit.cells.every((cell: { decision: string }) => cell.decision === 'unreviewed')).toBeTruthy();
+  expect(secondAudit.cells.every((cell: { proposed_header: string }) => cell.proposed_header !== 'Revised header')).toBeTruthy();
+});
