@@ -130,3 +130,18 @@ python fixtures/phase032/generate.py
 python -m evaluation.phase032 --fresh
 python -m pytest -q
 ```
+
+## Phase 04 · Local digital PDF viewer
+
+Run the local research viewer from the repository root:
+
+```bash
+source .venv/bin/activate
+python -m viewer.server --port 8765
+```
+
+Open `http://127.0.0.1:8765`, choose a PDF and select a value to highlight its source box. The server binds to loopback only. PDF bytes are processed in memory and are not intentionally saved or sent to a cloud service. The viewer supports up to 30 pages and 10 MiB per file. It uses geometry v2 for pages containing selectable text. Detection is based on whether a page has any text, so mixed image/text pages can be misclassified. Rotated or cropped pages are rejected. The extraction engine supports limited table layouts, and may omit or incorrectly associate values. Always verify the page.
+
+Image-only pages are displayed with a visible **human review required** warning. The viewer does not run OCR, edit values, persist reviews or export results. OCR remains experimental. This local server is a research prototype and is not designed for public network deployment or untrusted multi-user use.
+
+On the saved Phase 03.1 `quartz-2.pdf` reproduction, the frozen parser emitted one 994-character token and missed 7/8 expected values. The repaired parser emitted nine tokens, with 0 missing and one extra. It preserved 4/8 expected numeric strings exactly and assigned no correct header–value pairs. This known failure case was used for debugging, so it is not an independent evaluation.

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RTL Evidence Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><div><p class="eyebrow">LOCAL RESEARCH PROTOTYPE</p><h1>RTL Evidence Lab</h1><p>Trace table values back to the page.</p></div><div class="privacy">Your PDF stays on this computer</div></header>
+  <main>
+    <section class="toolbar" aria-label="Document controls">
+      <label class="upload" for="file">Choose a PDF</label><input id="file" type="file" accept="application/pdf,.pdf">
+      <span id="filename">No document selected</span><span id="message" role="status" aria-live="polite"></span>
+    </section>
+    <div id="warning" class="warning" hidden><strong>Scanned page · human review required</strong><p>Scanned extraction is experimental and has not been independently validated. This viewer does not run OCR.</p></div>
+    <div class="workspace">
+      <section class="document" aria-labelledby="page-title"><div class="sectionhead"><h2 id="page-title">Document</h2><div class="pager"><button id="previous" disabled>Previous</button><span id="page-number">—</span><button id="next" disabled>Next</button></div></div><div id="canvas" class="canvas"><p class="empty">Choose a born-digital PDF to inspect its tables.</p></div></section>
+      <aside class="results" aria-labelledby="results-title"><div class="sectionhead"><div><p class="eyebrow">EXTRACTION</p><h2 id="results-title">Values</h2></div><span id="count" class="count">0</span></div><p class="hint">Select a value to highlight its source. Verify every association.</p><div id="cells" class="cells"><p class="empty">Extracted values will appear here.</p></div></aside>
+    </div>
+  </main>
+  <footer>Research prototype · layout assumptions may cause missing or incorrect values.</footer>
+</body>
+</html>
