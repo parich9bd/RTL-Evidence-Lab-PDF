@@ -78,3 +78,23 @@ python -m src.extract fixtures/phase02/pdf/harbour-1.pdf geometry_v2
 ```
 
 The last evaluation writes [Phase 02 results](reports/phase02-results.json), including per-template counts, timings and failures. It does not overwrite the [original Phase 01 report](reports/results.json). Both corpora remain small synthetic examples. Results do not establish statistical significance or real-world reliability. Future work should add challenging ambiguous PDF fixtures, varied renderers and a genuinely independent evaluation set.
+
+## Phase 03 · OCR prototype
+
+The local OCR adapter in `src/ocr.py` uses Tesseract with `fas+eng`, and renders image-only pages using pypdfium2. Install Tesseract and its Persian and English trained data locally, then confirm `tesseract --list-langs` includes both codes. On Homebrew, `brew install tesseract tesseract-lang` provides the engine and language data. Alternatively, install the two official [trained data files](https://tesseract-ocr.github.io/tessdoc/Data-Files) and set `TESSDATA_PREFIX` to their directory.
+
+```bash
+mkdir -p tmp/tessdata
+curl -fL https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/fas.traineddata -o tmp/tessdata/fas.traineddata
+curl -fL https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/eng.traineddata -o tmp/tessdata/eng.traineddata
+export TESSDATA_PREFIX="$PWD/tmp/tessdata"
+tesseract --list-langs
+python fixtures/phase03/generate.py
+python -m pytest -q
+python -m evaluation.phase03
+python -m src.ocr fixtures/phase03/pdf/orchard-1.pdf
+```
+
+The OCR adapter emits raw Tesseract strings and confidence scores. Scores are not calibrated probabilities. OCR cells use a zero-based `page_index` and top-left PDF point coordinates. Each associated OCR value requires review. Unassociated values abstain. Pages with selectable characters use the original text extraction pipeline, which returns its existing one-based `page` field. The adapter rejects rotated or cropped image pages. Text detection by presence of any character can misclassify mixed-content pages. It supports a single header row and repeated value tracks, and does not reliably recover complex tables or every OCR word. OCR preprocessing, headers and associations can fail independently. No numeric repair is performed.
+
+The Phase 03 scans and evaluation are synthetic. Five templates share a renderer, font and row layout, with different column widths and text. They are not fully independent. Image resolution and mild noise/blur vary by case. One development scan places a shared header between adjacent value tracks and omits the second header. The measured [OCR results](reports/phase03-results.json) include per-document errors. Scans are evaluated as an end-to-end pipeline, so segmentation errors can add extra tokens. Character error rate includes unnormalised OCR control characters. The reported numbers do not establish real-world performance.
