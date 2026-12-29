@@ -200,3 +200,7 @@ The frozen LibreOffice-authored synthetic benchmark, criteria, per-document resu
 ## Phase 06.1 · Experimental table discovery
 
 The frozen experimental `geometry_v3` candidate and its development and fresh-corpus comparisons are documented in [the Phase 06.1 report](docs/phase061-results.md). The workspace continues to use `geometry_v2`; the candidate is not a production replacement.
+
+## Phase 07 · Python environment
+
+The Phase 07 dependency lock extends the existing web lock with scikit-learn and its resolved dependencies. It was checked with Python 3.13.9 on macOS ARM64. Install it into a Python 3.13 virtual environment with `python -m pip install -r requirements-phase07-lock.txt`, then check the environment with `python -m pip check`.
