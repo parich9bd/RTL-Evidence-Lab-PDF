@@ -1,0 +1,788 @@
+{
+  "provenance": {
+    "aggregate_sha256": "7537afbb37ac89104329473079f8ee9ee86d8742caaf0b0786440658dcf8ab25",
+    "script_sha256": "6b98c3ea04506d7d9c89eed44340c783501a5139e4e55b022d0e1d9a73d2c9d4",
+    "input_manifests": {
+      "train": [
+        {
+          "path": "../phase071/train.json",
+          "sha256": "8cd8a30045a551b196442f2dd994a44f60b4d8f898c3a4304c2899aa05e8a6b6"
+        },
+        {
+          "path": "../phase072/train.json",
+          "sha256": "7311af87de701ef7a03594bdba04dbf5f903d195d362898a37b24407148246ab"
+        }
+      ],
+      "validation": [
+        {
+          "path": "../phase071/validation.json",
+          "sha256": "43b79adae71872acb028c55224e97e0fc108da38c4cf6adc566f060699f8fb5f"
+        },
+        {
+          "path": "../phase072/validation.json",
+          "sha256": "9b9b9d4bc3274cbae5f509c1234f5437759367ca2a83090143b7ab7e4936a3f4"
+        }
+      ]
+    },
+    "numpy_version": "2.6.0",
+    "sklearn_version": "1.7.2"
+  },
+  "protocol": "train and validation only; held-out manifests, PDFs and labels not read",
+  "train": {
+    "documents": 27,
+    "families": 9,
+    "numeric_annotations": 303,
+    "candidate_recall": {
+      "found": 270,
+      "total": 270,
+      "recall": 1.0,
+      "missing": [],
+      "missing_numeric_tokens": 0
+    }
+  },
+  "validation": {
+    "documents": 12,
+    "families": 4,
+    "numeric_annotations": 132,
+    "candidate_recall": {
+      "found": 117,
+      "total": 117,
+      "recall": 1.0,
+      "missing": [],
+      "missing_numeric_tokens": 0
+    }
+  },
+  "comparisons": {
+    "baseline": {
+      "validation": {
+        "tp": 18,
+        "fp": 69,
+        "fn": 99,
+        "precision": 0.20689655172413793,
+        "recall": 0.15384615384615385,
+        "f1": 0.17647058823529413,
+        "coverage": 0.6590909090909091,
+        "assigned": 87,
+        "numeric_tokens": 132,
+        "non_table_false_positives": 0,
+        "examples": [
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۰۰۱",
+            "expected_header": "شرح تعداد",
+            "predicted_header": "ﺩﺍﺪﻌﺗ",
+            "score": 0.8221,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 1.0,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "جمع فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 1.0,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۰۰۲",
+            "expected_header": "شرح تعداد",
+            "predicted_header": null,
+            "score": 0.7145,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.8945,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۶۰",
+            "expected_header": "جمع فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.8945,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۰۰۵",
+            "expected_header": "نرخ فروش",
+            "predicted_header": null,
+            "score": 0.627,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۵",
+            "expected_header": "جمع فروش",
+            "predicted_header": null,
+            "score": 0.627,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-2",
+            "page": 0,
+            "value": "۰۰۱",
+            "expected_header": "شرح تعداد",
+            "predicted_header": "ﺩﺍﺪﻌﺗ",
+            "score": 0.8221,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-2",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 1.0,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-2",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "جمع فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 1.0,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-2",
+            "page": 0,
+            "value": "۰۰۲",
+            "expected_header": "شرح تعداد",
+            "predicted_header": null,
+            "score": 0.7145,
+            "correct_candidate_available": true
+          }
+        ]
+      },
+      "by_family": {
+        "birch": {
+          "metrics": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.42857142857142855,
+            "assigned": 9,
+            "numeric_tokens": 21,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 18,
+            "total": 18,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "coral": {
+          "metrics": {
+            "tp": 18,
+            "fp": 6,
+            "fn": 12,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666665,
+            "coverage": 0.7272727272727273,
+            "assigned": 24,
+            "numeric_tokens": 33,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 30,
+            "total": 30,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "lo-dune": {
+          "metrics": {
+            "tp": 0,
+            "fp": 39,
+            "fn": 45,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.8125,
+            "assigned": 39,
+            "numeric_tokens": 48,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 45,
+            "total": 45,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "saffron": {
+          "metrics": {
+            "tp": 0,
+            "fp": 15,
+            "fn": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.5,
+            "assigned": 15,
+            "numeric_tokens": 30,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 24,
+            "total": 24,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      },
+      "by_renderer": {
+        "LibreOffice": {
+          "metrics": {
+            "tp": 0,
+            "fp": 39,
+            "fn": 45,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.8125,
+            "assigned": 39,
+            "numeric_tokens": 48,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 45,
+            "total": 45,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "ReportLab": {
+          "metrics": {
+            "tp": 18,
+            "fp": 30,
+            "fn": 54,
+            "precision": 0.375,
+            "recall": 0.25,
+            "f1": 0.3,
+            "coverage": 0.5714285714285714,
+            "assigned": 48,
+            "numeric_tokens": 84,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 72,
+            "total": 72,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      }
+    },
+    "logistic": {
+      "validation": {
+        "tp": 111,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.9487179487179487,
+        "f1": 0.9736842105263158,
+        "coverage": 0.8409090909090909,
+        "assigned": 111,
+        "numeric_tokens": 132,
+        "non_table_false_positives": 0,
+        "examples": [
+          {
+            "document": "coral-1",
+            "page": 0,
+            "value": "۱۱",
+            "expected_header": "تعداد",
+            "predicted_header": null,
+            "score": 0.0265,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "coral-1",
+            "page": 0,
+            "value": "۲۲",
+            "expected_header": "تعداد",
+            "predicted_header": null,
+            "score": 0.0377,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "coral-2",
+            "page": 0,
+            "value": "۱۱",
+            "expected_header": "تعداد",
+            "predicted_header": null,
+            "score": 0.0265,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "coral-2",
+            "page": 0,
+            "value": "۲۲",
+            "expected_header": "تعداد",
+            "predicted_header": null,
+            "score": 0.0377,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "coral-3",
+            "page": 0,
+            "value": "۱۱",
+            "expected_header": "تعداد",
+            "predicted_header": null,
+            "score": 0.0265,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "coral-3",
+            "page": 0,
+            "value": "۲۲",
+            "expected_header": "تعداد",
+            "predicted_header": null,
+            "score": 0.0377,
+            "correct_candidate_available": true
+          }
+        ]
+      },
+      "by_family": {
+        "birch": {
+          "metrics": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.8571428571428571,
+            "assigned": 18,
+            "numeric_tokens": 21,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 18,
+            "total": 18,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "coral": {
+          "metrics": {
+            "tp": 24,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889,
+            "coverage": 0.7272727272727273,
+            "assigned": 24,
+            "numeric_tokens": 33,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 30,
+            "total": 30,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "lo-dune": {
+          "metrics": {
+            "tp": 45,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.9375,
+            "assigned": 45,
+            "numeric_tokens": 48,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 45,
+            "total": 45,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "saffron": {
+          "metrics": {
+            "tp": 24,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.8,
+            "assigned": 24,
+            "numeric_tokens": 30,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 24,
+            "total": 24,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      },
+      "by_renderer": {
+        "LibreOffice": {
+          "metrics": {
+            "tp": 45,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.9375,
+            "assigned": 45,
+            "numeric_tokens": 48,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 45,
+            "total": 45,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "ReportLab": {
+          "metrics": {
+            "tp": 66,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.9166666666666666,
+            "f1": 0.9565217391304348,
+            "coverage": 0.7857142857142857,
+            "assigned": 66,
+            "numeric_tokens": 84,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 72,
+            "total": 72,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      }
+    },
+    "tree": {
+      "validation": {
+        "tp": 78,
+        "fp": 15,
+        "fn": 39,
+        "precision": 0.8387096774193549,
+        "recall": 0.6666666666666666,
+        "f1": 0.7428571428571428,
+        "coverage": 0.7045454545454546,
+        "assigned": 93,
+        "numeric_tokens": 132,
+        "non_table_false_positives": 0,
+        "examples": [
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-1",
+            "page": 0,
+            "value": "۰۰۵",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-2",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-2",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-2",
+            "page": 0,
+            "value": "۰۰۵",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-3",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-3",
+            "page": 0,
+            "value": "۳۰",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "saffron-3",
+            "page": 0,
+            "value": "۰۰۵",
+            "expected_header": "نرخ فروش",
+            "predicted_header": "ﺵﻭﺮﻓ",
+            "score": 0.9413,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "coral-1",
+            "page": 0,
+            "value": "۱۱",
+            "expected_header": "تعداد",
+            "predicted_header": null,
+            "score": 0.0,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "coral-1",
+            "page": 0,
+            "value": "۵۵",
+            "expected_header": "هزینه",
+            "predicted_header": null,
+            "score": 0.0,
+            "correct_candidate_available": true
+          },
+          {
+            "document": "coral-1",
+            "page": 0,
+            "value": "۴۴",
+            "expected_header": "مانده",
+            "predicted_header": null,
+            "score": 0.0,
+            "correct_candidate_available": true
+          }
+        ]
+      },
+      "by_family": {
+        "birch": {
+          "metrics": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.8571428571428571,
+            "assigned": 18,
+            "numeric_tokens": 21,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 18,
+            "total": 18,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "coral": {
+          "metrics": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 24,
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "coverage": 0.18181818181818182,
+            "assigned": 6,
+            "numeric_tokens": 33,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 30,
+            "total": 30,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "lo-dune": {
+          "metrics": {
+            "tp": 39,
+            "fp": 6,
+            "fn": 6,
+            "precision": 0.8666666666666667,
+            "recall": 0.8666666666666667,
+            "f1": 0.8666666666666667,
+            "coverage": 0.9375,
+            "assigned": 45,
+            "numeric_tokens": 48,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 45,
+            "total": 45,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "saffron": {
+          "metrics": {
+            "tp": 15,
+            "fp": 9,
+            "fn": 9,
+            "precision": 0.625,
+            "recall": 0.625,
+            "f1": 0.625,
+            "coverage": 0.8,
+            "assigned": 24,
+            "numeric_tokens": 30,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 24,
+            "total": 24,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      },
+      "by_renderer": {
+        "LibreOffice": {
+          "metrics": {
+            "tp": 39,
+            "fp": 6,
+            "fn": 6,
+            "precision": 0.8666666666666667,
+            "recall": 0.8666666666666667,
+            "f1": 0.8666666666666667,
+            "coverage": 0.9375,
+            "assigned": 45,
+            "numeric_tokens": 48,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 45,
+            "total": 45,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "ReportLab": {
+          "metrics": {
+            "tp": 39,
+            "fp": 9,
+            "fn": 33,
+            "precision": 0.8125,
+            "recall": 0.5416666666666666,
+            "f1": 0.65,
+            "coverage": 0.5714285714285714,
+            "assigned": 48,
+            "numeric_tokens": 84,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 72,
+            "total": 72,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      }
+    }
+  },
+  "selected": "logistic",
+  "selection_rule": "validation F1, then precision, then baseline/logistic/tree order",
+  "threshold_grid": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ]
+}

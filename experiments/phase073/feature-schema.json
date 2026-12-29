@@ -1,0 +1,38 @@
+{
+  "features": [
+    "abs_left_gap_page",
+    "abs_center_gap_page",
+    "vertical_gap_page",
+    "horizontal_overlap",
+    "header_width_page",
+    "header_word_count",
+    "numeric_row_neighbours",
+    "numeric_column_neighbours",
+    "header_column_support",
+    "closer_text_rows",
+    "candidate_is_below_title_band"
+  ],
+  "definitions": {
+    "abs_left_gap_page": "absolute difference of left edges divided by page width",
+    "abs_center_gap_page": "absolute horizontal centre distance divided by page width",
+    "vertical_gap_page": "vertical distance from header bottom to token top divided by page height",
+    "horizontal_overlap": "horizontal intersection divided by numeric token width",
+    "header_width_page": "candidate width divided by page width",
+    "header_word_count": "number of words in candidate",
+    "numeric_row_neighbours": "other numeric words at approximately the same vertical position",
+    "numeric_column_neighbours": "nearby numeric words with approximately aligned left edges",
+    "header_column_support": "numeric words below and horizontally aligned with candidate",
+    "closer_text_rows": "count of intervening text rows close to numeric left edge",
+    "candidate_is_below_title_band": "candidate top exceeds 8% of page height"
+  },
+  "excluded": [
+    "document ID",
+    "family ID",
+    "renderer identity",
+    "annotation boxes",
+    "header labels or text identity",
+    "target-derived features"
+  ],
+  "candidate_source": "PDF text and geometry only",
+  "null_option": "abstain when no candidate score reaches threshold"
+}
