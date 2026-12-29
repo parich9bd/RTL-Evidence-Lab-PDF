@@ -1,0 +1,3040 @@
+{
+  "split": "heldout",
+  "families": [
+    "indigo",
+    "willow",
+    "topaz"
+  ],
+  "documents": [
+    {
+      "id": "indigo-1",
+      "family": "indigo",
+      "pdf": "pdf/indigo-1.pdf",
+      "sha256": "d3d27341f1748ef91e5a1fe0082d05a4453ada438c0f82695cbecf65fbfa30d2",
+      "pages": [
+        {
+          "index": 0,
+          "width": 610,
+          "height": 560
+        },
+        {
+          "index": 1,
+          "width": 610,
+          "height": 560
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Batch",
+          "bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Accepted",
+          "bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Rejected",
+          "bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total units",
+          "bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            530,
+            522.598,
+            549.087,
+            532.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            76,
+            376.357,
+            96.996,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "99",
+          "bbox": [
+            181,
+            376.357,
+            194.997,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            296,
+            376.357,
+            309.997,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            411,
+            376.357,
+            431.996,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            76,
+            339.357,
+            96.996,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            181,
+            339.357,
+            194.997,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            296,
+            339.357,
+            309.997,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            411,
+            339.357,
+            431.996,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            76,
+            302.357,
+            96.996,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            181,
+            302.357,
+            194.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            296,
+            302.357,
+            309.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "indigo-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            411,
+            302.357,
+            424.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "indigo-1",
+          "page_index": 1,
+          "value": "001",
+          "bbox": [
+            530,
+            522.598,
+            549.087,
+            532.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "indigo-2",
+      "family": "indigo",
+      "pdf": "pdf/indigo-2.pdf",
+      "sha256": "5b10f129f7d5955c97f3f240fee11c5ea1b7552e7bb69d4b82541bffa73a6837",
+      "pages": [
+        {
+          "index": 0,
+          "width": 610,
+          "height": 560
+        },
+        {
+          "index": 1,
+          "width": 610,
+          "height": 560
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Batch",
+          "bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Accepted",
+          "bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Rejected",
+          "bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total units",
+          "bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            530,
+            522.598,
+            549.087,
+            532.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            76,
+            376.357,
+            96.996,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "99",
+          "bbox": [
+            181,
+            376.357,
+            194.997,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            296,
+            376.357,
+            309.997,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            411,
+            376.357,
+            431.996,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            76,
+            339.357,
+            96.996,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            181,
+            339.357,
+            194.997,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            296,
+            339.357,
+            309.997,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            411,
+            339.357,
+            431.996,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            76,
+            302.357,
+            96.996,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            181,
+            302.357,
+            194.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            296,
+            302.357,
+            309.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "indigo-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            411,
+            302.357,
+            424.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "indigo-2",
+          "page_index": 1,
+          "value": "002",
+          "bbox": [
+            530,
+            522.598,
+            549.087,
+            532.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "indigo-3",
+      "family": "indigo",
+      "pdf": "pdf/indigo-3.pdf",
+      "sha256": "c61e5298af5a43acd43a3e9c849cf900eabf9e9a8fb49f2c5f18222f1f62b485",
+      "pages": [
+        {
+          "index": 0,
+          "width": 610,
+          "height": 560
+        },
+        {
+          "index": 1,
+          "width": 610,
+          "height": 560
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Batch",
+          "bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Accepted",
+          "bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Rejected",
+          "bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total units",
+          "bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            530,
+            522.598,
+            549.087,
+            532.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            76,
+            376.357,
+            96.996,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "99",
+          "bbox": [
+            181,
+            376.357,
+            194.997,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            296,
+            376.357,
+            309.997,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            411,
+            376.357,
+            431.996,
+            387.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            76,
+            339.357,
+            96.996,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            181,
+            339.357,
+            194.997,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            296,
+            339.357,
+            309.997,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            411,
+            339.357,
+            431.996,
+            350.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            76,
+            302.357,
+            96.996,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Batch",
+          "header_bbox": [
+            76,
+            413.598,
+            104.745,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            181,
+            302.357,
+            194.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Accepted",
+          "header_bbox": [
+            181,
+            413.598,
+            227.758,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            296,
+            302.357,
+            309.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Rejected",
+          "header_bbox": [
+            296,
+            413.598,
+            339.95,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "indigo-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            411,
+            302.357,
+            424.997,
+            313.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            411,
+            413.598,
+            463.817,
+            423.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "indigo-3",
+          "page_index": 1,
+          "value": "003",
+          "bbox": [
+            530,
+            522.598,
+            549.087,
+            532.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "willow-1",
+      "family": "willow",
+      "pdf": "pdf/willow-1.pdf",
+      "sha256": "ee92ab8cb24726f3dd07c09234ca8c9af99c85bdbe1d3a6c48519fbe46c0bd9a",
+      "pages": [
+        {
+          "index": 0,
+          "width": 540,
+          "height": 650
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "First quarter",
+          "bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Second quarter",
+          "bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Annual target",
+          "bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            460,
+            609.629,
+            476.86,
+            619.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            41,
+            446.092,
+            53.456,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            186,
+            446.092,
+            204.546,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            331,
+            446.092,
+            349.546,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            41,
+            398.092,
+            49.932,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            186,
+            398.092,
+            198.364,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "24",
+          "bbox": [
+            331,
+            398.092,
+            343.364,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "۰۵",
+          "bbox": [
+            41,
+            350.092,
+            52.129,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "05",
+          "bbox": [
+            186,
+            350.092,
+            198.364,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "willow-1",
+          "page_index": 0,
+          "value": "10",
+          "bbox": [
+            331,
+            350.092,
+            343.364,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "willow-2",
+      "family": "willow",
+      "pdf": "pdf/willow-2.pdf",
+      "sha256": "f5cca13266e23b5c9c943d4f3ef6b269e3bf0608b33f133ba683f2c56b3c1877",
+      "pages": [
+        {
+          "index": 0,
+          "width": 540,
+          "height": 650
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "First quarter",
+          "bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Second quarter",
+          "bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Annual target",
+          "bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            460,
+            609.629,
+            476.86,
+            619.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            41,
+            446.092,
+            53.456,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            186,
+            446.092,
+            204.546,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            331,
+            446.092,
+            349.546,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            41,
+            398.092,
+            49.932,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            186,
+            398.092,
+            198.364,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "24",
+          "bbox": [
+            331,
+            398.092,
+            343.364,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "۰۵",
+          "bbox": [
+            41,
+            350.092,
+            52.129,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "05",
+          "bbox": [
+            186,
+            350.092,
+            198.364,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "willow-2",
+          "page_index": 0,
+          "value": "10",
+          "bbox": [
+            331,
+            350.092,
+            343.364,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "willow-3",
+      "family": "willow",
+      "pdf": "pdf/willow-3.pdf",
+      "sha256": "2687d7d7066ee782d3f7c29bc13ce541d020668a16c7b5dca0f8edeee6fa9e3a",
+      "pages": [
+        {
+          "index": 0,
+          "width": 540,
+          "height": 650
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "First quarter",
+          "bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Second quarter",
+          "bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Annual target",
+          "bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            460,
+            609.629,
+            476.86,
+            619.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            41,
+            446.092,
+            53.456,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            186,
+            446.092,
+            204.546,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            331,
+            446.092,
+            349.546,
+            457.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            41,
+            398.092,
+            49.932,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            186,
+            398.092,
+            198.364,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "24",
+          "bbox": [
+            331,
+            398.092,
+            343.364,
+            409.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "۰۵",
+          "bbox": [
+            41,
+            350.092,
+            52.129,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "First quarter",
+          "header_bbox": [
+            41,
+            494.629,
+            95.453,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "05",
+          "bbox": [
+            186,
+            350.092,
+            198.364,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Second quarter",
+          "header_bbox": [
+            186,
+            494.629,
+            254.013,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "willow-3",
+          "page_index": 0,
+          "value": "10",
+          "bbox": [
+            331,
+            350.092,
+            343.364,
+            361.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Annual target",
+          "header_bbox": [
+            331,
+            494.629,
+            390.927,
+            504.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "topaz-1",
+      "family": "topaz",
+      "pdf": "pdf/topaz-1.pdf",
+      "sha256": "5bc67dca76a53d32d4a26b5901eafc863173e09f3a19f0d26232a414e61dc8da",
+      "pages": [
+        {
+          "index": 0,
+          "width": 660,
+          "height": 610
+        },
+        {
+          "index": 1,
+          "width": 660,
+          "height": 610
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Opening balance",
+          "bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Movements",
+          "bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Closing balance",
+          "bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            580,
+            572.598,
+            599.087,
+            582.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "000",
+          "bbox": [
+            86,
+            406.357,
+            106.996,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            221,
+            406.357,
+            234.997,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            356,
+            406.357,
+            369.997,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            86,
+            364.357,
+            106.996,
+            375.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            356,
+            364.357,
+            376.996,
+            375.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "250",
+          "bbox": [
+            86,
+            322.357,
+            106.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "250",
+          "bbox": [
+            221,
+            322.357,
+            241.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "500",
+          "bbox": [
+            356,
+            322.357,
+            376.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "010",
+          "bbox": [
+            86,
+            280.357,
+            106.996,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "10",
+          "bbox": [
+            221,
+            280.357,
+            234.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "topaz-1",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            356,
+            280.357,
+            369.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "topaz-1",
+          "page_index": 1,
+          "value": "001",
+          "bbox": [
+            580,
+            572.598,
+            599.087,
+            582.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "topaz-2",
+      "family": "topaz",
+      "pdf": "pdf/topaz-2.pdf",
+      "sha256": "8d3f94e54441e9a99f67544ba0d4eba032d8399f0c56f0de1ee837dfd60ee498",
+      "pages": [
+        {
+          "index": 0,
+          "width": 660,
+          "height": 610
+        },
+        {
+          "index": 1,
+          "width": 660,
+          "height": 610
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Opening balance",
+          "bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Movements",
+          "bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Closing balance",
+          "bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            580,
+            572.598,
+            599.087,
+            582.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "000",
+          "bbox": [
+            86,
+            406.357,
+            106.996,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            221,
+            406.357,
+            234.997,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            356,
+            406.357,
+            369.997,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            86,
+            364.357,
+            106.996,
+            375.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            356,
+            364.357,
+            376.996,
+            375.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "250",
+          "bbox": [
+            86,
+            322.357,
+            106.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "250",
+          "bbox": [
+            221,
+            322.357,
+            241.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "500",
+          "bbox": [
+            356,
+            322.357,
+            376.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "010",
+          "bbox": [
+            86,
+            280.357,
+            106.996,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "10",
+          "bbox": [
+            221,
+            280.357,
+            234.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "topaz-2",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            356,
+            280.357,
+            369.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "topaz-2",
+          "page_index": 1,
+          "value": "002",
+          "bbox": [
+            580,
+            572.598,
+            599.087,
+            582.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "topaz-3",
+      "family": "topaz",
+      "pdf": "pdf/topaz-3.pdf",
+      "sha256": "928b6594f6aeef0010c4ffecd1841b707194717d1bcb1c297416ac8fa9b18d56",
+      "pages": [
+        {
+          "index": 0,
+          "width": 660,
+          "height": 610
+        },
+        {
+          "index": 1,
+          "width": 660,
+          "height": 610
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Opening balance",
+          "bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Movements",
+          "bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Closing balance",
+          "bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            580,
+            572.598,
+            599.087,
+            582.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "000",
+          "bbox": [
+            86,
+            406.357,
+            106.996,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            221,
+            406.357,
+            234.997,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            356,
+            406.357,
+            369.997,
+            417.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            86,
+            364.357,
+            106.996,
+            375.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "100",
+          "bbox": [
+            356,
+            364.357,
+            376.996,
+            375.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "250",
+          "bbox": [
+            86,
+            322.357,
+            106.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "250",
+          "bbox": [
+            221,
+            322.357,
+            241.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "500",
+          "bbox": [
+            356,
+            322.357,
+            376.996,
+            333.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "010",
+          "bbox": [
+            86,
+            280.357,
+            106.996,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Opening balance",
+          "header_bbox": [
+            86,
+            448.838,
+            162.25,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "10",
+          "bbox": [
+            221,
+            280.357,
+            234.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Movements",
+          "header_bbox": [
+            221,
+            448.838,
+            273.361,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "topaz-3",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            356,
+            280.357,
+            369.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Closing balance",
+          "header_bbox": [
+            356,
+            448.838,
+            427.191,
+            457.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "topaz-3",
+          "page_index": 1,
+          "value": "003",
+          "bbox": [
+            580,
+            572.598,
+            599.087,
+            582.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    }
+  ]
+}

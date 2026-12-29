@@ -1,0 +1,5071 @@
+{
+  "split": "train",
+  "families": [
+    "orchid",
+    "cedar",
+    "pearl",
+    "maple",
+    "harvest",
+    "lagoon"
+  ],
+  "documents": [
+    {
+      "id": "orchid-1",
+      "family": "orchid",
+      "pdf": "pdf/orchid-1.pdf",
+      "sha256": "a58e283850231dd983289cb608ae9d2a8523dd9d1e2d1737664c3456267be3ea",
+      "pages": [
+        {
+          "index": 0,
+          "width": 520,
+          "height": 500
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Item count",
+          "bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Unit price",
+          "bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total value",
+          "bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            440,
+            459.629,
+            456.86,
+            469.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            46,
+            334.092,
+            64.546,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            176,
+            334.092,
+            188.364,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            291,
+            334.092,
+            303.364,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            46,
+            300.092,
+            64.546,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            176,
+            300.092,
+            188.364,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            291,
+            300.092,
+            303.364,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            46,
+            266.092,
+            64.546,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            176,
+            266.092,
+            188.364,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "orchid-1",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            291,
+            266.092,
+            303.364,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "orchid-2",
+      "family": "orchid",
+      "pdf": "pdf/orchid-2.pdf",
+      "sha256": "050c66c435a024c046710619b17eda94e4824999db68a6aeccc41cbe1a0fb510",
+      "pages": [
+        {
+          "index": 0,
+          "width": 520,
+          "height": 500
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Item count",
+          "bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Unit price",
+          "bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total value",
+          "bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            440,
+            459.629,
+            456.86,
+            469.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            46,
+            334.092,
+            64.546,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            176,
+            334.092,
+            188.364,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            291,
+            334.092,
+            303.364,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            46,
+            300.092,
+            64.546,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            176,
+            300.092,
+            188.364,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            291,
+            300.092,
+            303.364,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            46,
+            266.092,
+            64.546,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            176,
+            266.092,
+            188.364,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "orchid-2",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            291,
+            266.092,
+            303.364,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "orchid-3",
+      "family": "orchid",
+      "pdf": "pdf/orchid-3.pdf",
+      "sha256": "2f6a64efa800bae5a1ef1f222900812a70f541f06be1f9f3ab53e0fd2a1ab2b1",
+      "pages": [
+        {
+          "index": 0,
+          "width": 520,
+          "height": 500
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Item count",
+          "bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Unit price",
+          "bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total value",
+          "bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            440,
+            459.629,
+            456.86,
+            469.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            46,
+            334.092,
+            64.546,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            176,
+            334.092,
+            188.364,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            291,
+            334.092,
+            303.364,
+            345.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            46,
+            300.092,
+            64.546,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            176,
+            300.092,
+            188.364,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            291,
+            300.092,
+            303.364,
+            311.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            46,
+            266.092,
+            64.546,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Item count",
+          "header_bbox": [
+            46,
+            368.629,
+            93.993,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            176,
+            266.092,
+            188.364,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit price",
+          "header_bbox": [
+            176,
+            368.629,
+            218.368,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "orchid-3",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            291,
+            266.092,
+            303.364,
+            277.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Total value",
+          "header_bbox": [
+            291,
+            368.629,
+            340.028,
+            378.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cedar-1",
+      "family": "cedar",
+      "pdf": "pdf/cedar-1.pdf",
+      "sha256": "89bd599a5921eeef748fb91370a79c99fd785ced912b883e796256cf285421ab",
+      "pages": [
+        {
+          "index": 0,
+          "width": 560,
+          "height": 600
+        },
+        {
+          "index": 1,
+          "width": 560,
+          "height": 600
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Units",
+          "bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Net weight",
+          "bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Cost",
+          "bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            480,
+            562.598,
+            499.087,
+            572.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            71,
+            405.357,
+            84.997,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            171,
+            405.357,
+            184.997,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "004",
+          "bbox": [
+            301,
+            405.357,
+            321.996,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "14",
+          "bbox": [
+            71,
+            365.357,
+            84.997,
+            376.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "64",
+          "bbox": [
+            301,
+            365.357,
+            314.997,
+            376.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "75",
+          "bbox": [
+            71,
+            325.357,
+            84.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            171,
+            325.357,
+            184.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "75",
+          "bbox": [
+            301,
+            325.357,
+            314.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            71,
+            285.357,
+            84.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            171,
+            285.357,
+            184.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "cedar-1",
+          "page_index": 0,
+          "value": "99",
+          "bbox": [
+            301,
+            285.357,
+            314.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "cedar-1",
+          "page_index": 1,
+          "value": "001",
+          "bbox": [
+            480,
+            562.598,
+            499.087,
+            572.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cedar-2",
+      "family": "cedar",
+      "pdf": "pdf/cedar-2.pdf",
+      "sha256": "eb3e5a003e3abf60e66e022a2840f06a94ccd507c923450b1cd4fa2735d159ce",
+      "pages": [
+        {
+          "index": 0,
+          "width": 560,
+          "height": 600
+        },
+        {
+          "index": 1,
+          "width": 560,
+          "height": 600
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Units",
+          "bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Net weight",
+          "bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Cost",
+          "bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            480,
+            562.598,
+            499.087,
+            572.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            71,
+            405.357,
+            84.997,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            171,
+            405.357,
+            184.997,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "004",
+          "bbox": [
+            301,
+            405.357,
+            321.996,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "24",
+          "bbox": [
+            71,
+            365.357,
+            84.997,
+            376.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "64",
+          "bbox": [
+            301,
+            365.357,
+            314.997,
+            376.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "75",
+          "bbox": [
+            71,
+            325.357,
+            84.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            171,
+            325.357,
+            184.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "75",
+          "bbox": [
+            301,
+            325.357,
+            314.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            71,
+            285.357,
+            84.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            171,
+            285.357,
+            184.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "cedar-2",
+          "page_index": 0,
+          "value": "99",
+          "bbox": [
+            301,
+            285.357,
+            314.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "cedar-2",
+          "page_index": 1,
+          "value": "002",
+          "bbox": [
+            480,
+            562.598,
+            499.087,
+            572.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cedar-3",
+      "family": "cedar",
+      "pdf": "pdf/cedar-3.pdf",
+      "sha256": "2b4c7d0494095083e33c846c471501fbcd7c685910e0320a2fc6adcf4727b187",
+      "pages": [
+        {
+          "index": 0,
+          "width": 560,
+          "height": 600
+        },
+        {
+          "index": 1,
+          "width": 560,
+          "height": 600
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Units",
+          "bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Net weight",
+          "bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Cost",
+          "bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            480,
+            562.598,
+            499.087,
+            572.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            71,
+            405.357,
+            84.997,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            171,
+            405.357,
+            184.997,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "004",
+          "bbox": [
+            301,
+            405.357,
+            321.996,
+            416.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "34",
+          "bbox": [
+            71,
+            365.357,
+            84.997,
+            376.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "64",
+          "bbox": [
+            301,
+            365.357,
+            314.997,
+            376.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "75",
+          "bbox": [
+            71,
+            325.357,
+            84.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            171,
+            325.357,
+            184.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "75",
+          "bbox": [
+            301,
+            325.357,
+            314.997,
+            336.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            71,
+            285.357,
+            84.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Units",
+          "header_bbox": [
+            71,
+            445.598,
+            96.566,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            171,
+            285.357,
+            184.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Net weight",
+          "header_bbox": [
+            171,
+            445.598,
+            225.448,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "cedar-3",
+          "page_index": 0,
+          "value": "99",
+          "bbox": [
+            301,
+            285.357,
+            314.997,
+            296.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Cost",
+          "header_bbox": [
+            301,
+            445.598,
+            323.231,
+            455.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "cedar-3",
+          "page_index": 1,
+          "value": "003",
+          "bbox": [
+            480,
+            562.598,
+            499.087,
+            572.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "pearl-1",
+      "family": "pearl",
+      "pdf": "pdf/pearl-1.pdf",
+      "sha256": "cb1c2253ef8c23061d16fff5a075782d249438e5bc4ef0bb69fcdbd221e166a6",
+      "pages": [
+        {
+          "index": 0,
+          "width": 500,
+          "height": 640
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "تعداد",
+          "bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "قیمت واحد",
+          "bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "مبلغ کل",
+          "bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            420,
+            599.629,
+            436.86,
+            609.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            41,
+            463.092,
+            49.932,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "۰۰۴",
+          "bbox": [
+            166,
+            463.092,
+            181.565,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            291,
+            463.092,
+            299.932,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            41,
+            421.092,
+            52.118,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "۲۵",
+          "bbox": [
+            166,
+            421.092,
+            178.246,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "۲۰۰",
+          "bbox": [
+            291,
+            421.092,
+            306.039,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "1۰",
+          "bbox": [
+            41,
+            379.092,
+            51.823,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            166,
+            379.092,
+            178.456,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "pearl-1",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            291,
+            379.092,
+            303.456,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "pearl-2",
+      "family": "pearl",
+      "pdf": "pdf/pearl-2.pdf",
+      "sha256": "a05a49f1bd654014731e34d66712596d6412dad2ed0c90e80250c8b96e00bdb7",
+      "pages": [
+        {
+          "index": 0,
+          "width": 500,
+          "height": 640
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "تعداد",
+          "bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "قیمت واحد",
+          "bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "مبلغ کل",
+          "bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            420,
+            599.629,
+            436.86,
+            609.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            41,
+            463.092,
+            49.932,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "۰۰۴",
+          "bbox": [
+            166,
+            463.092,
+            181.565,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            291,
+            463.092,
+            299.932,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            41,
+            421.092,
+            52.118,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "۲۵",
+          "bbox": [
+            166,
+            421.092,
+            178.246,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "۲۰۰",
+          "bbox": [
+            291,
+            421.092,
+            306.039,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "2۰",
+          "bbox": [
+            41,
+            379.092,
+            51.823,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            166,
+            379.092,
+            178.456,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "pearl-2",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            291,
+            379.092,
+            303.456,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "pearl-3",
+      "family": "pearl",
+      "pdf": "pdf/pearl-3.pdf",
+      "sha256": "b014d47d977cd757163c3b044d89b4a0b5f334fc83318934481b0dfa624c3460",
+      "pages": [
+        {
+          "index": 0,
+          "width": 500,
+          "height": 640
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "تعداد",
+          "bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "قیمت واحد",
+          "bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "مبلغ کل",
+          "bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            420,
+            599.629,
+            436.86,
+            609.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            41,
+            463.092,
+            49.932,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "۰۰۴",
+          "bbox": [
+            166,
+            463.092,
+            181.565,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            291,
+            463.092,
+            299.932,
+            474.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            41,
+            421.092,
+            52.118,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "۲۵",
+          "bbox": [
+            166,
+            421.092,
+            178.246,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "۲۰۰",
+          "bbox": [
+            291,
+            421.092,
+            306.039,
+            432.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "3۰",
+          "bbox": [
+            41,
+            379.092,
+            51.823,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            41,
+            505.629,
+            62.211,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            166,
+            379.092,
+            178.456,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "قیمت واحد",
+          "header_bbox": [
+            166,
+            505.629,
+            210.688,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "pearl-3",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            291,
+            379.092,
+            303.456,
+            390.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            291,
+            505.629,
+            322.807,
+            515.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "maple-1",
+      "family": "maple",
+      "pdf": "pdf/maple-1.pdf",
+      "sha256": "2d48fd6d52940b7d0a42cfd53350ccde83831309ecf82d047e88aff3abef2bc0",
+      "pages": [
+        {
+          "index": 0,
+          "width": 600,
+          "height": 700
+        },
+        {
+          "index": 1,
+          "width": 600,
+          "height": 700
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Order units",
+          "bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Order amount",
+          "bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Return units",
+          "bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Return amount",
+          "bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            520,
+            662.598,
+            539.087,
+            672.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            51,
+            527.357,
+            71.996,
+            538.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Order units",
+          "header_bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            201,
+            527.357,
+            214.997,
+            538.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Order amount",
+          "header_bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "005",
+          "bbox": [
+            51,
+            493.357,
+            71.996,
+            504.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Order units",
+          "header_bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            201,
+            493.357,
+            214.997,
+            504.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Order amount",
+          "header_bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            246,
+            327.357,
+            259.997,
+            338.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Return units",
+          "header_bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            381,
+            327.357,
+            394.997,
+            338.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Return amount",
+          "header_bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "03",
+          "bbox": [
+            246,
+            293.357,
+            259.997,
+            304.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Return units",
+          "header_bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "maple-1",
+          "page_index": 0,
+          "value": "30",
+          "bbox": [
+            381,
+            293.357,
+            394.997,
+            304.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Return amount",
+          "header_bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "maple-1",
+          "page_index": 1,
+          "value": "001",
+          "bbox": [
+            520,
+            662.598,
+            539.087,
+            672.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "maple-2",
+      "family": "maple",
+      "pdf": "pdf/maple-2.pdf",
+      "sha256": "bb112c5ab56f1c3dec6015871a8b0ac17eec59c73c5d0caa3bad79022dc34100",
+      "pages": [
+        {
+          "index": 0,
+          "width": 600,
+          "height": 700
+        },
+        {
+          "index": 1,
+          "width": 600,
+          "height": 700
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Order units",
+          "bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Order amount",
+          "bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Return units",
+          "bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Return amount",
+          "bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            520,
+            662.598,
+            539.087,
+            672.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            51,
+            527.357,
+            71.996,
+            538.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Order units",
+          "header_bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            201,
+            527.357,
+            214.997,
+            538.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Order amount",
+          "header_bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "005",
+          "bbox": [
+            51,
+            493.357,
+            71.996,
+            504.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Order units",
+          "header_bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            201,
+            493.357,
+            214.997,
+            504.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Order amount",
+          "header_bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            246,
+            327.357,
+            259.997,
+            338.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Return units",
+          "header_bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            381,
+            327.357,
+            394.997,
+            338.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Return amount",
+          "header_bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "03",
+          "bbox": [
+            246,
+            293.357,
+            259.997,
+            304.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Return units",
+          "header_bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "maple-2",
+          "page_index": 0,
+          "value": "30",
+          "bbox": [
+            381,
+            293.357,
+            394.997,
+            304.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Return amount",
+          "header_bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "maple-2",
+          "page_index": 1,
+          "value": "002",
+          "bbox": [
+            520,
+            662.598,
+            539.087,
+            672.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "maple-3",
+      "family": "maple",
+      "pdf": "pdf/maple-3.pdf",
+      "sha256": "4dc0d3839e17f1acca383c9c488119f8c71310cbcbf0cbb3ea5b63bf703bff16",
+      "pages": [
+        {
+          "index": 0,
+          "width": 600,
+          "height": 700
+        },
+        {
+          "index": 1,
+          "width": 600,
+          "height": 700
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Order units",
+          "bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Order amount",
+          "bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Return units",
+          "bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Return amount",
+          "bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            520,
+            662.598,
+            539.087,
+            672.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            51,
+            527.357,
+            71.996,
+            538.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Order units",
+          "header_bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            201,
+            527.357,
+            214.997,
+            538.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Order amount",
+          "header_bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "005",
+          "bbox": [
+            51,
+            493.357,
+            71.996,
+            504.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Order units",
+          "header_bbox": [
+            51,
+            561.598,
+            107.357,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "80",
+          "bbox": [
+            201,
+            493.357,
+            214.997,
+            504.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Order amount",
+          "header_bbox": [
+            201,
+            561.598,
+            271.356,
+            571.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            246,
+            327.357,
+            259.997,
+            338.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Return units",
+          "header_bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "20",
+          "bbox": [
+            381,
+            327.357,
+            394.997,
+            338.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Return amount",
+          "header_bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "03",
+          "bbox": [
+            246,
+            293.357,
+            259.997,
+            304.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Return units",
+          "header_bbox": [
+            246,
+            361.598,
+            307.572,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "maple-3",
+          "page_index": 0,
+          "value": "30",
+          "bbox": [
+            381,
+            293.357,
+            394.997,
+            304.357
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Return amount",
+          "header_bbox": [
+            381,
+            361.598,
+            456.571,
+            371.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "maple-3",
+          "page_index": 1,
+          "value": "003",
+          "bbox": [
+            520,
+            662.598,
+            539.087,
+            672.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "harvest-1",
+      "family": "harvest",
+      "pdf": "pdf/harvest-1.pdf",
+      "sha256": "c4ad4f14e453564eb92c5044f99fd70f72f03b28a0bea7ca097111a299c58536",
+      "pages": [
+        {
+          "index": 0,
+          "width": 650,
+          "height": 500
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Category count",
+          "bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "First period",
+          "bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Second period",
+          "bbox": [
+            301,
+            344.166,
+            358.696,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Final total",
+          "bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "harvest-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            570,
+            459.629,
+            586.86,
+            469.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "harvest-1",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            61,
+            299.092,
+            73.364,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Category count",
+          "header_bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "harvest-1",
+          "page_index": 0,
+          "value": "120",
+          "bbox": [
+            191,
+            299.092,
+            209.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "First period",
+          "header_bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "harvest-1",
+          "page_index": 0,
+          "value": "120",
+          "bbox": [
+            301,
+            299.092,
+            319.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Second period",
+          "header_bbox": [
+            301,
+            344.166,
+            358.696,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "harvest-1",
+          "page_index": 0,
+          "value": "240",
+          "bbox": [
+            411,
+            299.092,
+            429.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Final total",
+          "header_bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "harvest-1",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            61,
+            255.092,
+            73.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Category count",
+          "header_bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "harvest-1",
+          "page_index": 0,
+          "value": "15",
+          "bbox": [
+            191,
+            255.092,
+            203.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "First period",
+          "header_bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "harvest-1",
+          "page_index": 0,
+          "value": "15",
+          "bbox": [
+            411,
+            255.092,
+            423.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Final total",
+          "header_bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "harvest-2",
+      "family": "harvest",
+      "pdf": "pdf/harvest-2.pdf",
+      "sha256": "69046a6ff093b2372078c8e4194bc9eb4ed05f42d07e7677d7351f920441fd18",
+      "pages": [
+        {
+          "index": 0,
+          "width": 650,
+          "height": 500
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Category count",
+          "bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "First period",
+          "bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Second period",
+          "bbox": [
+            301,
+            344.166,
+            358.696,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Final total",
+          "bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "harvest-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            570,
+            459.629,
+            586.86,
+            469.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "harvest-2",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            61,
+            299.092,
+            73.364,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Category count",
+          "header_bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "harvest-2",
+          "page_index": 0,
+          "value": "120",
+          "bbox": [
+            191,
+            299.092,
+            209.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "First period",
+          "header_bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "harvest-2",
+          "page_index": 0,
+          "value": "120",
+          "bbox": [
+            301,
+            299.092,
+            319.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Second period",
+          "header_bbox": [
+            301,
+            344.166,
+            358.696,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "harvest-2",
+          "page_index": 0,
+          "value": "240",
+          "bbox": [
+            411,
+            299.092,
+            429.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Final total",
+          "header_bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "harvest-2",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            61,
+            255.092,
+            73.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Category count",
+          "header_bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "harvest-2",
+          "page_index": 0,
+          "value": "15",
+          "bbox": [
+            191,
+            255.092,
+            203.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "First period",
+          "header_bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "harvest-2",
+          "page_index": 0,
+          "value": "15",
+          "bbox": [
+            411,
+            255.092,
+            423.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Final total",
+          "header_bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "harvest-3",
+      "family": "harvest",
+      "pdf": "pdf/harvest-3.pdf",
+      "sha256": "b482656a1e5294b2ec8e53d3be999198a7111fcd69a274f5580023da6967326d",
+      "pages": [
+        {
+          "index": 0,
+          "width": 650,
+          "height": 500
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Category count",
+          "bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "First period",
+          "bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Second period",
+          "bbox": [
+            301,
+            344.166,
+            358.696,
+            353.166
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Final total",
+          "bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "harvest-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            570,
+            459.629,
+            586.86,
+            469.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "harvest-3",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            61,
+            299.092,
+            73.364,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Category count",
+          "header_bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "harvest-3",
+          "page_index": 0,
+          "value": "120",
+          "bbox": [
+            191,
+            299.092,
+            209.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "First period",
+          "header_bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "harvest-3",
+          "page_index": 0,
+          "value": "120",
+          "bbox": [
+            301,
+            299.092,
+            319.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Second period",
+          "header_bbox": [
+            301,
+            344.166,
+            358.696,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "harvest-3",
+          "page_index": 0,
+          "value": "240",
+          "bbox": [
+            411,
+            299.092,
+            429.546,
+            310.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Final total",
+          "header_bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "harvest-3",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            61,
+            255.092,
+            73.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Category count",
+          "header_bbox": [
+            61,
+            344.166,
+            122.102,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "harvest-3",
+          "page_index": 0,
+          "value": "15",
+          "bbox": [
+            191,
+            255.092,
+            203.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "First period",
+          "header_bbox": [
+            191,
+            344.166,
+            236.492,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "harvest-3",
+          "page_index": 0,
+          "value": "15",
+          "bbox": [
+            411,
+            255.092,
+            423.364,
+            266.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Final total",
+          "header_bbox": [
+            411,
+            344.166,
+            450.74,
+            353.166
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lagoon-1",
+      "family": "lagoon",
+      "pdf": "pdf/lagoon-1.pdf",
+      "sha256": "c15c0a1ce4c067fa1d5e557f5cb40ec302afbd1a9298128948f8e5fdd2288599",
+      "pages": [
+        {
+          "index": 0,
+          "width": 480,
+          "height": 620
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Quantity",
+          "bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Balance",
+          "bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            400,
+            582.598,
+            419.087,
+            592.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "0007",
+          "bbox": [
+            96,
+            418.357,
+            123.994,
+            429.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "۷",
+          "bbox": [
+            226,
+            418.357,
+            231.908,
+            429.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "13",
+          "bbox": [
+            96,
+            372.357,
+            109.997,
+            383.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "۱۳",
+          "bbox": [
+            226,
+            372.357,
+            237.816,
+            383.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "21",
+          "bbox": [
+            96,
+            326.357,
+            109.997,
+            337.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "۲۱",
+          "bbox": [
+            226,
+            326.357,
+            237.816,
+            337.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "34",
+          "bbox": [
+            96,
+            280.357,
+            109.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lagoon-1",
+          "page_index": 0,
+          "value": "۳۴",
+          "bbox": [
+            226,
+            280.357,
+            237.816,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lagoon-2",
+      "family": "lagoon",
+      "pdf": "pdf/lagoon-2.pdf",
+      "sha256": "cafcdf8abe0ca4199006659a16b6b0b339e2c4a1fc93010ca9aab3e2af6f4838",
+      "pages": [
+        {
+          "index": 0,
+          "width": 480,
+          "height": 620
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Quantity",
+          "bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Balance",
+          "bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            400,
+            582.598,
+            419.087,
+            592.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "0007",
+          "bbox": [
+            96,
+            418.357,
+            123.994,
+            429.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "۷",
+          "bbox": [
+            226,
+            418.357,
+            231.908,
+            429.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "13",
+          "bbox": [
+            96,
+            372.357,
+            109.997,
+            383.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "۱۳",
+          "bbox": [
+            226,
+            372.357,
+            237.816,
+            383.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "21",
+          "bbox": [
+            96,
+            326.357,
+            109.997,
+            337.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "۲۱",
+          "bbox": [
+            226,
+            326.357,
+            237.816,
+            337.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "34",
+          "bbox": [
+            96,
+            280.357,
+            109.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lagoon-2",
+          "page_index": 0,
+          "value": "۳۴",
+          "bbox": [
+            226,
+            280.357,
+            237.816,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lagoon-3",
+      "family": "lagoon",
+      "pdf": "pdf/lagoon-3.pdf",
+      "sha256": "247710dd971717f81ceb8173dc146ef10d8932c4ad54c358e50566d9df68c5ab",
+      "pages": [
+        {
+          "index": 0,
+          "width": 480,
+          "height": 620
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Quantity",
+          "bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Balance",
+          "bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            400,
+            582.598,
+            419.087,
+            592.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "0007",
+          "bbox": [
+            96,
+            418.357,
+            123.994,
+            429.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "۷",
+          "bbox": [
+            226,
+            418.357,
+            231.908,
+            429.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "13",
+          "bbox": [
+            96,
+            372.357,
+            109.997,
+            383.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "۱۳",
+          "bbox": [
+            226,
+            372.357,
+            237.816,
+            383.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "21",
+          "bbox": [
+            96,
+            326.357,
+            109.997,
+            337.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "۲۱",
+          "bbox": [
+            226,
+            326.357,
+            237.816,
+            337.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "34",
+          "bbox": [
+            96,
+            280.357,
+            109.997,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Quantity",
+          "header_bbox": [
+            96,
+            464.598,
+            139.213,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lagoon-3",
+          "page_index": 0,
+          "value": "۳۴",
+          "bbox": [
+            226,
+            280.357,
+            237.816,
+            291.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Balance",
+          "header_bbox": [
+            226,
+            464.598,
+            265.883,
+            474.598
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    }
+  ]
+}

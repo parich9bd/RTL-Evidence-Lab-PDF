@@ -1,0 +1,2455 @@
+{
+  "split": "validation",
+  "families": [
+    "saffron",
+    "birch",
+    "coral"
+  ],
+  "documents": [
+    {
+      "id": "saffron-1",
+      "family": "saffron",
+      "pdf": "pdf/saffron-1.pdf",
+      "sha256": "90d630810ca7bf83716647a990fca344c88765ec51d9f76b852b54e390ea8407",
+      "pages": [
+        {
+          "index": 0,
+          "width": 580,
+          "height": 530
+        },
+        {
+          "index": 1,
+          "width": 580,
+          "height": 530
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "شرح تعداد",
+          "bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "نرخ فروش",
+          "bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "جمع فروش",
+          "bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            500,
+            489.629,
+            516.86,
+            499.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            51,
+            351.092,
+            63.456,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "شرح تعداد",
+          "header_bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            201,
+            351.092,
+            212.886,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            351,
+            351.092,
+            362.886,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "۰۰۲",
+          "bbox": [
+            51,
+            313.092,
+            66.039,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "شرح تعداد",
+          "header_bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            201,
+            313.092,
+            212.886,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            351,
+            313.092,
+            360.996,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "۰۰۵",
+          "bbox": [
+            201,
+            275.092,
+            216.77,
+            286.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "saffron-1",
+          "page_index": 0,
+          "value": "۵",
+          "bbox": [
+            351,
+            275.092,
+            357.488,
+            286.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "saffron-1",
+          "page_index": 1,
+          "value": "001",
+          "bbox": [
+            500,
+            489.629,
+            516.86,
+            499.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "saffron-2",
+      "family": "saffron",
+      "pdf": "pdf/saffron-2.pdf",
+      "sha256": "61bb0b82eaa07031d6efbfd6069ce2c167adae19d82c3c8c44d5492b63259885",
+      "pages": [
+        {
+          "index": 0,
+          "width": 580,
+          "height": 530
+        },
+        {
+          "index": 1,
+          "width": 580,
+          "height": 530
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "شرح تعداد",
+          "bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "نرخ فروش",
+          "bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "جمع فروش",
+          "bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            500,
+            489.629,
+            516.86,
+            499.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            51,
+            351.092,
+            63.456,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "شرح تعداد",
+          "header_bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            201,
+            351.092,
+            212.886,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            351,
+            351.092,
+            362.886,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "۰۰۲",
+          "bbox": [
+            51,
+            313.092,
+            66.039,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "شرح تعداد",
+          "header_bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            201,
+            313.092,
+            212.886,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            351,
+            313.092,
+            360.996,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "۰۰۵",
+          "bbox": [
+            201,
+            275.092,
+            216.77,
+            286.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "saffron-2",
+          "page_index": 0,
+          "value": "۵",
+          "bbox": [
+            351,
+            275.092,
+            357.488,
+            286.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "saffron-2",
+          "page_index": 1,
+          "value": "002",
+          "bbox": [
+            500,
+            489.629,
+            516.86,
+            499.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "saffron-3",
+      "family": "saffron",
+      "pdf": "pdf/saffron-3.pdf",
+      "sha256": "df513d8b1c8ef2a82b1f69b901563be24949e938b5a632d18cc250139fe59b85",
+      "pages": [
+        {
+          "index": 0,
+          "width": 580,
+          "height": 530
+        },
+        {
+          "index": 1,
+          "width": 580,
+          "height": 530
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "شرح تعداد",
+          "bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "نرخ فروش",
+          "bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "جمع فروش",
+          "bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            500,
+            489.629,
+            516.86,
+            499.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            51,
+            351.092,
+            63.456,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "شرح تعداد",
+          "header_bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            201,
+            351.092,
+            212.886,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            351,
+            351.092,
+            362.886,
+            362.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "۰۰۲",
+          "bbox": [
+            51,
+            313.092,
+            66.039,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "شرح تعداد",
+          "header_bbox": [
+            51,
+            389.629,
+            93.334,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "۳۰",
+          "bbox": [
+            201,
+            313.092,
+            212.886,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            351,
+            313.092,
+            360.996,
+            324.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "۰۰۵",
+          "bbox": [
+            201,
+            275.092,
+            216.77,
+            286.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "نرخ فروش",
+          "header_bbox": [
+            201,
+            389.629,
+            241.781,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "saffron-3",
+          "page_index": 0,
+          "value": "۵",
+          "bbox": [
+            351,
+            275.092,
+            357.488,
+            286.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "جمع فروش",
+          "header_bbox": [
+            351,
+            389.629,
+            396.815,
+            399.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "saffron-3",
+          "page_index": 1,
+          "value": "003",
+          "bbox": [
+            500,
+            489.629,
+            516.86,
+            499.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "birch-1",
+      "family": "birch",
+      "pdf": "pdf/birch-1.pdf",
+      "sha256": "aa1ee67f6ce6e94b55612a44c9cdb59989bb6432fc330d185f176a69b66ebede",
+      "pages": [
+        {
+          "index": 0,
+          "width": 620,
+          "height": 640
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hours worked",
+          "bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hourly rate",
+          "bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Invoice total",
+          "bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "birch-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            540,
+            602.598,
+            559.087,
+            612.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "birch-1",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            56,
+            425.357,
+            69.997,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours worked",
+          "header_bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "birch-1",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            176,
+            425.357,
+            189.997,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Hourly rate",
+          "header_bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "birch-1",
+          "page_index": 0,
+          "value": "440",
+          "bbox": [
+            331,
+            425.357,
+            351.996,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Invoice total",
+          "header_bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "birch-1",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            56,
+            370.357,
+            69.997,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours worked",
+          "header_bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "birch-1",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            176,
+            370.357,
+            189.997,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Hourly rate",
+          "header_bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "birch-1",
+          "page_index": 0,
+          "value": "220",
+          "bbox": [
+            331,
+            370.357,
+            351.996,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Invoice total",
+          "header_bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "birch-2",
+      "family": "birch",
+      "pdf": "pdf/birch-2.pdf",
+      "sha256": "7971087037b350be24030792f10e1dc21e02fdd56ec197c40aa7b97a5377851a",
+      "pages": [
+        {
+          "index": 0,
+          "width": 620,
+          "height": 640
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hours worked",
+          "bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hourly rate",
+          "bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Invoice total",
+          "bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "birch-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            540,
+            602.598,
+            559.087,
+            612.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "birch-2",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            56,
+            425.357,
+            69.997,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours worked",
+          "header_bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "birch-2",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            176,
+            425.357,
+            189.997,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Hourly rate",
+          "header_bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "birch-2",
+          "page_index": 0,
+          "value": "440",
+          "bbox": [
+            331,
+            425.357,
+            351.996,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Invoice total",
+          "header_bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "birch-2",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            56,
+            370.357,
+            69.997,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours worked",
+          "header_bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "birch-2",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            176,
+            370.357,
+            189.997,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Hourly rate",
+          "header_bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "birch-2",
+          "page_index": 0,
+          "value": "220",
+          "bbox": [
+            331,
+            370.357,
+            351.996,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Invoice total",
+          "header_bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "birch-3",
+      "family": "birch",
+      "pdf": "pdf/birch-3.pdf",
+      "sha256": "938e85c16f33748da044c958d55b826e15a8e8adb4e002d447cdf75ee76df7be",
+      "pages": [
+        {
+          "index": 0,
+          "width": 620,
+          "height": 640
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hours worked",
+          "bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hourly rate",
+          "bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Invoice total",
+          "bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "birch-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            540,
+            602.598,
+            559.087,
+            612.598
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "birch-3",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            56,
+            425.357,
+            69.997,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours worked",
+          "header_bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "birch-3",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            176,
+            425.357,
+            189.997,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Hourly rate",
+          "header_bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "birch-3",
+          "page_index": 0,
+          "value": "440",
+          "bbox": [
+            331,
+            425.357,
+            351.996,
+            436.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Invoice total",
+          "header_bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "birch-3",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            56,
+            370.357,
+            69.997,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours worked",
+          "header_bbox": [
+            56,
+            480.838,
+            118.257,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "birch-3",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            176,
+            370.357,
+            189.997,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Hourly rate",
+          "header_bbox": [
+            176,
+            480.838,
+            226.647,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "birch-3",
+          "page_index": 0,
+          "value": "220",
+          "bbox": [
+            331,
+            370.357,
+            351.996,
+            381.357
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Invoice total",
+          "header_bbox": [
+            331,
+            480.838,
+            386.617,
+            489.838
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "coral-1",
+      "family": "coral",
+      "pdf": "pdf/coral-1.pdf",
+      "sha256": "6ebce30f52cd0184b09c2660de45cb6d04f0d84ab6a734e77de4e7d6785fea0e",
+      "pages": [
+        {
+          "index": 0,
+          "width": 590,
+          "height": 700
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "تعداد",
+          "bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "هزینه",
+          "bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "مانده",
+          "bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "تعداد کل",
+          "bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "مبلغ کل",
+          "bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            510,
+            659.629,
+            526.86,
+            669.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۱۱",
+          "bbox": [
+            46,
+            519.092,
+            52.349,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۵۵",
+          "bbox": [
+            166,
+            519.092,
+            178.977,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "هزینه",
+          "header_bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۴۴",
+          "bbox": [
+            286,
+            519.092,
+            298.568,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مانده",
+          "header_bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۲۲",
+          "bbox": [
+            46,
+            485.092,
+            57.516,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۶۶",
+          "bbox": [
+            166,
+            485.092,
+            176.71,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "هزینه",
+          "header_bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۴۴",
+          "bbox": [
+            286,
+            485.092,
+            298.568,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مانده",
+          "header_bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۳۳",
+          "bbox": [
+            156,
+            275.092,
+            170.491,
+            286.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "تعداد کل",
+          "header_bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۱۲۱",
+          "bbox": [
+            286,
+            275.092,
+            298.106,
+            286.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            156,
+            229.092,
+            165.281,
+            240.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "تعداد کل",
+          "header_bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "coral-1",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            286,
+            229.092,
+            295.281,
+            240.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "coral-2",
+      "family": "coral",
+      "pdf": "pdf/coral-2.pdf",
+      "sha256": "6cd0b6b5ab6335ddd1dc3f22c845fdc0f30c03ca0cc7ab532738f885b076df35",
+      "pages": [
+        {
+          "index": 0,
+          "width": 590,
+          "height": 700
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "تعداد",
+          "bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "هزینه",
+          "bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "مانده",
+          "bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "تعداد کل",
+          "bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "مبلغ کل",
+          "bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            510,
+            659.629,
+            526.86,
+            669.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۱۱",
+          "bbox": [
+            46,
+            519.092,
+            52.349,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۵۵",
+          "bbox": [
+            166,
+            519.092,
+            178.977,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "هزینه",
+          "header_bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۴۴",
+          "bbox": [
+            286,
+            519.092,
+            298.568,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مانده",
+          "header_bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۲۲",
+          "bbox": [
+            46,
+            485.092,
+            57.516,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۶۶",
+          "bbox": [
+            166,
+            485.092,
+            176.71,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "هزینه",
+          "header_bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۴۴",
+          "bbox": [
+            286,
+            485.092,
+            298.568,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مانده",
+          "header_bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۳۳",
+          "bbox": [
+            156,
+            275.092,
+            170.491,
+            286.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "تعداد کل",
+          "header_bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۱۲۱",
+          "bbox": [
+            286,
+            275.092,
+            298.106,
+            286.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            156,
+            229.092,
+            165.281,
+            240.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "تعداد کل",
+          "header_bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "coral-2",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            286,
+            229.092,
+            295.281,
+            240.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "coral-3",
+      "family": "coral",
+      "pdf": "pdf/coral-3.pdf",
+      "sha256": "e4590f353a6dbc0593cf8a56148504f1e7ed174878388fbb64cd97e34699ced2",
+      "pages": [
+        {
+          "index": 0,
+          "width": 590,
+          "height": 700
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "تعداد",
+          "bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "هزینه",
+          "bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "مانده",
+          "bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "تعداد کل",
+          "bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "مبلغ کل",
+          "bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            510,
+            659.629,
+            526.86,
+            669.629
+          ],
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "label": "non-table",
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۱۱",
+          "bbox": [
+            46,
+            519.092,
+            52.349,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۵۵",
+          "bbox": [
+            166,
+            519.092,
+            178.977,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "هزینه",
+          "header_bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۴۴",
+          "bbox": [
+            286,
+            519.092,
+            298.568,
+            530.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مانده",
+          "header_bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۲۲",
+          "bbox": [
+            46,
+            485.092,
+            57.516,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "تعداد",
+          "header_bbox": [
+            46,
+            553.629,
+            67.211,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۶۶",
+          "bbox": [
+            166,
+            485.092,
+            176.71,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "هزینه",
+          "header_bbox": [
+            166,
+            553.629,
+            188.48,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۴۴",
+          "bbox": [
+            286,
+            485.092,
+            298.568,
+            496.092
+          ],
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "مانده",
+          "header_bbox": [
+            286,
+            553.629,
+            306.776,
+            563.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۳۳",
+          "bbox": [
+            156,
+            275.092,
+            170.491,
+            286.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "تعداد کل",
+          "header_bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۱۲۱",
+          "bbox": [
+            286,
+            275.092,
+            298.106,
+            286.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            156,
+            229.092,
+            165.281,
+            240.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "تعداد کل",
+          "header_bbox": [
+            156,
+            321.629,
+            191.034,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "coral-3",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            286,
+            229.092,
+            295.281,
+            240.092
+          ],
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "مبلغ کل",
+          "header_bbox": [
+            286,
+            321.629,
+            317.807,
+            331.629
+          ],
+          "label": "table",
+          "status": "supported"
+        }
+      ],
+      "exceptions": []
+    }
+  ]
+}

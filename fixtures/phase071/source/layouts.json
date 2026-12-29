@@ -1,0 +1,592 @@
+[
+  {
+    "id": "orchid",
+    "title": "Stock ledger",
+    "width": 520,
+    "height": 500,
+    "font": "Vazir",
+    "tables": [
+      {
+        "x": 40,
+        "top": 400,
+        "widths": [
+          130,
+          115,
+          115
+        ],
+        "headers": [
+          "Item count",
+          "Unit price",
+          "Total value"
+        ],
+        "rows": [
+          [
+            "001",
+            "12",
+            "12"
+          ],
+          [
+            "002",
+            "25",
+            "50"
+          ],
+          [
+            "003",
+            "08",
+            "08"
+          ]
+        ],
+        "style": "grid",
+        "row_height": 34,
+        "header_size": 10,
+        "value_size": 11
+      }
+    ],
+    "non_table_page": false
+  },
+  {
+    "id": "cedar",
+    "title": "Delivery record",
+    "width": 560,
+    "height": 600,
+    "font": "DejaVu",
+    "tables": [
+      {
+        "x": 65,
+        "top": 480,
+        "widths": [
+          100,
+          130,
+          120
+        ],
+        "headers": [
+          "Units",
+          "Net weight",
+          "Cost"
+        ],
+        "rows": [
+          [
+            "12",
+            "12",
+            "004"
+          ],
+          [
+            "{v}4",
+            null,
+            "64"
+          ],
+          [
+            "75",
+            "08",
+            "75"
+          ],
+          [
+            "04",
+            "20",
+            "99"
+          ]
+        ],
+        "style": "rules",
+        "row_height": 40,
+        "header_size": 10,
+        "value_size": 11
+      }
+    ],
+    "non_table_page": true
+  },
+  {
+    "id": "pearl",
+    "title": "Inventory sheet",
+    "width": 500,
+    "height": 640,
+    "font": "Vazir",
+    "tables": [
+      {
+        "x": 35,
+        "top": 545,
+        "widths": [
+          125,
+          125,
+          125
+        ],
+        "headers": [
+          "تعداد",
+          "قیمت واحد",
+          "مبلغ کل"
+        ],
+        "rows": [
+          [
+            "۱۲",
+            "۰۰۴",
+            "۱۲"
+          ],
+          [
+            "۰۸",
+            "۲۵",
+            "۲۰۰"
+          ],
+          [
+            "{v}۰",
+            "۱۰۰",
+            "۱۰۰"
+          ]
+        ],
+        "style": "grid",
+        "row_height": 42,
+        "header_size": 10,
+        "value_size": 11
+      }
+    ],
+    "non_table_page": false
+  },
+  {
+    "id": "maple",
+    "title": "Orders and returns",
+    "width": 600,
+    "height": 700,
+    "font": "DejaVu",
+    "tables": [
+      {
+        "x": 45,
+        "top": 590,
+        "widths": [
+          150,
+          150
+        ],
+        "headers": [
+          "Order units",
+          "Order amount"
+        ],
+        "rows": [
+          [
+            "001",
+            "80"
+          ],
+          [
+            "005",
+            "80"
+          ]
+        ],
+        "style": "rules",
+        "row_height": 34,
+        "header_size": 10,
+        "value_size": 11
+      },
+      {
+        "x": 240,
+        "top": 390,
+        "widths": [
+          135,
+          135
+        ],
+        "headers": [
+          "Return units",
+          "Return amount"
+        ],
+        "rows": [
+          [
+            "02",
+            "20"
+          ],
+          [
+            "03",
+            "30"
+          ]
+        ],
+        "style": "grid",
+        "row_height": 34,
+        "header_size": 10,
+        "value_size": 11
+      }
+    ],
+    "non_table_page": true
+  },
+  {
+    "id": "harvest",
+    "title": "Monthly volumes",
+    "width": 650,
+    "height": 500,
+    "font": "Vazir",
+    "tables": [
+      {
+        "x": 55,
+        "top": 385,
+        "widths": [
+          130,
+          110,
+          110,
+          110
+        ],
+        "headers": [
+          "Category count",
+          "First period",
+          "Second period",
+          "Final total"
+        ],
+        "rows": [
+          [
+            "01",
+            "120",
+            "120",
+            "240"
+          ],
+          [
+            "02",
+            "15",
+            null,
+            "15"
+          ]
+        ],
+        "style": "rules",
+        "row_height": 44,
+        "header_size": 9,
+        "value_size": 11,
+        "group_header": "Combined reporting period"
+      }
+    ],
+    "non_table_page": false
+  },
+  {
+    "id": "lagoon",
+    "title": "Warehouse report",
+    "width": 480,
+    "height": 620,
+    "font": "DejaVu",
+    "tables": [
+      {
+        "x": 90,
+        "top": 505,
+        "widths": [
+          130,
+          130
+        ],
+        "headers": [
+          "Quantity",
+          "Balance"
+        ],
+        "rows": [
+          [
+            "0007",
+            "۷"
+          ],
+          [
+            "13",
+            "۱۳"
+          ],
+          [
+            "21",
+            "۲۱"
+          ],
+          [
+            "34",
+            "۳۴"
+          ]
+        ],
+        "style": "grid",
+        "row_height": 46,
+        "header_size": 10,
+        "value_size": 11
+      }
+    ],
+    "non_table_page": false
+  },
+  {
+    "id": "saffron",
+    "title": "Price schedule",
+    "width": 580,
+    "height": 530,
+    "font": "Vazir",
+    "tables": [
+      {
+        "x": 45,
+        "top": 425,
+        "widths": [
+          150,
+          150,
+          150
+        ],
+        "headers": [
+          "شرح تعداد",
+          "نرخ فروش",
+          "جمع فروش"
+        ],
+        "rows": [
+          [
+            "۰۰۱",
+            "۳۰",
+            "۳۰"
+          ],
+          [
+            "۰۰۲",
+            "۳۰",
+            "۶۰"
+          ],
+          [
+            null,
+            "۰۰۵",
+            "۵"
+          ]
+        ],
+        "style": "rules",
+        "row_height": 38,
+        "header_size": 10,
+        "value_size": 11
+      }
+    ],
+    "non_table_page": true
+  },
+  {
+    "id": "birch",
+    "title": "Service summary",
+    "width": 620,
+    "height": 640,
+    "font": "DejaVu",
+    "tables": [
+      {
+        "x": 50,
+        "top": 530,
+        "widths": [
+          120,
+          155,
+          140
+        ],
+        "headers": [
+          "Hours worked",
+          "Hourly rate",
+          "Invoice total"
+        ],
+        "rows": [
+          [
+            "08",
+            "55",
+            "440"
+          ],
+          [
+            "04",
+            "55",
+            "220"
+          ]
+        ],
+        "style": "grid",
+        "row_height": 55,
+        "header_size": 9,
+        "value_size": 11,
+        "group_header": "Service charges"
+      }
+    ],
+    "non_table_page": false
+  },
+  {
+    "id": "coral",
+    "title": "Two department totals",
+    "width": 590,
+    "height": 700,
+    "font": "Vazir",
+    "tables": [
+      {
+        "x": 40,
+        "top": 585,
+        "widths": [
+          120,
+          120,
+          120
+        ],
+        "headers": [
+          "تعداد",
+          "هزینه",
+          "مانده"
+        ],
+        "rows": [
+          [
+            "۱۱",
+            "۵۵",
+            "۴۴"
+          ],
+          [
+            "۲۲",
+            "۶۶",
+            "۴۴"
+          ]
+        ],
+        "style": "rules",
+        "row_height": 34,
+        "header_size": 10,
+        "value_size": 11
+      },
+      {
+        "x": 150,
+        "top": 365,
+        "widths": [
+          130,
+          130
+        ],
+        "headers": [
+          "تعداد کل",
+          "مبلغ کل"
+        ],
+        "rows": [
+          [
+            "۳۳",
+            "۱۲۱"
+          ],
+          [
+            "۰۰",
+            "۰۰"
+          ]
+        ],
+        "style": "rules",
+        "row_height": 46,
+        "header_size": 10,
+        "value_size": 11
+      }
+    ],
+    "non_table_page": false
+  },
+  {
+    "id": "indigo",
+    "title": "Production counts",
+    "width": 610,
+    "height": 560,
+    "font": "DejaVu",
+    "tables": [
+      {
+        "x": 70,
+        "top": 445,
+        "widths": [
+          105,
+          115,
+          115,
+          115
+        ],
+        "headers": [
+          "Batch",
+          "Accepted",
+          "Rejected",
+          "Total units"
+        ],
+        "rows": [
+          [
+            "001",
+            "99",
+            "01",
+            "100"
+          ],
+          [
+            "002",
+            "80",
+            "20",
+            "100"
+          ],
+          [
+            "003",
+            "00",
+            "00",
+            "00"
+          ]
+        ],
+        "style": "grid",
+        "row_height": 37,
+        "header_size": 10,
+        "value_size": 11,
+        "group_header": "Production outcome"
+      }
+    ],
+    "non_table_page": true
+  },
+  {
+    "id": "willow",
+    "title": "Quarterly statement",
+    "width": 540,
+    "height": 650,
+    "font": "Vazir",
+    "tables": [
+      {
+        "x": 35,
+        "top": 540,
+        "widths": [
+          145,
+          145,
+          145
+        ],
+        "headers": [
+          "First quarter",
+          "Second quarter",
+          "Annual target"
+        ],
+        "rows": [
+          [
+            "۰۰۱",
+            "001",
+            "100"
+          ],
+          [
+            "۱۲",
+            "12",
+            "24"
+          ],
+          [
+            "۰۵",
+            "05",
+            "10"
+          ]
+        ],
+        "style": "rules",
+        "row_height": 48,
+        "header_size": 10,
+        "value_size": 11
+      }
+    ],
+    "non_table_page": false
+  },
+  {
+    "id": "topaz",
+    "title": "Audit balances",
+    "width": 660,
+    "height": 610,
+    "font": "DejaVu",
+    "tables": [
+      {
+        "x": 80,
+        "top": 485,
+        "widths": [
+          135,
+          135,
+          135
+        ],
+        "headers": [
+          "Opening balance",
+          "Movements",
+          "Closing balance"
+        ],
+        "rows": [
+          [
+            "000",
+            "50",
+            "50"
+          ],
+          [
+            "100",
+            null,
+            "100"
+          ],
+          [
+            "250",
+            "250",
+            "500"
+          ],
+          [
+            "010",
+            "10",
+            "20"
+          ]
+        ],
+        "style": "grid",
+        "row_height": 42,
+        "header_size": 9,
+        "value_size": 11,
+        "group_header": "Account balances"
+      }
+    ],
+    "non_table_page": true
+  }
+]

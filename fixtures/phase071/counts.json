@@ -1,0 +1,68 @@
+{
+  "train": {
+    "families": {
+      "orchid": {
+        "documents": 3,
+        "tokens": 30
+      },
+      "cedar": {
+        "documents": 3,
+        "tokens": 39
+      },
+      "pearl": {
+        "documents": 3,
+        "tokens": 30
+      },
+      "maple": {
+        "documents": 3,
+        "tokens": 30
+      },
+      "harvest": {
+        "documents": 3,
+        "tokens": 24
+      },
+      "lagoon": {
+        "documents": 3,
+        "tokens": 27
+      }
+    },
+    "documents": 18,
+    "tokens": 180
+  },
+  "validation": {
+    "families": {
+      "saffron": {
+        "documents": 3,
+        "tokens": 30
+      },
+      "birch": {
+        "documents": 3,
+        "tokens": 21
+      },
+      "coral": {
+        "documents": 3,
+        "tokens": 33
+      }
+    },
+    "documents": 9,
+    "tokens": 84
+  },
+  "heldout": {
+    "families": {
+      "indigo": {
+        "documents": 3,
+        "tokens": 42
+      },
+      "willow": {
+        "documents": 3,
+        "tokens": 30
+      },
+      "topaz": {
+        "documents": 3,
+        "tokens": 39
+      }
+    },
+    "documents": 9,
+    "tokens": 111
+  }
+}
