@@ -145,3 +145,30 @@ Open `http://127.0.0.1:8765`, choose a PDF and select a value to highlight its s
 Image-only pages are displayed with a visible **human review required** warning. The viewer does not run OCR, edit values, persist reviews or export results. OCR remains experimental. This local server is a research prototype and is not designed for public network deployment or untrusted multi-user use.
 
 On the saved Phase 03.1 `quartz-2.pdf` reproduction, the frozen parser emitted one 994-character token and missed 7/8 expected values. The repaired parser emitted nine tokens, with 0 missing and one extra. It preserved 4/8 expected numeric strings exactly and assigned no correct header–value pairs. This known failure case was used for debugging, so it is not an independent evaluation.
+
+## Phase 04.1 · Local web workspace
+
+The new Next.js workspace uses the existing `geometry_v2` extractor through a local FastAPI service. PDF.js renders the original PDF in the browser; selecting a value highlights its source coordinates. English and Persian controls switch the interface direction. The original Python viewer above and all extraction engines remain available.
+
+Use Python 3.12 or 3.13 and Node.js 20 or newer. From the repository root:
+
+```bash
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-web.txt
+cd frontend
+npm install
+cd ..
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
+In a second terminal:
+
+```bash
+cd frontend
+npm run dev -- --hostname 127.0.0.1
+```
+
+Open http://127.0.0.1:3000. For verification, from the repository root run `python -m pytest -q`; then `cd frontend && npm run build && npx playwright install chromium && npm run test:e2e`. The integration test starts both services and requires ports 3000 and 8000 to be free.
+
+Only run these development services on loopback. The API accepts PDFs up to 10 MiB and 30 pages, rejects rotated or cropped pages, and processes bytes in memory. It detects scans by the absence of selectable text, so mixed pages can be misclassified. OCR is experimental and is not run here; scanned pages require human review. Extraction is limited to the supported layouts and can omit or misassociate values; verify every result against the source. This is a local foundation, not a hardened public multi-user service.
