@@ -1,0 +1,947 @@
+{
+  "id": "persian_rezaeian_2012_p7",
+  "filename": "brieflands-76899.pdf",
+  "page_index": 6,
+  "source": "https://brieflands.com/journals/jjcmb/articles/76899.pdf",
+  "rights": "CC BY-NC 4.0; https://brieflands.com/journals/jjcmb/articles/76899",
+  "headers": {
+    "row": {
+      "text": "ردیف",
+      "bbox": [
+        206.16,
+        728.85,
+        227.33,
+        739.89
+      ]
+    },
+    "count": {
+      "text": "تعداد استناد",
+      "bbox": [
+        348.48,
+        728.85,
+        389.5,
+        739.89
+      ]
+    }
+  },
+  "sha256": "12cf5219473f9cf1f7425fb1f620872a826b0d62c32b599e9f28e633a02424b1",
+  "page_size": [
+    595,
+    842
+  ],
+  "annotations": [
+    {
+      "id": "persian_rezaeian_2012_p7:n001",
+      "encoded_text": "367",
+      "visual_representation": "367",
+      "normalized_value": "367",
+      "region": [
+        71.666672,
+        794.666687,
+        85.666672,
+        806.0
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n002",
+      "encoded_text": "4",
+      "visual_representation": "4",
+      "normalized_value": "4",
+      "region": [
+        488.666687,
+        757.333313,
+        494.666687,
+        768.666687
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n003",
+      "encoded_text": "١",
+      "visual_representation": "۱",
+      "normalized_value": "1",
+      "region": [
+        213.666672,
+        709.0,
+        221.333344,
+        722.666687
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r01",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        706.55,
+        234.5,
+        725.5
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n004",
+      "encoded_text": "٤٤٩",
+      "visual_representation": "۴۴۹",
+      "normalized_value": "449",
+      "region": [
+        361.333344,
+        709.0,
+        378.333344,
+        722.666687
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r01",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        706.55,
+        396.5,
+        725.5
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n005",
+      "encoded_text": "٢",
+      "visual_representation": "۲",
+      "normalized_value": "2",
+      "region": [
+        213.666672,
+        690.0,
+        221.333344,
+        703.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r02",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        687.6,
+        234.5,
+        706.55
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n006",
+      "encoded_text": "١٨٩",
+      "visual_representation": "۱۸۹",
+      "normalized_value": "189",
+      "region": [
+        361.333344,
+        690.0,
+        378.333344,
+        703.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r02",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        687.6,
+        396.5,
+        706.55
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n007",
+      "encoded_text": "٣",
+      "visual_representation": "۳",
+      "normalized_value": "3",
+      "region": [
+        213.666672,
+        671.0,
+        221.333344,
+        684.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r03",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        668.65,
+        234.5,
+        687.6
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n008",
+      "encoded_text": "١٨٧",
+      "visual_representation": "۱۸۷",
+      "normalized_value": "187",
+      "region": [
+        361.333344,
+        671.0,
+        378.333344,
+        684.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r03",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        668.65,
+        396.5,
+        687.6
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n009",
+      "encoded_text": "٤",
+      "visual_representation": "۴",
+      "normalized_value": "4",
+      "region": [
+        213.666672,
+        652.0,
+        221.333344,
+        665.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r04",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        649.7,
+        234.5,
+        668.65
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n010",
+      "encoded_text": "١٨٣",
+      "visual_representation": "۱۸۳",
+      "normalized_value": "183",
+      "region": [
+        361.333344,
+        652.0,
+        378.333344,
+        665.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r04",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        649.7,
+        396.5,
+        668.65
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n011",
+      "encoded_text": "٥",
+      "visual_representation": "۵",
+      "normalized_value": "5",
+      "region": [
+        213.666672,
+        633.0,
+        221.333344,
+        646.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r05",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        630.75,
+        234.5,
+        649.7
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n012",
+      "encoded_text": "١٨٢",
+      "visual_representation": "۱۸۲",
+      "normalized_value": "182",
+      "region": [
+        361.333344,
+        633.0,
+        378.333344,
+        646.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r05",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        630.75,
+        396.5,
+        649.7
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n013",
+      "encoded_text": "٦",
+      "visual_representation": "۶",
+      "normalized_value": "6",
+      "region": [
+        213.666672,
+        614.333313,
+        221.333344,
+        627.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r06",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        611.8,
+        234.5,
+        630.75
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n014",
+      "encoded_text": "١٨٢",
+      "visual_representation": "۱۸۲",
+      "normalized_value": "182",
+      "region": [
+        361.333344,
+        614.333313,
+        378.333344,
+        627.666626
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r06",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        611.8,
+        396.5,
+        630.75
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n015",
+      "encoded_text": "٧",
+      "visual_representation": "۷",
+      "normalized_value": "7",
+      "region": [
+        213.666672,
+        595.333313,
+        221.333344,
+        609.0
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r07",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        592.85,
+        234.5,
+        611.8
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n016",
+      "encoded_text": "١٤٢",
+      "visual_representation": "۱۴۲",
+      "normalized_value": "142",
+      "region": [
+        361.333344,
+        595.333313,
+        378.333344,
+        609.0
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r07",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        592.85,
+        396.5,
+        611.8
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n017",
+      "encoded_text": "٨",
+      "visual_representation": "۸",
+      "normalized_value": "8",
+      "region": [
+        213.666672,
+        576.333313,
+        221.333344,
+        590.0
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r08",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        573.9,
+        234.5,
+        592.85
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n018",
+      "encoded_text": "١٣٩",
+      "visual_representation": "۱۳۹",
+      "normalized_value": "139",
+      "region": [
+        361.333344,
+        576.333313,
+        378.333344,
+        590.0
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r08",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        573.9,
+        396.5,
+        592.85
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n019",
+      "encoded_text": "٩",
+      "visual_representation": "۹",
+      "normalized_value": "9",
+      "region": [
+        213.666672,
+        557.333313,
+        221.333344,
+        571.0
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r09",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        554.95,
+        234.5,
+        573.9
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n020",
+      "encoded_text": "١١٣",
+      "visual_representation": "۱۱۳",
+      "normalized_value": "113",
+      "region": [
+        361.333344,
+        557.333313,
+        378.333344,
+        571.0
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r09",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        554.95,
+        396.5,
+        573.9
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n021",
+      "encoded_text": "١٠",
+      "visual_representation": "۱۰",
+      "normalized_value": "10",
+      "region": [
+        211.333344,
+        538.333313,
+        223.0,
+        552.0
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r10",
+      "column_id": "row",
+      "cell_region": [
+        198.5,
+        536.0,
+        234.5,
+        554.95
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n022",
+      "encoded_text": "١٠٤",
+      "visual_representation": "۱۰۴",
+      "normalized_value": "104",
+      "region": [
+        361.333344,
+        538.333313,
+        378.333344,
+        552.0
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r10",
+      "column_id": "count",
+      "cell_region": [
+        341.5,
+        536.0,
+        396.5,
+        554.95
+      ],
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n023",
+      "encoded_text": "۱۳۷۵",
+      "visual_representation": "۱۳۷۵",
+      "normalized_value": "1375",
+      "region": [
+        90.666672,
+        476.0,
+        111.0,
+        488.0
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n024",
+      "encoded_text": "۱۳۷۹",
+      "visual_representation": "۱۳۷۹",
+      "normalized_value": "1379",
+      "region": [
+        143.0,
+        456.0,
+        163.333344,
+        468.0
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n025",
+      "encoded_text": "۱۳۸۱",
+      "visual_representation": "۱۳۸۱",
+      "normalized_value": "1381",
+      "region": [
+        256.333344,
+        436.0,
+        276.333344,
+        448.0
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n026",
+      "encoded_text": "۱۰",
+      "visual_representation": "۱۰",
+      "normalized_value": "10",
+      "region": [
+        165.333344,
+        415.666656,
+        176.666672,
+        427.666656
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n027",
+      "encoded_text": "۱۳۶۵",
+      "visual_representation": "۱۳۶۵",
+      "normalized_value": "1365",
+      "region": [
+        333.333344,
+        415.666656,
+        353.666687,
+        427.666656
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n028",
+      "encoded_text": "۱۳۷۳",
+      "visual_representation": "۱۳۷۳",
+      "normalized_value": "1373",
+      "region": [
+        414.0,
+        395.666656,
+        434.333344,
+        407.666656
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n029",
+      "encoded_text": "۱۳۷۸",
+      "visual_representation": "۱۳۷۸",
+      "normalized_value": "1378",
+      "region": [
+        331.666687,
+        375.666656,
+        352.0,
+        387.666656
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n030",
+      "encoded_text": "۱۳۷۳",
+      "visual_representation": "۱۳۷۳",
+      "normalized_value": "1373",
+      "region": [
+        499.666687,
+        375.666656,
+        520.0,
+        387.666656
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n031",
+      "encoded_text": "۱۳۸۱",
+      "visual_representation": "۱۳۸۱",
+      "normalized_value": "1381",
+      "region": [
+        407.333344,
+        355.666656,
+        427.666687,
+        367.666656
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n032",
+      "encoded_text": "۲۰۰۰",
+      "visual_representation": "۲۰۰۰",
+      "normalized_value": "2000",
+      "region": [
+        332.0,
+        335.333313,
+        352.333344,
+        347.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n033",
+      "encoded_text": "۱۳۸۷",
+      "visual_representation": "۱۳۸۷",
+      "normalized_value": "1387",
+      "region": [
+        468.666687,
+        335.333313,
+        489.0,
+        347.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n034",
+      "encoded_text": "۲۰۰۱",
+      "visual_representation": "۲۰۰۱",
+      "normalized_value": "2001",
+      "region": [
+        389.0,
+        315.333313,
+        409.333344,
+        327.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n035",
+      "encoded_text": "۲۰۰۴",
+      "visual_representation": "۲۰۰۴",
+      "normalized_value": "2004",
+      "region": [
+        477.333344,
+        295.333313,
+        497.666687,
+        307.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n036",
+      "encoded_text": "۱۳۸۸",
+      "visual_representation": "۱۳۸۸",
+      "normalized_value": "1388",
+      "region": [
+        499.666687,
+        275.0,
+        520.0,
+        287.0
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n037",
+      "encoded_text": "۶",
+      "visual_representation": "۶",
+      "normalized_value": "6",
+      "region": [
+        232.0,
+        231.333313,
+        238.0,
+        243.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n038",
+      "encoded_text": "۹۴",
+      "visual_representation": "۹۴",
+      "normalized_value": "94",
+      "region": [
+        243.333344,
+        211.333313,
+        254.666672,
+        223.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n039",
+      "encoded_text": "۶",
+      "visual_representation": "۶",
+      "normalized_value": "6",
+      "region": [
+        137.333344,
+        191.0,
+        143.333344,
+        203.0
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n040",
+      "encoded_text": "۱۳۸۴",
+      "visual_representation": "۱۳۸۴",
+      "normalized_value": "1384",
+      "region": [
+        378.333344,
+        154.333313,
+        398.666687,
+        166.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n041",
+      "encoded_text": "۱۳۸۷",
+      "visual_representation": "۱۳۸۷",
+      "normalized_value": "1387",
+      "region": [
+        419.333344,
+        134.333313,
+        439.666687,
+        146.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n042",
+      "encoded_text": "1391",
+      "visual_representation": "1391",
+      "normalized_value": "1391",
+      "region": [
+        179.333344,
+        50.333313,
+        197.666672,
+        62.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    },
+    {
+      "id": "persian_rezaeian_2012_p7:n043",
+      "encoded_text": "2",
+      "visual_representation": "2",
+      "normalized_value": "2",
+      "region": [
+        225.333344,
+        50.333313,
+        230.666672,
+        62.333313
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "AI-assisted visual review supplied; source digit identity and region geometry mechanically checked; human visual check pending"
+    }
+  ],
+  "status": "frozen for AI-assisted exploratory two-page pilot; not human-verified; see docs/phase081-freeze.md",
+  "coordinate_convention": "PDF points, bottom-left origin; containing regions, not glyph bounds",
+  "rotation": 0,
+  "crop_box": [
+    0,
+    0,
+    595,
+    842
+  ],
+  "table_id": "t01",
+  "columns": {
+    "row": {
+      "header_text": "ردیف",
+      "header_region": [
+        198,
+        725.5,
+        234.5,
+        752.5
+      ]
+    },
+    "title": {
+      "header_text": "عناوین مجلات",
+      "header_region": [
+        234.5,
+        725.5,
+        341.5,
+        752.5
+      ]
+    },
+    "count": {
+      "header_text": "تعداد استناد",
+      "header_region": [
+        341.5,
+        725.5,
+        397,
+        752.5
+      ]
+    }
+  }
+}

@@ -1,0 +1,1617 @@
+{
+  "id": "english_cdc_nndss_2023_p1",
+  "filename": "cdc-251097.pdf",
+  "page_index": 0,
+  "source": "https://stacks.cdc.gov/view/cdc/251097/cdc_251097_DS1.pdf",
+  "rights": "CDC Stacks public domain notice, attribution and CDC terms: https://stacks.cdc.gov/view/cdc/251097",
+  "headers": {
+    "count": {
+      "text": "Case Count",
+      "bbox": [
+        400.06,
+        699.45,
+        434.2,
+        705.95
+      ]
+    },
+    "rate": {
+      "text": "Rate",
+      "bbox": [
+        521.3,
+        699.45,
+        535.09,
+        705.95
+      ]
+    }
+  },
+  "sha256": "12ea35fc4fe1b7c228d6b13c5ef9c9f2e689d44adf4c1f1056a072268f61dd16",
+  "page_size": [
+    612.0,
+    792.0
+  ],
+  "annotations": [
+    {
+      "id": "english_cdc_nndss_2023_p1:n001",
+      "encoded_text": "1",
+      "visual_representation": "1",
+      "normalized_value": "1",
+      "region": [
+        54.124,
+        718.492,
+        60.436,
+        728.492
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n002",
+      "encoded_text": "100,000",
+      "visual_representation": "100,000",
+      "normalized_value": "100,000",
+      "region": [
+        268.116,
+        718.492,
+        297.724,
+        728.492
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n003",
+      "encoded_text": "2023",
+      "visual_representation": "2023",
+      "normalized_value": "2023",
+      "region": [
+        526.996,
+        718.492,
+        546.244,
+        728.492
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n004",
+      "encoded_text": "150",
+      "visual_representation": "150",
+      "normalized_value": "150",
+      "region": [
+        458.25,
+        659.119,
+        470.76,
+        667.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r03",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        657,
+        472.5,
+        670
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n005",
+      "encoded_text": "0.04",
+      "visual_representation": "0.04",
+      "normalized_value": "0.04",
+      "region": [
+        567.9,
+        659.119,
+        581.821,
+        667.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r03",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        657,
+        584,
+        670
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n006",
+      "encoded_text": "7",
+      "visual_representation": "7",
+      "normalized_value": "7",
+      "region": [
+        465.25,
+        633.119,
+        470.753,
+        641.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r05",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        631,
+        472.5,
+        644
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n007",
+      "encoded_text": "0.00",
+      "visual_representation": "0.00",
+      "normalized_value": "0.00",
+      "region": [
+        567.9,
+        633.119,
+        581.821,
+        641.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r05",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        631,
+        584,
+        644
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n008",
+      "encoded_text": "20",
+      "visual_representation": "20",
+      "normalized_value": "20",
+      "region": [
+        461.75,
+        594.119,
+        470.757,
+        602.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r08",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        592,
+        472.5,
+        605
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n009",
+      "encoded_text": "0.01",
+      "visual_representation": "0.01",
+      "normalized_value": "0.01",
+      "region": [
+        567.9,
+        594.119,
+        581.821,
+        602.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r08",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        592,
+        584,
+        605
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n010",
+      "encoded_text": "7",
+      "visual_representation": "7",
+      "normalized_value": "7",
+      "region": [
+        465.25,
+        581.119,
+        470.753,
+        589.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r09",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        579,
+        472.5,
+        592
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n011",
+      "encoded_text": "0.00",
+      "visual_representation": "0.00",
+      "normalized_value": "0.00",
+      "region": [
+        567.9,
+        581.119,
+        581.821,
+        589.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r09",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        579,
+        584,
+        592
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n012",
+      "encoded_text": "34",
+      "visual_representation": "34",
+      "normalized_value": "34",
+      "region": [
+        461.75,
+        555.119,
+        470.757,
+        563.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r11",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        553,
+        472.5,
+        566
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n013",
+      "encoded_text": "0.01",
+      "visual_representation": "0.01",
+      "normalized_value": "0.01",
+      "region": [
+        567.9,
+        555.119,
+        581.821,
+        563.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r11",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        553,
+        584,
+        566
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n014",
+      "encoded_text": "1",
+      "visual_representation": "1",
+      "normalized_value": "1",
+      "region": [
+        465.25,
+        542.119,
+        470.753,
+        550.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r12",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        540,
+        472.5,
+        553
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n015",
+      "encoded_text": "0.00",
+      "visual_representation": "0.00",
+      "normalized_value": "0.00",
+      "region": [
+        567.9,
+        542.119,
+        581.821,
+        550.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r12",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        540,
+        584,
+        553
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n016",
+      "encoded_text": "47",
+      "visual_representation": "47",
+      "normalized_value": "47",
+      "region": [
+        461.75,
+        516.119,
+        470.757,
+        524.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r14",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        514,
+        472.5,
+        527
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n017",
+      "encoded_text": "0.01",
+      "visual_representation": "0.01",
+      "normalized_value": "0.01",
+      "region": [
+        567.9,
+        516.119,
+        581.821,
+        524.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r14",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        514,
+        584,
+        527
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n018",
+      "encoded_text": "2",
+      "visual_representation": "2",
+      "normalized_value": "2",
+      "region": [
+        465.25,
+        503.118,
+        470.753,
+        511.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r15",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        501,
+        472.5,
+        514
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n019",
+      "encoded_text": "0.00",
+      "visual_representation": "0.00",
+      "normalized_value": "0.00",
+      "region": [
+        567.9,
+        503.118,
+        581.821,
+        511.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r15",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        501,
+        584,
+        514
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n020",
+      "encoded_text": "14",
+      "visual_representation": "14",
+      "normalized_value": "14",
+      "region": [
+        461.75,
+        477.118,
+        470.757,
+        485.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r17",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        475,
+        472.5,
+        488
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n021",
+      "encoded_text": "0.00",
+      "visual_representation": "0.00",
+      "normalized_value": "0.00",
+      "region": [
+        567.9,
+        477.118,
+        581.821,
+        485.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r17",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        475,
+        584,
+        488
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n022",
+      "encoded_text": "7",
+      "visual_representation": "7",
+      "normalized_value": "7",
+      "region": [
+        465.25,
+        464.118,
+        470.753,
+        472.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r18",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        462,
+        472.5,
+        475
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n023",
+      "encoded_text": "0.00",
+      "visual_representation": "0.00",
+      "normalized_value": "0.00",
+      "region": [
+        567.9,
+        464.118,
+        581.821,
+        472.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r18",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        462,
+        584,
+        475
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n024",
+      "encoded_text": "1,791",
+      "visual_representation": "1,791",
+      "normalized_value": "1,791",
+      "region": [
+        453.33,
+        438.118,
+        470.755,
+        446.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r20",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        436,
+        472.5,
+        449
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n025",
+      "encoded_text": "0.53",
+      "visual_representation": "0.53",
+      "normalized_value": "0.53",
+      "region": [
+        567.9,
+        438.118,
+        581.821,
+        446.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r20",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        436,
+        584,
+        449
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n026",
+      "encoded_text": "839",
+      "visual_representation": "839",
+      "normalized_value": "839",
+      "region": [
+        458.25,
+        425.118,
+        470.76,
+        433.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r21",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        423,
+        472.5,
+        436
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n027",
+      "encoded_text": "0.25",
+      "visual_representation": "0.25",
+      "normalized_value": "0.25",
+      "region": [
+        567.9,
+        425.118,
+        581.821,
+        433.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r21",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        423,
+        584,
+        436
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n028",
+      "encoded_text": "3,116",
+      "visual_representation": "3,116",
+      "normalized_value": "3,116",
+      "region": [
+        453.33,
+        360.118,
+        470.755,
+        368.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r26",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        358,
+        472.5,
+        371
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n029",
+      "encoded_text": "1.08",
+      "visual_representation": "1.08",
+      "normalized_value": "1.08",
+      "region": [
+        567.9,
+        360.118,
+        581.821,
+        368.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r26",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        358,
+        584,
+        371
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n030",
+      "encoded_text": "470",
+      "visual_representation": "470",
+      "normalized_value": "470",
+      "region": [
+        458.25,
+        347.118,
+        470.76,
+        355.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r27",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        345,
+        472.5,
+        358
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n031",
+      "encoded_text": "0.16",
+      "visual_representation": "0.16",
+      "normalized_value": "0.16",
+      "region": [
+        567.9,
+        347.118,
+        581.821,
+        355.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r27",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        345,
+        584,
+        358
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n032",
+      "encoded_text": "3,586",
+      "visual_representation": "3,586",
+      "normalized_value": "3,586",
+      "region": [
+        453.33,
+        334.118,
+        470.755,
+        342.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r28",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        332,
+        472.5,
+        345
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n033",
+      "encoded_text": "1.24",
+      "visual_representation": "1.24",
+      "normalized_value": "1.24",
+      "region": [
+        567.9,
+        334.118,
+        581.821,
+        342.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r28",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        332,
+        584,
+        345
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n034",
+      "encoded_text": "17",
+      "visual_representation": "17",
+      "normalized_value": "17",
+      "region": [
+        461.75,
+        308.118,
+        470.757,
+        316.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r30",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        306,
+        472.5,
+        319
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n035",
+      "encoded_text": "0.01",
+      "visual_representation": "0.01",
+      "normalized_value": "0.01",
+      "region": [
+        567.9,
+        308.118,
+        581.821,
+        316.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r30",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        306,
+        584,
+        319
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n036",
+      "encoded_text": "174",
+      "visual_representation": "174",
+      "normalized_value": "174",
+      "region": [
+        458.25,
+        295.118,
+        470.76,
+        303.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r31",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        293,
+        472.5,
+        306
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n037",
+      "encoded_text": "4.77",
+      "visual_representation": "4.77",
+      "normalized_value": "4.77",
+      "region": [
+        567.9,
+        295.118,
+        581.821,
+        303.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r31",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        293,
+        584,
+        306
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n038",
+      "encoded_text": "14",
+      "visual_representation": "14",
+      "normalized_value": "14",
+      "region": [
+        461.75,
+        282.118,
+        470.757,
+        290.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r32",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        280,
+        472.5,
+        293
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n039",
+      "encoded_text": "0.00",
+      "visual_representation": "0.00",
+      "normalized_value": "0.00",
+      "region": [
+        567.9,
+        282.118,
+        581.821,
+        290.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r32",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        280,
+        584,
+        293
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n040",
+      "encoded_text": "205",
+      "visual_representation": "205",
+      "normalized_value": "205",
+      "region": [
+        458.25,
+        269.118,
+        470.76,
+        277.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r33",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        267,
+        472.5,
+        280
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n041",
+      "encoded_text": "0.06",
+      "visual_representation": "0.06",
+      "normalized_value": "0.06",
+      "region": [
+        567.9,
+        269.118,
+        581.821,
+        277.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r33",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        267,
+        584,
+        280
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n042",
+      "encoded_text": "145",
+      "visual_representation": "145",
+      "normalized_value": "145",
+      "region": [
+        458.25,
+        256.118,
+        470.76,
+        264.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r34",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        254,
+        472.5,
+        267
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n043",
+      "encoded_text": "0.04",
+      "visual_representation": "0.04",
+      "normalized_value": "0.04",
+      "region": [
+        567.9,
+        256.118,
+        581.821,
+        264.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r34",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        254,
+        584,
+        267
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n044",
+      "encoded_text": "81,547",
+      "visual_representation": "81,547",
+      "normalized_value": "81,547",
+      "region": [
+        449.83,
+        243.119,
+        470.758,
+        251.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r35",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        241,
+        472.5,
+        254
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n045",
+      "encoded_text": "24.35",
+      "visual_representation": "24.35",
+      "normalized_value": "24.35",
+      "region": [
+        564.39,
+        243.119,
+        581.814,
+        251.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r35",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        241,
+        584,
+        254
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n046",
+      "encoded_text": "3,200",
+      "visual_representation": "3,200",
+      "normalized_value": "3,200",
+      "region": [
+        453.33,
+        217.119,
+        470.755,
+        225.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r37",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        215,
+        472.5,
+        228
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n047",
+      "encoded_text": "1.04",
+      "visual_representation": "1.04",
+      "normalized_value": "1.04",
+      "region": [
+        567.9,
+        217.119,
+        581.821,
+        225.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r37",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        215,
+        584,
+        228
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n048",
+      "encoded_text": "4,366",
+      "visual_representation": "4,366",
+      "normalized_value": "4,366",
+      "region": [
+        453.33,
+        204.119,
+        470.755,
+        212.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r38",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        202,
+        472.5,
+        215
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n049",
+      "encoded_text": "1.30",
+      "visual_representation": "1.30",
+      "normalized_value": "1.30",
+      "region": [
+        567.9,
+        204.119,
+        581.821,
+        212.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r38",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        202,
+        584,
+        215
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n050",
+      "encoded_text": "6,910",
+      "visual_representation": "6,910",
+      "normalized_value": "6,910",
+      "region": [
+        453.33,
+        191.119,
+        470.755,
+        199.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r39",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        189,
+        472.5,
+        202
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n051",
+      "encoded_text": "2.50",
+      "visual_representation": "2.50",
+      "normalized_value": "2.50",
+      "region": [
+        567.9,
+        191.119,
+        581.821,
+        199.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r39",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        189,
+        584,
+        202
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n052",
+      "encoded_text": "4",
+      "visual_representation": "4",
+      "normalized_value": "4",
+      "region": [
+        465.25,
+        178.119,
+        470.753,
+        186.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r40",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        176,
+        472.5,
+        189
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n053",
+      "encoded_text": "0.00",
+      "visual_representation": "0.00",
+      "normalized_value": "0.00",
+      "region": [
+        567.9,
+        178.119,
+        581.821,
+        186.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r40",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        176,
+        584,
+        189
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n054",
+      "encoded_text": "1,648,444",
+      "visual_representation": "1,648,444",
+      "normalized_value": "1,648,444",
+      "region": [
+        441.41,
+        165.119,
+        470.755,
+        173.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r41",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        163,
+        472.5,
+        176
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n055",
+      "encoded_text": "492.20",
+      "visual_representation": "492.20",
+      "normalized_value": "492.20",
+      "region": [
+        560.89,
+        165.119,
+        581.818,
+        173.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r41",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        163,
+        584,
+        176
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n056",
+      "encoded_text": "19",
+      "visual_representation": "19",
+      "normalized_value": "19",
+      "region": [
+        461.75,
+        152.119,
+        470.757,
+        160.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r42",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        150,
+        472.5,
+        163
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n057",
+      "encoded_text": "0.01",
+      "visual_representation": "0.01",
+      "normalized_value": "0.01",
+      "region": [
+        567.9,
+        152.119,
+        581.821,
+        160.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r42",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        150,
+        584,
+        163
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n058",
+      "encoded_text": "20,685",
+      "visual_representation": "20,685",
+      "normalized_value": "20,685",
+      "region": [
+        449.83,
+        126.118,
+        470.758,
+        134.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r44",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        124,
+        472.5,
+        137
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n059",
+      "encoded_text": "14.65",
+      "visual_representation": "14.65",
+      "normalized_value": "14.65",
+      "region": [
+        564.39,
+        126.118,
+        581.814,
+        134.619
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r44",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        124,
+        584,
+        137
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n060",
+      "encoded_text": "327",
+      "visual_representation": "327",
+      "normalized_value": "327",
+      "region": [
+        458.25,
+        113.118,
+        470.76,
+        121.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r45",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        111,
+        472.5,
+        124
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n061",
+      "encoded_text": "0.23",
+      "visual_representation": "0.23",
+      "normalized_value": "0.23",
+      "region": [
+        567.9,
+        113.118,
+        581.821,
+        121.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r45",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        111,
+        584,
+        124
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n062",
+      "encoded_text": "21,012",
+      "visual_representation": "21,012",
+      "normalized_value": "21,012",
+      "region": [
+        449.83,
+        100.118,
+        470.758,
+        108.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r46",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        98,
+        472.5,
+        111
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n063",
+      "encoded_text": "14.88",
+      "visual_representation": "14.88",
+      "normalized_value": "14.88",
+      "region": [
+        564.39,
+        100.118,
+        581.814,
+        108.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r46",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        98,
+        584,
+        111
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n064",
+      "encoded_text": "2019",
+      "visual_representation": "2019",
+      "normalized_value": "2019",
+      "region": [
+        89.766,
+        87.118,
+        105.779,
+        95.618
+      ],
+      "classification": "table_row_label",
+      "table_id": "t01",
+      "row_id": "r47",
+      "column_id": "disease",
+      "cell_region": [
+        28,
+        85,
+        361.5,
+        98
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n065",
+      "encoded_text": "19",
+      "visual_representation": "19",
+      "normalized_value": "19",
+      "region": [
+        129.37,
+        87.118,
+        138.377,
+        95.618
+      ],
+      "classification": "table_row_label",
+      "table_id": "t01",
+      "row_id": "r47",
+      "column_id": "disease",
+      "cell_region": [
+        28,
+        85,
+        361.5,
+        98
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n066",
+      "encoded_text": "4,896,251",
+      "visual_representation": "4,896,251",
+      "normalized_value": "4,896,251",
+      "region": [
+        441.41,
+        74.118,
+        470.755,
+        82.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r48",
+      "column_id": "count",
+      "cell_region": [
+        361.5,
+        72,
+        472.5,
+        85
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n067",
+      "encoded_text": "1706.69",
+      "visual_representation": "1706.69",
+      "normalized_value": "1706.69",
+      "region": [
+        557.39,
+        74.118,
+        581.822,
+        82.618
+      ],
+      "classification": "table_cell",
+      "table_id": "t01",
+      "row_id": "r48",
+      "column_id": "rate",
+      "cell_region": [
+        472.5,
+        72,
+        584,
+        85
+      ],
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1:n068",
+      "encoded_text": "1",
+      "visual_representation": "1",
+      "normalized_value": "1",
+      "region": [
+        311.705,
+        13.143,
+        317.478,
+        22.143
+      ],
+      "classification": "non_table",
+      "table_id": null,
+      "row_id": null,
+      "column_id": null,
+      "cell_region": null,
+      "review": "independent AI-assisted visual review supplied; human verification and independent coordinate audit pending"
+    }
+  ],
+  "status": "frozen for AI-assisted exploratory two-page pilot; not human-verified; see docs/phase081-freeze.md",
+  "coordinate_convention": "PDF points, bottom-left origin; containing regions, not glyph bounds",
+  "rotation": 0,
+  "crop_box": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "table_id": "t01",
+  "columns": {
+    "disease": {
+      "header_text": "Disease",
+      "header_region": [
+        28,
+        696,
+        361.5,
+        708
+      ]
+    },
+    "count": {
+      "header_text": "Case Count",
+      "header_region": [
+        361.5,
+        696,
+        472.5,
+        708
+      ]
+    },
+    "rate": {
+      "header_text": "Rate",
+      "header_region": [
+        472.5,
+        696,
+        584,
+        708
+      ]
+    }
+  }
+}

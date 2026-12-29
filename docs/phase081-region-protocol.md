@@ -1,0 +1,21 @@
+# Phase 08.1 real-document region pilot protocol
+
+This protocol is fixed before model inference or tuning. It concerns only the selected Persian and English pages. It measures region and association behaviour, not glyph outlines, and its results must not be combined with the exact-box synthetic benchmark.
+
+The audit requirements below remain the standard for a human-reviewed benchmark. The user has separately authorised the limited AI-reviewed exploratory freeze documented in `docs/phase081-freeze.md`; that freeze does not satisfy or replace those requirements. No inference is authorised by that freeze.
+
+## Annotation
+
+Annotate every visible run of decimal digits, including numbers in titles, prose, page furniture and table row labels. A run can include an internal decimal point, comma, slash or hyphen only when visually part of the same number; surrounding punctuation is excluded. Record the PDF-extracted encoded text, a visual transcription, and a digit-normalised value separately. Visual shape does not establish a Unicode code point. Record uncertainties instead of guessing. Table data and row identifiers have stable page, table, row and column IDs; other spans have stable page-local IDs and a contextual classification. Record table cell and leaf header regions, including row labels where applicable. Token regions are visually checked rectangles containing the complete token and excluding other numeric tokens; slight surrounding non-numeric ink is allowed. Regions are not glyph-accurate or ink outlines. Coordinates are PDF points, bottom-left origin, with page crop and rotation recorded. Source hash and page index bind the annotation to the page.
+
+Digit runs embedded in a text label are included in the inventory as separate spans, even when adjacent to letters or a hyphen belonging to the label. They are label fragments, not quantitative data and not positive numeric-header associations. In the CDC page, E064 (`2019`) and E065 (`19`) are such fragments in the Disease cell. Report them separately from table data and non-table spans; do not associate either with Case Count or Rate. This rule is fixed before inference.
+
+## Independent audit and freeze
+
+A separate page-level visual pass, performed without relying on the annotation list for discovery, inventories numeric runs and table structure, then compares them to the annotations. A separate coordinate pass checks each region on the rendered page, its token and cell membership, header identity and uniqueness. Record reviewer and method; automated checks and AI visual inspection must never be labelled human verification. Resolve omissions and errors and repeat affected checks. Unreadable or ambiguous cases remain explicitly unresolved. Freeze requires completed annotations, an independent coverage and coordinate audit, recorded unresolved cases, source hashes and mechanical validation. Freeze records must truthfully identify the independence and nature of review; an automated check alone does not establish visual completeness.
+
+## Prediction matching (fixed before scoring)
+
+Match only on the same source hash and page. Normalise decimal digits without changing other characters; require exact normalised token identity, including separators. A candidate region must have its centre inside the annotated token region and intersection area at least 50% of each region. Candidate boxes must have positive area and valid page coordinates. Accept a match only when it is the unique eligible pair for both prediction and annotation; competing, tied, split, merged, or otherwise ambiguous matches are unresolved, not optimistically assigned. No proximity-based fallback. Compare table association using the matched token's stable row/column and physical header identity; table header regions are independently checked rather than inferred from the prediction. Report unresolved, unmatched and invalid predictions separately, along with denominator and coverage. Non-table tokens are negatives. No scoring is authorised until the pilot has been audited and frozen.
+
+For centre containment, points on the annotation rectangle boundary count as inside. Intersection is measured by area, so touching edges alone do not produce a match. Label fragments are separately accounted for and are not positive numeric-header pairs.
