@@ -59,3 +59,22 @@ Five templates contribute four documents each. Three templates are for developme
 Phase 01 covers one horizontal table per page, a single header line and single-token numeric cells. Cases share one renderer, font and row spacing. Templates are authored locally and visible in the repository. This small, non-blind benchmark cannot establish general reliability on real documents. Arbitrary bidirectional runs, logical-order encodings, fragmented values, merged cells, rotated text and scans are outside scope. No OCR, training, uploads or hosted inference are involved.
 
 Next, test borderless column detection on fresh templates with a locked evaluation protocol. Later work could add evidence highlighting, human correction and reviewed export. Production readiness remains unassessed.
+
+## Phase 02 · Borderless experiment
+
+`geometry_v2` keeps the Phase 01 methods intact. For ruled tables it uses the original geometry method. For borderless tables it clusters values whose horizontal boxes overlap across at least two rows, then associates header words with nearby clusters. Ties, unsupported labels, singleton clusters and clusters containing multiple values in one row result in abstention. The thresholds are heuristics, not calibrated confidence estimates. Different alignment between rows can break clustering. Nearby unrelated headers can still be assigned incorrectly, including with an `assigned` status. Review all outputs before use.
+
+The new corpus is in [fixtures/phase02](fixtures/phase02/). Its three development and two held-out templates were fixed before implementing the method. They use the same font and basic page layout as Phase 01, so they are not independent of the overall generator design. An additional isolated ambiguous PDF tests abstention but is not included in the benchmark. This limits the uncertainty assessment.
+
+Run the development-only evaluation while modifying the method, then run all tests and the paired report:
+
+```bash
+python fixtures/phase02/generate.py
+python fixtures/phase02/generate_ambiguous.py
+python -m evaluation.phase02 --corpus phase02 --split dev
+python -m pytest -q
+python -m evaluation.phase02
+python -m src.extract fixtures/phase02/pdf/harbour-1.pdf geometry_v2
+```
+
+The last evaluation writes [Phase 02 results](reports/phase02-results.json), including per-template counts, timings and failures. It does not overwrite the [original Phase 01 report](reports/results.json). Both corpora remain small synthetic examples. Results do not establish statistical significance or real-world reliability. Future work should add challenging ambiguous PDF fixtures, varied renderers and a genuinely independent evaluation set.
