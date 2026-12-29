@@ -1,0 +1,859 @@
+{
+  "version": 1,
+  "renderer": "LibreOfficeDev 26.8.0.0.alpha0 Writer/Web HTML to PDF",
+  "font": "DejaVu Sans (LibreOffice bundled; see fonts/LICENSE.txt)",
+  "font_sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+  "extractor_sha256": "fbed32036bf9c696ffe44f832d3b79715a58750aa1ebe7cd1bf8defc60433f8d",
+  "eligibility": "One-page authored digital invoices/inventory with a four-column, three-row table; selectable text and no images. All six included. Mixed scan/text excluded from aggregate, tested separately.",
+  "matching": "For each page, sort emitted boxes by (top, left, bottom, right); match each to the first unmatched truth region fully containing the box. Unmatched predictions are extras and unmatched regions missing. No text-based matching. Headers and values are exact Unicode strings with no normalisation.",
+  "metrics": "Numeric exact and pair accuracy count matching regions / all 72 expected cells. Coverage is matched non-abstaining predictions / expected cells. Abstentions count all emitted cells with status abstain. Missing and extra count unmatched regions/predictions. Ambiguous neighbouring Qty/Count columns are included and scored against their authored labels.",
+  "documents": [
+    {
+      "file": "invoice-north.pdf",
+      "sha256": "5b71f3efd1b1f9bd5a970b782301a22452ed81847487a520f2462ab74c8d1a6c",
+      "page": 1,
+      "eligible": true,
+      "regions": [
+        {
+          "id": "r1c1",
+          "header": "کد",
+          "value": "00012",
+          "bbox": [
+            51.0,
+            165.051,
+            177.7,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c2",
+          "header": "تعداد",
+          "value": "۱۲",
+          "bbox": [
+            177.7,
+            165.051,
+            279.7,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c3",
+          "header": "Price",
+          "value": "12",
+          "bbox": [
+            279.7,
+            165.051,
+            394.9,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c4",
+          "header": "مبلغ",
+          "value": "12",
+          "bbox": [
+            394.9,
+            165.051,
+            495.0,
+            205.351
+          ]
+        },
+        {
+          "id": "r2c1",
+          "header": "کد",
+          "value": "00013",
+          "bbox": [
+            51.0,
+            205.351,
+            177.7,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c2",
+          "header": "تعداد",
+          "value": "۲۵",
+          "bbox": [
+            177.7,
+            205.351,
+            279.7,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c3",
+          "header": "Price",
+          "value": "25",
+          "bbox": [
+            279.7,
+            205.351,
+            394.9,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c4",
+          "header": "مبلغ",
+          "value": "50",
+          "bbox": [
+            394.9,
+            205.351,
+            495.0,
+            245.651
+          ]
+        },
+        {
+          "id": "r3c1",
+          "header": "کد",
+          "value": "00014",
+          "bbox": [
+            51.0,
+            245.651,
+            177.7,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c2",
+          "header": "تعداد",
+          "value": "۳۰",
+          "bbox": [
+            177.7,
+            245.651,
+            279.7,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c3",
+          "header": "Price",
+          "value": "30",
+          "bbox": [
+            279.7,
+            245.651,
+            394.9,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c4",
+          "header": "مبلغ",
+          "value": "90",
+          "bbox": [
+            394.9,
+            245.651,
+            495.0,
+            286.301
+          ]
+        }
+      ]
+    },
+    {
+      "file": "invoice-east.pdf",
+      "sha256": "159c54277b338b14cfe294557c7f68f59ac68e7c38af788dce407e7eba408a26",
+      "page": 1,
+      "eligible": true,
+      "regions": [
+        {
+          "id": "r1c1",
+          "header": "شناسه",
+          "value": "00301",
+          "bbox": [
+            51.0,
+            165.051,
+            180.3,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c2",
+          "header": "Qty",
+          "value": "4",
+          "bbox": [
+            180.3,
+            165.051,
+            269.4,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c3",
+          "header": "نرخ",
+          "value": "۴",
+          "bbox": [
+            269.4,
+            165.051,
+            351.2,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c4",
+          "header": "Total",
+          "value": "16",
+          "bbox": [
+            351.2,
+            165.051,
+            470.3,
+            205.351
+          ]
+        },
+        {
+          "id": "r2c1",
+          "header": "شناسه",
+          "value": "00302",
+          "bbox": [
+            51.0,
+            205.351,
+            180.3,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c2",
+          "header": "Qty",
+          "value": "8",
+          "bbox": [
+            180.3,
+            205.351,
+            269.4,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c3",
+          "header": "نرخ",
+          "value": "۸",
+          "bbox": [
+            269.4,
+            205.351,
+            351.2,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c4",
+          "header": "Total",
+          "value": "64",
+          "bbox": [
+            351.2,
+            205.351,
+            470.3,
+            245.651
+          ]
+        },
+        {
+          "id": "r3c1",
+          "header": "شناسه",
+          "value": "00303",
+          "bbox": [
+            51.0,
+            245.651,
+            180.3,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c2",
+          "header": "Qty",
+          "value": "12",
+          "bbox": [
+            180.3,
+            245.651,
+            269.4,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c3",
+          "header": "نرخ",
+          "value": "۱۲",
+          "bbox": [
+            269.4,
+            245.651,
+            351.2,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c4",
+          "header": "Total",
+          "value": "144",
+          "bbox": [
+            351.2,
+            245.651,
+            470.3,
+            286.301
+          ]
+        }
+      ]
+    },
+    {
+      "file": "inventory-parts.pdf",
+      "sha256": "c1fdac5056328154e007d25e5316fd8c03e4df8c49ee57499c56bc746ca739f9",
+      "page": 1,
+      "eligible": true,
+      "regions": [
+        {
+          "id": "r1c1",
+          "header": "کد",
+          "value": "00021",
+          "bbox": [
+            51.0,
+            165.051,
+            152.0,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c2",
+          "header": "Stock",
+          "value": "7",
+          "bbox": [
+            152.0,
+            165.051,
+            250.7,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c3",
+          "header": "شمارش",
+          "value": "۷",
+          "bbox": [
+            250.7,
+            165.051,
+            368.6,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c4",
+          "header": "Reserved",
+          "value": "7",
+          "bbox": [
+            368.6,
+            165.051,
+            519.6,
+            205.351
+          ]
+        },
+        {
+          "id": "r2c1",
+          "header": "کد",
+          "value": "00022",
+          "bbox": [
+            51.0,
+            205.351,
+            152.0,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c2",
+          "header": "Stock",
+          "value": "10",
+          "bbox": [
+            152.0,
+            205.351,
+            250.7,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c3",
+          "header": "شمارش",
+          "value": "۱۰",
+          "bbox": [
+            250.7,
+            205.351,
+            368.6,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c4",
+          "header": "Reserved",
+          "value": "10",
+          "bbox": [
+            368.6,
+            205.351,
+            519.6,
+            245.651
+          ]
+        },
+        {
+          "id": "r3c1",
+          "header": "کد",
+          "value": "00023",
+          "bbox": [
+            51.0,
+            245.651,
+            152.0,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c2",
+          "header": "Stock",
+          "value": "11",
+          "bbox": [
+            152.0,
+            245.651,
+            250.7,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c3",
+          "header": "شمارش",
+          "value": "۱۱",
+          "bbox": [
+            250.7,
+            245.651,
+            368.6,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c4",
+          "header": "Reserved",
+          "value": "11",
+          "bbox": [
+            368.6,
+            245.651,
+            519.6,
+            286.301
+          ]
+        }
+      ]
+    },
+    {
+      "file": "inventory-depot.pdf",
+      "sha256": "0e253b7a80287c29961f4dd793bb46c3c821a2c396dde8045d05ed5a2fc09a73",
+      "page": 1,
+      "eligible": true,
+      "regions": [
+        {
+          "id": "r1c1",
+          "header": "شناسه",
+          "value": "00031",
+          "bbox": [
+            51.0,
+            165.051,
+            143.1,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c2",
+          "header": "موجودی",
+          "value": "۱۲",
+          "bbox": [
+            143.1,
+            165.051,
+            247.3,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c3",
+          "header": "Count",
+          "value": "12",
+          "bbox": [
+            247.3,
+            165.051,
+            337.5,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c4",
+          "header": "سفارش",
+          "value": "۱۲",
+          "bbox": [
+            337.5,
+            165.051,
+            445.6,
+            205.351
+          ]
+        },
+        {
+          "id": "r2c1",
+          "header": "شناسه",
+          "value": "00032",
+          "bbox": [
+            51.0,
+            205.351,
+            143.1,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c2",
+          "header": "موجودی",
+          "value": "۲۰",
+          "bbox": [
+            143.1,
+            205.351,
+            247.3,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c3",
+          "header": "Count",
+          "value": "20",
+          "bbox": [
+            247.3,
+            205.351,
+            337.5,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c4",
+          "header": "سفارش",
+          "value": "۲۱",
+          "bbox": [
+            337.5,
+            205.351,
+            445.6,
+            245.651
+          ]
+        },
+        {
+          "id": "r3c1",
+          "header": "شناسه",
+          "value": "00033",
+          "bbox": [
+            51.0,
+            245.651,
+            143.1,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c2",
+          "header": "موجودی",
+          "value": "۲۲",
+          "bbox": [
+            143.1,
+            245.651,
+            247.3,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c3",
+          "header": "Count",
+          "value": "22",
+          "bbox": [
+            247.3,
+            245.651,
+            337.5,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c4",
+          "header": "سفارش",
+          "value": "۲۳",
+          "bbox": [
+            337.5,
+            245.651,
+            445.6,
+            286.301
+          ]
+        }
+      ]
+    },
+    {
+      "file": "invoice-service.pdf",
+      "sha256": "c9b765df38725df8b6e2c9b57997c7283050092f1117f9feed155ab076307713",
+      "page": 1,
+      "eligible": true,
+      "regions": [
+        {
+          "id": "r1c1",
+          "header": "کد",
+          "value": "00401",
+          "bbox": [
+            51.0,
+            165.051,
+            170.5,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c2",
+          "header": "Hours",
+          "value": "5",
+          "bbox": [
+            170.5,
+            165.051,
+            292.2,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c3",
+          "header": "نرخ",
+          "value": "۵",
+          "bbox": [
+            292.2,
+            165.051,
+            370.7,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c4",
+          "header": "Total",
+          "value": "25",
+          "bbox": [
+            370.7,
+            165.051,
+            485.1,
+            205.351
+          ]
+        },
+        {
+          "id": "r2c1",
+          "header": "کد",
+          "value": "00402",
+          "bbox": [
+            51.0,
+            205.351,
+            170.5,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c2",
+          "header": "Hours",
+          "value": "6",
+          "bbox": [
+            170.5,
+            205.351,
+            292.2,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c3",
+          "header": "نرخ",
+          "value": "۶",
+          "bbox": [
+            292.2,
+            205.351,
+            370.7,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c4",
+          "header": "Total",
+          "value": "36",
+          "bbox": [
+            370.7,
+            205.351,
+            485.1,
+            245.651
+          ]
+        },
+        {
+          "id": "r3c1",
+          "header": "کد",
+          "value": "00403",
+          "bbox": [
+            51.0,
+            245.651,
+            170.5,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c2",
+          "header": "Hours",
+          "value": "7",
+          "bbox": [
+            170.5,
+            245.651,
+            292.2,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c3",
+          "header": "نرخ",
+          "value": "۷",
+          "bbox": [
+            292.2,
+            245.651,
+            370.7,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c4",
+          "header": "Total",
+          "value": "49",
+          "bbox": [
+            370.7,
+            245.651,
+            485.1,
+            286.301
+          ]
+        }
+      ]
+    },
+    {
+      "file": "inventory-close.pdf",
+      "sha256": "ead437ed998ccb6ec9fac24f784f9e514c1e678fc7caaf9c67769af8654beb61",
+      "page": 1,
+      "eligible": true,
+      "regions": [
+        {
+          "id": "r1c1",
+          "header": "کد",
+          "value": "00501",
+          "bbox": [
+            51.0,
+            165.051,
+            179.8,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c2",
+          "header": "Qty",
+          "value": "8",
+          "bbox": [
+            179.8,
+            165.051,
+            272.0,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c3",
+          "header": "Count",
+          "value": "8",
+          "bbox": [
+            272.0,
+            165.051,
+            403.1,
+            205.351
+          ]
+        },
+        {
+          "id": "r1c4",
+          "header": "مبلغ",
+          "value": "۸",
+          "bbox": [
+            403.1,
+            165.051,
+            504.8,
+            205.351
+          ]
+        },
+        {
+          "id": "r2c1",
+          "header": "کد",
+          "value": "00502",
+          "bbox": [
+            51.0,
+            205.351,
+            179.8,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c2",
+          "header": "Qty",
+          "value": "15",
+          "bbox": [
+            179.8,
+            205.351,
+            272.0,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c3",
+          "header": "Count",
+          "value": "15",
+          "bbox": [
+            272.0,
+            205.351,
+            403.1,
+            245.651
+          ]
+        },
+        {
+          "id": "r2c4",
+          "header": "مبلغ",
+          "value": "۱۵",
+          "bbox": [
+            403.1,
+            205.351,
+            504.8,
+            245.651
+          ]
+        },
+        {
+          "id": "r3c1",
+          "header": "کد",
+          "value": "00503",
+          "bbox": [
+            51.0,
+            245.651,
+            179.8,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c2",
+          "header": "Qty",
+          "value": "20",
+          "bbox": [
+            179.8,
+            245.651,
+            272.0,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c3",
+          "header": "Count",
+          "value": "20",
+          "bbox": [
+            272.0,
+            245.651,
+            403.1,
+            286.301
+          ]
+        },
+        {
+          "id": "r3c4",
+          "header": "مبلغ",
+          "value": "۲۰",
+          "bbox": [
+            403.1,
+            245.651,
+            504.8,
+            286.301
+          ]
+        }
+      ]
+    },
+    {
+      "file": "mixed-scan.pdf",
+      "sha256": "f9488487bf5c1df7e1e5637c4c9eb02ce92647ced3049bd716918b6431ea2067",
+      "page": 1,
+      "eligible": false,
+      "exclusion": "Rasterised table with selectable caption: mixed image/text, separately investigated."
+    }
+  ]
+}
