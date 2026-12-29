@@ -1,0 +1,2978 @@
+{
+  "totals": {
+    "dev baseline": {
+      "expected": 140,
+      "emitted": 140,
+      "pairs": 95,
+      "numbers": 140,
+      "missing": 0,
+      "extra": 0,
+      "abstained": 0,
+      "review": 52,
+      "ns": 36036209
+    },
+    "all baseline": {
+      "expected": 220,
+      "emitted": 220,
+      "pairs": 131,
+      "numbers": 220,
+      "missing": 0,
+      "extra": 0,
+      "abstained": 0,
+      "review": 96,
+      "ns": 57075916
+    },
+    "dev geometry": {
+      "expected": 140,
+      "emitted": 140,
+      "pairs": 140,
+      "numbers": 140,
+      "missing": 0,
+      "extra": 0,
+      "abstained": 0,
+      "review": 12,
+      "ns": 33582833
+    },
+    "all geometry": {
+      "expected": 220,
+      "emitted": 220,
+      "pairs": 184,
+      "numbers": 220,
+      "missing": 0,
+      "extra": 0,
+      "abstained": 36,
+      "review": 24,
+      "ns": 53819955
+    },
+    "heldout baseline": {
+      "expected": 80,
+      "emitted": 80,
+      "pairs": 36,
+      "numbers": 80,
+      "missing": 0,
+      "extra": 0,
+      "abstained": 0,
+      "review": 44,
+      "ns": 21039707
+    },
+    "heldout geometry": {
+      "expected": 80,
+      "emitted": 80,
+      "pairs": 44,
+      "numbers": 80,
+      "missing": 0,
+      "extra": 0,
+      "abstained": 36,
+      "review": 12,
+      "ns": 20237122
+    }
+  },
+  "runs": [
+    {
+      "file": "ledger-1.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 12,
+        "emitted": 12,
+        "pairs": 12,
+        "numbers": 12,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 3486458
+      },
+      "failures": []
+    },
+    {
+      "file": "ledger-1.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 12,
+        "emitted": 12,
+        "pairs": 12,
+        "numbers": 12,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2967250
+      },
+      "failures": []
+    },
+    {
+      "file": "ledger-2.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 12,
+        "emitted": 12,
+        "pairs": 12,
+        "numbers": 12,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2734250
+      },
+      "failures": []
+    },
+    {
+      "file": "ledger-2.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 12,
+        "emitted": 12,
+        "pairs": 12,
+        "numbers": 12,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2735709
+      },
+      "failures": []
+    },
+    {
+      "file": "ledger-3.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 12,
+        "emitted": 12,
+        "pairs": 12,
+        "numbers": 12,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2975708
+      },
+      "failures": []
+    },
+    {
+      "file": "ledger-3.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 12,
+        "emitted": 12,
+        "pairs": 12,
+        "numbers": 12,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2822709
+      },
+      "failures": []
+    },
+    {
+      "file": "ledger-4.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 12,
+        "emitted": 12,
+        "pairs": 12,
+        "numbers": 12,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2808000
+      },
+      "failures": []
+    },
+    {
+      "file": "ledger-4.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 12,
+        "emitted": 12,
+        "pairs": 12,
+        "numbers": 12,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 4143542
+      },
+      "failures": []
+    },
+    {
+      "file": "stock-1.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 0,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 9,
+        "ns": 2529250
+      },
+      "failures": [
+        {
+          "expected": [
+            "Item ID",
+            "۰۱۱۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              78.056641,
+              53.313476,
+              93.056641
+            ],
+            "value": "۰۱۱۰",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "00111"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              250.8491,
+              78.056641,
+              292.9999775,
+              93.056641
+            ],
+            "value": "00111",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۰۱۱۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              394.7534,
+              78.056641,
+              430.2465635,
+              93.056641
+            ],
+            "value": "۰۰۰۱۱۲",
+            "header": "تعداد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Item ID",
+            "0115"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              118.056641,
+              65.720702,
+              133.056641
+            ],
+            "value": "0115",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۱۱۶"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              264.3843,
+              118.056641,
+              293.000022,
+              133.056641
+            ],
+            "value": "۰۰۱۱۶",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "000117"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              387.2095,
+              118.056641,
+              437.79055300000005,
+              133.056641
+            ],
+            "value": "000117",
+            "header": "تعداد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Item ID",
+            "۰۱۲۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              158.056641,
+              56.836425500000004,
+              173.056641
+            ],
+            "value": "۰۱۲۰",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "00121"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              250.8491,
+              158.056641,
+              292.9999775,
+              173.056641
+            ],
+            "value": "00121",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۰۱۲۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              392.9919,
+              158.056641,
+              432.008013,
+              173.056641
+            ],
+            "value": "۰۰۰۱۲۲",
+            "header": "تعداد",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "stock-1.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 9,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 3,
+        "ns": 2502333
+      },
+      "failures": []
+    },
+    {
+      "file": "stock-2.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 9,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 3,
+        "ns": 2522958
+      },
+      "failures": []
+    },
+    {
+      "file": "stock-2.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 0,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 9,
+        "ns": 2507417
+      },
+      "failures": [
+        {
+          "expected": [
+            "Item ID",
+            "00130"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              145.8491,
+              78.056641,
+              187.99997749999997,
+              93.056641
+            ],
+            "value": "00130",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۰۱۳۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              233.739,
+              78.056641,
+              271.26097200000004,
+              93.056641
+            ],
+            "value": "۰۰۰۱۳۱",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "0132"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              317.0,
+              78.056641,
+              350.720702,
+              93.056641
+            ],
+            "value": "0132",
+            "header": "تعداد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Item ID",
+            "۰۰۱۳۵"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              152.2871,
+              118.056641,
+              187.999991,
+              133.056641
+            ],
+            "value": "۰۰۱۳۵",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "000136"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              227.2095,
+              118.056641,
+              277.79055300000005,
+              133.056641
+            ],
+            "value": "000136",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۱۳۷"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              317.0,
+              118.056641,
+              346.370117,
+              133.056641
+            ],
+            "value": "۰۱۳۷",
+            "header": "تعداد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Item ID",
+            "00140"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              145.8491,
+              158.056641,
+              187.99997749999997,
+              173.056641
+            ],
+            "value": "00140",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۰۱۴۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              234.3945,
+              158.056641,
+              270.6054375,
+              173.056641
+            ],
+            "value": "۰۰۰۱۴۱",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "0142"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              317.0,
+              158.056641,
+              350.720702,
+              173.056641
+            ],
+            "value": "0142",
+            "header": "تعداد",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "stock-3.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 0,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 9,
+        "ns": 2948542
+      },
+      "failures": [
+        {
+          "expected": [
+            "Item ID",
+            "۰۰۰۱۵۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              90.75562,
+              78.056641,
+              129.24439,
+              93.056641
+            ],
+            "value": "۰۰۰۱۵۰",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "0151"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              212.0,
+              78.056641,
+              245.720702,
+              93.056641
+            ],
+            "value": "0151",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۱۵۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              474.3159,
+              78.056641,
+              507.9999825,
+              93.056641
+            ],
+            "value": "۰۰۱۵۲",
+            "header": "تعداد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Item ID",
+            "000155"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              84.70947,
+              118.056641,
+              135.290523,
+              133.056641
+            ],
+            "value": "000155",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۱۵۶"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              212.0,
+              118.056641,
+              238.80664099999998,
+              133.056641
+            ],
+            "value": "۰۱۵۶",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "00157"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              465.8491,
+              118.056641,
+              507.99997750000006,
+              133.056641
+            ],
+            "value": "00157",
+            "header": "تعداد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Item ID",
+            "۰۰۰۱۶۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              91.52832,
+              158.056641,
+              128.471679,
+              173.056641
+            ],
+            "value": "۰۰۰۱۶۰",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "0161"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              212.0,
+              158.056641,
+              245.720702,
+              173.056641
+            ],
+            "value": "0161",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۱۶۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              475.8613,
+              158.056641,
+              507.9999715,
+              173.056641
+            ],
+            "value": "۰۰۱۶۲",
+            "header": "تعداد",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "stock-3.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 9,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 3,
+        "ns": 2475208
+      },
+      "failures": []
+    },
+    {
+      "file": "stock-4.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 9,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 3,
+        "ns": 2461917
+      },
+      "failures": []
+    },
+    {
+      "file": "stock-4.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 0,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 9,
+        "ns": 2474833
+      },
+      "failures": [
+        {
+          "expected": [
+            "Item ID",
+            "0170"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              78.056641,
+              65.720702,
+              93.056641
+            ],
+            "value": "0170",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۱۷۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              262.8535,
+              78.056641,
+              292.99998400000004,
+              93.056641
+            ],
+            "value": "۰۰۱۷۱",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "000172"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              387.2095,
+              78.056641,
+              437.79055300000005,
+              93.056641
+            ],
+            "value": "000172",
+            "header": "تعداد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Item ID",
+            "۰۱۷۵"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              118.056641,
+              60.337403,
+              133.056641
+            ],
+            "value": "۰۱۷۵",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "00176"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              250.8491,
+              118.056641,
+              292.9999775,
+              133.056641
+            ],
+            "value": "00176",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "۰۰۰۱۷۷"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              392.0105,
+              118.056641,
+              432.989504,
+              133.056641
+            ],
+            "value": "۰۰۰۱۷۷",
+            "header": "تعداد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Item ID",
+            "0180"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              158.056641,
+              65.720702,
+              173.056641
+            ],
+            "value": "0180",
+            "header": "Item",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۱۸۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              262.8535,
+              158.056641,
+              292.99998400000004,
+              173.056641
+            ],
+            "value": "۰۰۱۸۱",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "قیمت",
+            "000182"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              387.2095,
+              158.056641,
+              437.79055300000005,
+              173.056641
+            ],
+            "value": "000182",
+            "header": "تعداد",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dispatch-1.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 14,
+        "emitted": 14,
+        "pairs": 11,
+        "numbers": 14,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 4,
+        "ns": 2952792
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "000217"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              249.7095,
+              118.056641,
+              300.29055300000005,
+              133.056641
+            ],
+            "value": "000217",
+            "header": "Lot",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "۰۲۱۸"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              342.0,
+              118.056641,
+              369.3413085,
+              133.056641
+            ],
+            "value": "۰۲۱۸",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "00219"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              465.8491,
+              118.056641,
+              507.99997750000006,
+              133.056641
+            ],
+            "value": "00219",
+            "header": "Count",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dispatch-1.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 14,
+        "emitted": 14,
+        "pairs": 14,
+        "numbers": 14,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 3193625
+      },
+      "failures": []
+    },
+    {
+      "file": "dispatch-2.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 14,
+        "emitted": 14,
+        "pairs": 14,
+        "numbers": 14,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 3095708
+      },
+      "failures": []
+    },
+    {
+      "file": "dispatch-2.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 14,
+        "emitted": 14,
+        "pairs": 12,
+        "numbers": 14,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 4,
+        "ns": 2957542
+      },
+      "failures": [
+        {
+          "expected": [
+            "Count",
+            "00238"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              365.8491,
+              118.056641,
+              407.99997750000006,
+              133.056641
+            ],
+            "value": "00238",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۰۲۳۹"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              448.0273,
+              118.056641,
+              491.9726125,
+              133.056641
+            ],
+            "value": "۰۰۰۲۳۹",
+            "header": "Count",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dispatch-3.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 14,
+        "emitted": 14,
+        "pairs": 13,
+        "numbers": 14,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 4,
+        "ns": 3215708
+      },
+      "failures": [
+        {
+          "expected": [
+            "مبلغ",
+            "0259"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              432.0,
+              118.056641,
+              465.720702,
+              133.056641
+            ],
+            "value": "0259",
+            "header": "Count",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dispatch-3.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 14,
+        "emitted": 14,
+        "pairs": 14,
+        "numbers": 14,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 3003500
+      },
+      "failures": []
+    },
+    {
+      "file": "dispatch-4.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 14,
+        "emitted": 14,
+        "pairs": 14,
+        "numbers": 14,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2995375
+      },
+      "failures": []
+    },
+    {
+      "file": "dispatch-4.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 14,
+        "emitted": 14,
+        "pairs": 11,
+        "numbers": 14,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 4,
+        "ns": 3108708
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "۰۰۰۲۷۷"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              252.749,
+              118.056641,
+              297.2509535,
+              133.056641
+            ],
+            "value": "۰۰۰۲۷۷",
+            "header": "Lot",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Count",
+            "0278"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              342.0,
+              118.056641,
+              375.720702,
+              133.056641
+            ],
+            "value": "0278",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۲۷۹"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              471.4302,
+              118.056641,
+              508.0000245,
+              133.056641
+            ],
+            "value": "۰۰۲۷۹",
+            "header": "Count",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "hybrid-1.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 11,
+        "emitted": 11,
+        "pairs": 0,
+        "numbers": 11,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 11,
+        "ns": 2995292
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد ID",
+            "۰۳۱۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              78.056641,
+              58.865234,
+              93.056641
+            ],
+            "value": "۰۳۱۰",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "00311"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              220.8491,
+              78.056641,
+              262.9999775,
+              93.056641
+            ],
+            "value": "00311",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۰۳۱۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              326.9775,
+              78.056641,
+              368.0224215,
+              93.056641
+            ],
+            "value": "۰۰۰۳۱۲",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "0313"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              432.0,
+              78.056641,
+              465.720702,
+              93.056641
+            ],
+            "value": "0313",
+            "header": "مبلغ",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد ID",
+            "0315"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              118.056641,
+              65.720702,
+              133.056641
+            ],
+            "value": "0315",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "000317"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              322.2095,
+              118.056641,
+              372.79055300000005,
+              133.056641
+            ],
+            "value": "000317",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۳۱۸"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              432.0,
+              118.056641,
+              461.370117,
+              133.056641
+            ],
+            "value": "۰۳۱۸",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد ID",
+            "۰۳۲۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              158.056641,
+              62.3881835,
+              173.056641
+            ],
+            "value": "۰۳۲۰",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "00321"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              220.8491,
+              158.056641,
+              262.9999775,
+              173.056641
+            ],
+            "value": "00321",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۰۳۲۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              325.2161,
+              158.056641,
+              369.78397099999995,
+              173.056641
+            ],
+            "value": "۰۰۰۳۲۲",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "0323"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              432.0,
+              158.056641,
+              465.720702,
+              173.056641
+            ],
+            "value": "0323",
+            "header": "مبلغ",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "hybrid-1.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 11,
+        "emitted": 11,
+        "pairs": 11,
+        "numbers": 11,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 3,
+        "ns": 2745916
+      },
+      "failures": []
+    },
+    {
+      "file": "hybrid-2.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 11,
+        "emitted": 11,
+        "pairs": 11,
+        "numbers": 11,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 3,
+        "ns": 2762291
+      },
+      "failures": []
+    },
+    {
+      "file": "hybrid-2.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 11,
+        "emitted": 11,
+        "pairs": 0,
+        "numbers": 11,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 11,
+        "ns": 2779875
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد ID",
+            "00330"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              120.8491,
+              78.056641,
+              162.9999775,
+              93.056641
+            ],
+            "value": "00330",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۰۳۳۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              203.4631,
+              78.056641,
+              246.53682999999998,
+              93.056641
+            ],
+            "value": "۰۰۰۳۳۱",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "0332"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              287.0,
+              78.056641,
+              320.720702,
+              93.056641
+            ],
+            "value": "0332",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۳۳۳"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              465.7026,
+              78.056641,
+              507.99996300000004,
+              93.056641
+            ],
+            "value": "۰۰۳۳۳",
+            "header": "مبلغ",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد ID",
+            "۰۰۳۳۵"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              121.7354,
+              118.056641,
+              163.000049,
+              133.056641
+            ],
+            "value": "۰۰۳۳۵",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "000336"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              199.7095,
+              118.056641,
+              250.290553,
+              133.056641
+            ],
+            "value": "000336",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "00338"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              465.8491,
+              118.056641,
+              507.99997750000006,
+              133.056641
+            ],
+            "value": "00338",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد ID",
+            "00340"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              120.8491,
+              158.056641,
+              162.9999775,
+              173.056641
+            ],
+            "value": "00340",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۰۳۴۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              204.1187,
+              158.056641,
+              245.88139549999997,
+              173.056641
+            ],
+            "value": "۰۰۰۳۴۱",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "0342"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              287.0,
+              158.056641,
+              320.720702,
+              173.056641
+            ],
+            "value": "0342",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۳۴۳"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              467.0137,
+              158.056641,
+              508.0000285,
+              173.056641
+            ],
+            "value": "۰۰۳۴۳",
+            "header": "مبلغ",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "hybrid-3.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 11,
+        "emitted": 11,
+        "pairs": 0,
+        "numbers": 11,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 11,
+        "ns": 3099041
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد ID",
+            "۰۰۰۳۵۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              75.47974,
+              78.056641,
+              119.52026800000002,
+              93.056641
+            ],
+            "value": "۰۰۰۳۵۰",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "0351"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              187.0,
+              78.056641,
+              220.720702,
+              93.056641
+            ],
+            "value": "0351",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۵۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              368.7642,
+              78.056641,
+              408.0000405,
+              93.056641
+            ],
+            "value": "۰۰۳۵۲",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "000353"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              444.7095,
+              78.056641,
+              495.29055300000005,
+              93.056641
+            ],
+            "value": "000353",
+            "header": "مبلغ",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد ID",
+            "000355"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              72.20947,
+              118.056641,
+              122.79052300000001,
+              133.056641
+            ],
+            "value": "000355",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "00357"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              365.8491,
+              118.056641,
+              407.99997750000006,
+              133.056641
+            ],
+            "value": "00357",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۰۳۵۸"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              446.7273,
+              118.056641,
+              493.272711,
+              133.056641
+            ],
+            "value": "۰۰۰۳۵۸",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد ID",
+            "۰۰۰۳۶۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              76.25244,
+              158.056641,
+              118.747557,
+              173.056641
+            ],
+            "value": "۰۰۰۳۶۰",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "0361"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              187.0,
+              158.056641,
+              220.720702,
+              173.056641
+            ],
+            "value": "0361",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۳۶۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              370.3096,
+              158.056641,
+              408.0000295,
+              173.056641
+            ],
+            "value": "۰۰۳۶۲",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "000363"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              444.7095,
+              158.056641,
+              495.29055300000005,
+              173.056641
+            ],
+            "value": "000363",
+            "header": "مبلغ",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "hybrid-3.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 11,
+        "emitted": 11,
+        "pairs": 11,
+        "numbers": 11,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 3,
+        "ns": 2713500
+      },
+      "failures": []
+    },
+    {
+      "file": "hybrid-4.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 11,
+        "emitted": 11,
+        "pairs": 11,
+        "numbers": 11,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 3,
+        "ns": 2603333
+      },
+      "failures": []
+    },
+    {
+      "file": "hybrid-4.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 11,
+        "emitted": 11,
+        "pairs": 0,
+        "numbers": 11,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 11,
+        "ns": 2627208
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد ID",
+            "0370"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              78.056641,
+              65.720702,
+              93.056641
+            ],
+            "value": "0370",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۳۷۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              227.3018,
+              78.056641,
+              263.000042,
+              93.056641
+            ],
+            "value": "۰۰۳۷۱",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "000372"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              322.2095,
+              78.056641,
+              372.79055300000005,
+              93.056641
+            ],
+            "value": "000372",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۳۷۳"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              432.0,
+              78.056641,
+              466.92187500000006,
+              93.056641
+            ],
+            "value": "۰۳۷۳",
+            "header": "مبلغ",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد ID",
+            "۰۳۷۵"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              118.056641,
+              65.889161,
+              133.056641
+            ],
+            "value": "۰۳۷۵",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "00376"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              220.8491,
+              118.056641,
+              262.9999775,
+              133.056641
+            ],
+            "value": "00376",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "0378"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              432.0,
+              118.056641,
+              465.720702,
+              133.056641
+            ],
+            "value": "0378",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد ID",
+            "0380"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              158.056641,
+              65.720702,
+              173.056641
+            ],
+            "value": "0380",
+            "header": "ID",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۳۸۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              227.3018,
+              158.056641,
+              263.000042,
+              173.056641
+            ],
+            "value": "۰۰۳۸۱",
+            "header": "کد",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "000382"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              322.2095,
+              158.056641,
+              372.79055300000005,
+              173.056641
+            ],
+            "value": "000382",
+            "header": "Qty",
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۳۸۳"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              432.0,
+              158.056641,
+              466.92187500000006,
+              173.056641
+            ],
+            "value": "۰۳۸۳",
+            "header": "مبلغ",
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "summary-1.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 9,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2558708
+      },
+      "failures": []
+    },
+    {
+      "file": "summary-1.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 0,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 9,
+        "review": 0,
+        "ns": 2273333
+      },
+      "failures": [
+        {
+          "expected": [
+            "Rate",
+            "۰۴۱۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              78.056641,
+              57.554199499999996,
+              93.056641
+            ],
+            "value": "۰۴۱۰",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "00411"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              295.8491,
+              78.056641,
+              337.99997750000006,
+              93.056641
+            ],
+            "value": "00411",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "۰۰۰۴۱۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              415.1331,
+              78.056641,
+              454.866987,
+              93.056641
+            ],
+            "value": "۰۰۰۴۱۲",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "0415"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              118.056641,
+              65.720702,
+              133.056641
+            ],
+            "value": "0415",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۴۱۶"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              305.1436,
+              118.056641,
+              338.0000455,
+              133.056641
+            ],
+            "value": "۰۰۴۱۶",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "000417"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              409.7095,
+              118.056641,
+              460.29055300000005,
+              133.056641
+            ],
+            "value": "000417",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۴۲۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              158.056641,
+              61.077149,
+              173.056641
+            ],
+            "value": "۰۴۲۰",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "00421"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              295.8491,
+              158.056641,
+              337.99997750000006,
+              173.056641
+            ],
+            "value": "00421",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "۰۰۰۴۲۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              413.3716,
+              158.056641,
+              456.6284365,
+              173.056641
+            ],
+            "value": "۰۰۰۴۲۲",
+            "header": null,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "summary-2.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 0,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 9,
+        "review": 0,
+        "ns": 2281166
+      },
+      "failures": [
+        {
+          "expected": [
+            "Rate",
+            "00430"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              85.84912,
+              78.056641,
+              127.9999975,
+              93.056641
+            ],
+            "value": "00430",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۰۴۳۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              224.1187,
+              78.056641,
+              265.8813955,
+              93.056641
+            ],
+            "value": "۰۰۰۴۳۱",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "0432"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              362.0,
+              78.056641,
+              395.720702,
+              93.056641
+            ],
+            "value": "0432",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۴۳۵"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              88.04639,
+              118.056641,
+              128.00000450000002,
+              133.056641
+            ],
+            "value": "۰۰۴۳۵",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "000436"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              219.7095,
+              118.056641,
+              270.29055300000005,
+              133.056641
+            ],
+            "value": "000436",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "۰۴۳۷"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              362.0,
+              118.056641,
+              395.6108405,
+              133.056641
+            ],
+            "value": "۰۴۳۷",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "00440"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              85.84912,
+              158.056641,
+              127.9999975,
+              173.056641
+            ],
+            "value": "00440",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۰۴۴۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              224.7742,
+              158.056641,
+              265.225861,
+              173.056641
+            ],
+            "value": "۰۰۰۴۴۱",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "0442"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              362.0,
+              158.056641,
+              395.720702,
+              173.056641
+            ],
+            "value": "0442",
+            "header": null,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "summary-2.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 9,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2284708
+      },
+      "failures": []
+    },
+    {
+      "file": "summary-3.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 9,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2415625
+      },
+      "failures": []
+    },
+    {
+      "file": "summary-3.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 0,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 9,
+        "review": 0,
+        "ns": 2550458
+      },
+      "failures": [
+        {
+          "expected": [
+            "Rate",
+            "۰۰۰۴۵۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              58.63525,
+              78.056641,
+              101.3647435,
+              93.056641
+            ],
+            "value": "۰۰۰۴۵۰",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "0451"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              152.0,
+              78.056641,
+              185.720702,
+              93.056641
+            ],
+            "value": "0451",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "۰۰۴۵۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              470.0752,
+              78.056641,
+              508.000006,
+              93.056641
+            ],
+            "value": "۰۰۴۵۲",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "000455"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              54.70947,
+              118.056641,
+              105.29052300000002,
+              133.056641
+            ],
+            "value": "000455",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۴۵۶"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              152.0,
+              118.056641,
+              183.0473645,
+              133.056641
+            ],
+            "value": "۰۴۵۶",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "00457"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              465.8491,
+              118.056641,
+              507.99997750000006,
+              133.056641
+            ],
+            "value": "00457",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۰۴۶۰"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              59.40796,
+              158.056641,
+              100.59204249999999,
+              173.056641
+            ],
+            "value": "۰۰۰۴۶۰",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "0461"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              152.0,
+              158.056641,
+              185.720702,
+              173.056641
+            ],
+            "value": "0461",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "۰۰۴۶۲"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              471.6206,
+              158.056641,
+              507.999995,
+              173.056641
+            ],
+            "value": "۰۰۴۶۲",
+            "header": null,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "summary-4.pdf",
+      "method": "geometry",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 0,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 9,
+        "review": 0,
+        "ns": 2307125
+      },
+      "failures": [
+        {
+          "expected": [
+            "Rate",
+            "0470"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              78.056641,
+              65.720702,
+              93.056641
+            ],
+            "value": "0470",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۴۷۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              303.6128,
+              78.056641,
+              338.00000750000004,
+              93.056641
+            ],
+            "value": "۰۰۴۷۱",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "000472"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              409.7095,
+              78.056641,
+              460.29055300000005,
+              93.056641
+            ],
+            "value": "000472",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۴۷۵"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              118.056641,
+              64.5781265,
+              133.056641
+            ],
+            "value": "۰۴۷۵",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "00476"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              295.8491,
+              118.056641,
+              337.99997750000006,
+              133.056641
+            ],
+            "value": "00476",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "۰۰۰۴۷۷"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              412.3901,
+              118.056641,
+              457.6098275,
+              133.056641
+            ],
+            "value": "۰۰۰۴۷۷",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "0480"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              32.0,
+              158.056641,
+              65.720702,
+              173.056641
+            ],
+            "value": "0480",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۴۸۱"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              303.6128,
+              158.056641,
+              338.00000750000004,
+              173.056641
+            ],
+            "value": "۰۰۴۸۱",
+            "header": null,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Total",
+            "000482"
+          ],
+          "actual": {
+            "page": 1,
+            "bbox": [
+              409.7095,
+              158.056641,
+              460.29055300000005,
+              173.056641
+            ],
+            "value": "000482",
+            "header": null,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "summary-4.pdf",
+      "method": "baseline",
+      "counts": {
+        "expected": 9,
+        "emitted": 9,
+        "pairs": 9,
+        "numbers": 9,
+        "missing": 0,
+        "extra": 0,
+        "abstained": 0,
+        "review": 0,
+        "ns": 2279250
+      },
+      "failures": []
+    }
+  ]
+}

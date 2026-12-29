@@ -1,1 +1,61 @@
-# RTL-Evidence-Lab-PDF
+# RTL Evidence Lab
+
+A local Python experiment in extracting Persian and English PDF tables without losing the connection between a value and its column.
+
+A reviewer checking an inventory report can spot a garbled word. A perfectly transcribed quantity silently filed under the price column is harder to catch. Converting a code like `۰۰۱۰` into an integer can destroy evidence too. [Microsoft MarkItDown issue #2336](https://github.com/microsoft/markitdown/issues/2336) describes related reading-order and column-association problems in Arabic PDFs. This project tests its own methods on synthetic Persian and English tables.
+
+### Research question
+Does using PDF geometry preserve header–value relationships more reliably than pairing words in reading order?
+
+## Phase 01 · Local research prototype
+
+The intended users are analysts, document reviewers and engineers evaluating extraction pipelines. The prototype generates fixtures, extracts cells, records uncertainty and measures failures. The proposed web application would let a reviewer select a value, see the source region, correct the association and approve an export. That interface and approval workflow are planned.
+
+## How it works
+
+1. ReportLab renders logical records from [frozen ground truth](fixtures/truth.json). Arabic Reshaper and python-bidi prepare display text with [Vazirmatn v33.003](https://github.com/rastikerdar/vazirmatn/tree/v33.003), distributed with its [SIL Open Font Licence](fixtures/fonts/OFL.txt).
+2. pdfplumber reads words and glyph positions from the PDF alone. Both methods group words by line and share a restricted Persian presentation-form decoder. Numeric tokens stay as Unicode strings.
+3. **Baseline** pairs the nth word in each row with the nth header word. **Geometry** groups words between vertical lines spanning the table. It can keep multi-word labels together and skip empty positions. Without boundaries it abstains.
+4. The evaluator matches predicted boxes to expected page regions and compares strings. Only generation and scoring read the answer key.
+
+Each output record includes a one-based page number, value box in PDF points `[left, top, right, bottom]` from the top left, original value, nullable header and status. `assigned` means the rule produced a candidate. `review` flags a positional count mismatch or a grouped label. `abstain` retains the value with a null header. These flags are heuristic and can miss errors.
+
+## Reproduce locally
+
+Tested with native CPython 3.14 on Apple Silicon. Use the repository root. Dependency installation needs package access. Generation, tests and evaluation run offline.
+
+```bash
+python3.14 -m venv .venv
+source .venv/bin/activate
+python -m pip install --only-binary=:all: -r requirements.txt
+python -m pip check
+python fixtures/generate.py
+python -m evaluation.run --split dev
+python -m pytest -q
+python -m evaluation.run
+python -m src.extract fixtures/pdf/dispatch-1.pdf geometry
+python -m src.extract fixtures/pdf/dispatch-1.pdf baseline
+```
+
+The PDFs are committed, so regeneration is optional. The full evaluation rewrites [results](reports/results.json), including machine-dependent timings. For a new experiment, develop on the dev split before running the full tests and evaluation.
+
+## Repository
+
+| Path | Purpose |
+| --- | --- |
+| [src](src/) | PDF-only extraction and JSON command line |
+| [fixtures](fixtures/) | Synthetic records, font, generator and 20 single-page PDFs |
+| [tests](tests/) | pytest coverage of cell evidence, strings and scoring |
+| [evaluation](evaluation/) | Paired benchmark runner |
+| [reports](reports/) | Counts, timings and individual failures |
+| [docs](docs/) | [Protocol and visual checks](docs/protocol.md) |
+
+## Evaluation
+
+Five templates contribute four documents each. Three templates are for development and two are held out. Every method sees the same documents. Pair accuracy requires both strings to match at the expected location. Numeric accuracy ignores header assignment. Both use all non-empty expected cells, including abstentions. Missing and extra count unmatched regions and predictions respectively. Abstention rate uses all emitted values.
+
+## Limits and roadmap
+
+Phase 01 covers one horizontal table per page, a single header line and single-token numeric cells. Cases share one renderer, font and row spacing. Templates are authored locally and visible in the repository. This small, non-blind benchmark cannot establish general reliability on real documents. Arbitrary bidirectional runs, logical-order encodings, fragmented values, merged cells, rotated text and scans are outside scope. No OCR, training, uploads or hosted inference are involved.
+
+Next, test borderless column detection on fresh templates with a locked evaluation protocol. Later work could add evidence highlighting, human correction and reviewed export. Production readiness remains unassessed.
