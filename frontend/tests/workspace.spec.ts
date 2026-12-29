@@ -133,3 +133,13 @@ test('editing an approved header revokes approval and same-name PDFs reset revie
   expect(secondAudit.cells.every((cell: { decision: string }) => cell.decision === 'unreviewed')).toBeTruthy();
   expect(secondAudit.cells.every((cell: { proposed_header: string }) => cell.proposed_header !== 'Revised header')).toBeTruthy();
 });
+
+test('mixed text and scan cannot be reviewed or exported as approved', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('input[type=file]').setInputFiles(path.resolve('../fixtures/phase06/pdf/mixed-scan.pdf'));
+  await expect(page.getByText('Mixed image/text page · Human review required')).toBeVisible();
+  await expect(page.getByTestId('progress')).toContainText('Approved: 0');
+  await expect(page.getByRole('region', { name: 'Human review' })).toHaveCount(0);
+  const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download reviewed JSON' }).click()]);
+  expect(JSON.parse(await readFile(await file.path(), 'utf8')).cells).toHaveLength(0);
+});

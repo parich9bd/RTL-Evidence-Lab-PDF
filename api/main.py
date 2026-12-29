@@ -43,7 +43,8 @@ async def inspect(request: Request):
                         raise ValueError('Rotated or cropped pages are not yet supported')
                     if page.width * page.height > 2_000_000:
                         raise ValueError('Page dimensions exceed the viewer limit')
-                    digital = bool(page.chars)
+                    page_source = 'mixed' if page.chars and page.images else 'digital' if page.chars else 'scanned'
+                    digital = page_source == 'digital'
                     cells = []
                     occurrences = {}
                     if digital:
@@ -54,7 +55,7 @@ async def inspect(request: Request):
                             region_id = hashlib.sha256(f'{region}:{occurrence}'.encode()).hexdigest()
                             cells.append({'id': f'{document_id}:{i + 1}:{region_id}', 'value': cell.value,
                                           'header': cell.header, 'status': cell.status, 'bbox': cell.bbox})
-                    pages.append({'index': i, 'width': page.width, 'height': page.height, 'source': 'digital' if digital else 'scanned', 'cells': cells})
+                    pages.append({'index': i, 'width': page.width, 'height': page.height, 'source': page_source, 'cells': cells})
             return {'document_id': document_id, 'pages': pages}
         finally:
             pdf.close()

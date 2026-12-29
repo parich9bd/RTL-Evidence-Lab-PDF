@@ -1,5 +1,5 @@
 export type Cell = { id: string; value: string; header: string | null; status: 'assigned' | 'review' | 'abstain'; bbox: [number, number, number, number] };
-export type Page = { index: number; width: number; height: number; source: 'digital' | 'scanned'; cells: Cell[] };
+export type Page = { index: number; width: number; height: number; source: 'digital' | 'scanned' | 'mixed'; cells: Cell[] };
 export type Decision = 'unreviewed' | 'approved' | 'rejected';
 export type Review = { proposedValue: string; proposedHeader: string; decision: Decision };
 export type Reviews = Record<string, Review>;

@@ -47,3 +47,11 @@ def test_invalid_and_rotated_pdf_are_rejected():
     response = client.post('/api/inspect', content=data.getvalue())
     assert response.status_code == 400
     assert 'Rotated or cropped' in response.json()['error']
+
+
+def test_mixed_page_is_never_extracted_as_digital():
+    path = ROOT / 'fixtures/phase06/pdf/mixed-scan.pdf'
+    response = client.post('/api/inspect', content=path.read_bytes())
+    assert response.status_code == 200
+    assert response.json()['pages'][0]['source'] == 'mixed'
+    assert response.json()['pages'][0]['cells'] == []
