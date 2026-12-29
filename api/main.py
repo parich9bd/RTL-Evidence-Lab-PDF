@@ -1,5 +1,7 @@
 """Loopback-only API for the local document workspace."""
 import io
+import hashlib
+import json
 
 import pdfplumber
 import pypdfium2 as pdfium
@@ -11,13 +13,14 @@ from src.extract import extract_page
 
 MAX_FILE = 10 * 1024 * 1024
 MAX_PAGES = 30
+ORIGINS = ["http://localhost:3000", "http://127.0.0.1:3000", "http://127.0.0.1:13000"]
 app = FastAPI()
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"], allow_methods=["POST"], allow_headers=["Content-Type"])
+app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["POST"], allow_headers=["Content-Type"])
 
 
 @app.post('/api/inspect')
 async def inspect(request: Request):
-    if request.headers.get('origin') not in (None, 'http://localhost:3000', 'http://127.0.0.1:3000'):
+    if request.headers.get('origin') not in (None, *ORIGINS):
         return JSONResponse({'error': 'Invalid origin'}, status_code=403)
     data = bytearray()
     async for chunk in request.stream():
@@ -27,6 +30,7 @@ async def inspect(request: Request):
     if not data.startswith(b'%PDF-'):
         return JSONResponse({'error': 'Choose a PDF file'}, status_code=400)
     try:
+        document_id = hashlib.sha256(data).hexdigest()
         pdf = pdfium.PdfDocument(bytes(data))
         try:
             if not 0 < len(pdf) <= MAX_PAGES:
@@ -40,9 +44,18 @@ async def inspect(request: Request):
                     if page.width * page.height > 2_000_000:
                         raise ValueError('Page dimensions exceed the viewer limit')
                     digital = bool(page.chars)
-                    cells = [{'value': c.value, 'header': c.header, 'status': c.status, 'bbox': c.bbox} for c in extract_page(page, 'geometry_v2')] if digital else []
+                    cells = []
+                    occurrences = {}
+                    if digital:
+                        for cell in extract_page(page, 'geometry_v2'):
+                            region = json.dumps(cell.bbox, separators=(',', ':'))
+                            occurrence = occurrences.get(region, 0)
+                            occurrences[region] = occurrence + 1
+                            region_id = hashlib.sha256(f'{region}:{occurrence}'.encode()).hexdigest()
+                            cells.append({'id': f'{document_id}:{i + 1}:{region_id}', 'value': cell.value,
+                                          'header': cell.header, 'status': cell.status, 'bbox': cell.bbox})
                     pages.append({'index': i, 'width': page.width, 'height': page.height, 'source': 'digital' if digital else 'scanned', 'cells': cells})
-            return {'pages': pages}
+            return {'document_id': document_id, 'pages': pages}
         finally:
             pdf.close()
     except Exception as exc:

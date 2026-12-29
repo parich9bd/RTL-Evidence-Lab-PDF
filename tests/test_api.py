@@ -17,7 +17,11 @@ def test_contract_uses_real_extractor():
     expected = extract(path, 'geometry_v2')
     actual = [cell for page in pages for cell in page['cells']]
     assert expected and len(actual) == len(expected)
-    assert actual[0] == {'value': expected[0].value, 'header': expected[0].header, 'status': expected[0].status, 'bbox': list(expected[0].bbox)}
+    assert {k: actual[0][k] for k in ('value', 'header', 'status', 'bbox')} == {'value': expected[0].value, 'header': expected[0].header, 'status': expected[0].status, 'bbox': list(expected[0].bbox)}
+    again = client.post('/api/inspect', content=path.read_bytes()).json()
+    assert response.json()['document_id'] == again['document_id']
+    assert [c['id'] for p in pages for c in p['cells']] == [c['id'] for p in again['pages'] for c in p['cells']]
+    assert len({c['id'] for c in actual}) == len(actual)
 
 
 def test_scan_and_invalid_requests():
@@ -27,3 +31,19 @@ def test_scan_and_invalid_requests():
     assert client.post('/api/inspect', content=b'not a pdf').status_code == 400
     assert client.post('/api/inspect', content=b'%PDF-' + b'x' * (10 * 1024 * 1024)).status_code == 413
     assert client.post('/api/inspect', content=b'%PDF-', headers={'origin': 'https://example.com'}).status_code == 403
+
+
+def test_invalid_and_rotated_pdf_are_rejected():
+    import io
+    import pypdfium2 as pdfium
+
+    assert client.post('/api/inspect', content=b'%PDF-garbage').status_code == 400
+    source = pdfium.PdfDocument(ROOT / 'fixtures/pdf/ledger-1.pdf')
+    page = source[0]
+    page.set_rotation(90)
+    data = io.BytesIO()
+    source.save(data)
+    source.close()
+    response = client.post('/api/inspect', content=data.getvalue())
+    assert response.status_code == 400
+    assert 'Rotated or cropped' in response.json()['error']
