@@ -181,7 +181,7 @@ PLAYWRIGHT_CHROME=1 npm run test:e2e
 ```
 
 The full Python run requires Tesseract and the `fas` and `eng` language data described in Phase 03 above; without them the OCR integration case is skipped. The browser test starts both services and requires ports 13000 and 18000 to be free. The command above uses an installed Google Chrome, as in the verified setup. Alternatively run `npx playwright install chromium` once and use `npm run test:e2e` to use Playwright's Chromium. The Python lock captures the tested environment; `requirements-web.txt` remains the top-level dependency specification.
-Only run these development services on loopback. The API accepts PDFs up to 10 MiB and 30 pages, rejects rotated or cropped pages, and processes bytes in memory. It detects scans by the absence of selectable text, so mixed pages can be misclassified. OCR is experimental and is not run here; scanned pages require human review. Extraction is limited to the supported layouts and can omit or misassociate values; verify every result against the source. This is a local foundation, not a hardened public multi-user service.
+Only run these development services on loopback. The API accepts PDFs up to 10 MiB and 30 pages, rejects rotated or cropped pages, and processes bytes in memory. The API classifies pages with both text and detected PDF images as mixed, and image-only pages as scanned. Neither is extracted or eligible for reviewed export. This conservative heuristic can flag ordinary logos and can miss raster content not represented as a detected PDF image. OCR is experimental and is not run here; mixed and scanned pages require human review. Extraction is limited to the supported layouts and can omit or misassociate values; verify every result against the source. This is a local foundation, not a hardened public multi-user service.
 
 ## Phase 05 · Human review and local exports
 
@@ -189,10 +189,14 @@ Select an extracted cell to compare its immutable original header and value with
 
 Each cell ID combines the SHA-256 fingerprint of the original PDF bytes, one-based page number and a fingerprint of its bounding box and occurrence. It is stable for the same document and extractor output; changes to the PDF or extraction geometry may change IDs. Boxes use top-left PDF points. The audit JSON contains all extracted cells and their original and proposed strings, source page, box, extractor status and human decision. Reviewed JSON and CSV include only explicitly approved digital cells. The CSV prefixes every field with an apostrophe to make spreadsheet formula interpretation and numeric coercion less likely; use JSON for exact strings. No numeric normalisation is performed.
 
-Scanned pages remain unsupported for extraction: OCR is experimental and no scanned values can be approved in this workspace. The text-presence heuristic can misclassify mixed pages; all evidence still requires human verification. Exports are local files selected by the user and are not an authentication or tamper-proof audit system. The application is intended for a single local user; do not expose either service on the network.
+Scanned and mixed pages remain unsupported for extraction: OCR is experimental and no values on those pages can be approved in this workspace. Image detection is conservative but incomplete; all evidence still requires human verification. Exports are local files selected by the user and are not an authentication or tamper-proof audit system. The application is intended for a single local user; do not expose either service on the network.
 
 The browser tests use separate loopback ports 13000 and 18000; keep those ports free when running `PLAYWRIGHT_CHROME=1 npm run test:e2e`. The frontend's optional `NEXT_PUBLIC_API_PORT` changes only the loopback API port and must be set at build time for production builds.
 
 ## Phase 06 · Renderer-transfer evaluation
 
 The frozen LibreOffice-authored synthetic benchmark, criteria, per-document results and mixed-page limitation are documented in [the Phase 06 research report](docs/phase06-renderer-transfer.md). The pre-evaluation manifest and original PDFs are committed under `fixtures/phase06`; previous reports and extraction algorithms remain unchanged. Run `.venv313/bin/python -m evaluation.phase06` from the repository root to verify their hashes and reproduce the saved aggregate and failures.
+
+## Phase 06.1 · Experimental table discovery
+
+The frozen experimental `geometry_v3` candidate and its development and fresh-corpus comparisons are documented in [the Phase 06.1 report](docs/phase061-results.md). The workspace continues to use `geometry_v2`; the candidate is not a production replacement.

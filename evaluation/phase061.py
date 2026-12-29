@@ -16,6 +16,8 @@ def evaluate(manifest_path):
     manifest = json.loads(manifest_path.read_text())
     if digest(ROOT / 'src/extract.py') != manifest['extractor_sha256']:
         raise ValueError('Frozen baseline extractor changed')
+    if manifest.get('v3_sha256') and digest(ROOT / 'src/geometry_v3.py') != manifest['v3_sha256']:
+        raise ValueError('Frozen candidate extractor changed')
     results = []
     totals = {method: Counter() for method in METHODS}
     for spec in manifest['documents']:

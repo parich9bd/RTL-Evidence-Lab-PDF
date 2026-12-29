@@ -1,0 +1,4468 @@
+{
+  "manifest_sha256": "2b4a2462a01d61fb020a3bc55ed005dff23191c5ad0808459f829f680b54603e",
+  "v3_sha256": "7a823eaac8ed3116b23116a264c50e6e800a89ca5c5dc8d09942fb6d0eed3f0f",
+  "totals": {
+    "baseline": {
+      "expected": 47,
+      "emitted": 106,
+      "numeric_exact": 47,
+      "pairs": 0,
+      "covered": 24,
+      "abstentions": 46,
+      "missing": 0,
+      "extra": 59
+    },
+    "geometry_v2": {
+      "expected": 47,
+      "emitted": 106,
+      "numeric_exact": 47,
+      "pairs": 0,
+      "covered": 13,
+      "abstentions": 89,
+      "missing": 0,
+      "extra": 59
+    },
+    "geometry_v3": {
+      "expected": 47,
+      "emitted": 47,
+      "numeric_exact": 47,
+      "pairs": 47,
+      "covered": 47,
+      "abstentions": 0,
+      "missing": 0,
+      "extra": 0
+    }
+  },
+  "documents": [
+    {
+      "file": "clinic-stock.pdf",
+      "methods": {
+        "baseline": {
+          "counts": {
+            "expected": 9,
+            "emitted": 23,
+            "numeric_exact": 9,
+            "pairs": 0,
+            "covered": 6,
+            "abstentions": 8,
+            "missing": 0,
+            "extra": 14
+          },
+          "failures": [
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.9,
+                  61.770000000000095,
+                  73.10000000000001,
+                  73.7700000000001
+                ],
+                "value": "لااک",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  76.904,
+                  61.770000000000095,
+                  98.96,
+                  73.7700000000001
+                ],
+                "value": "هگرب",
+                "header": "Clinic",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  76.39199999999994,
+                  102.736,
+                  88.39199999999994
+                ],
+                "value": "Location:",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  105.71199999999999,
+                  76.39199999999994,
+                  132.35199999999998,
+                  88.39199999999994
+                ],
+                "value": "Ward",
+                "header": "Clinic",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  135.35199999999998,
+                  76.39199999999994,
+                  164.68,
+                  88.39199999999994
+                ],
+                "value": "Seven",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  90.19200000000001,
+                  96.72399999999999,
+                  102.19200000000001
+                ],
+                "value": "Verified",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  99.72399999999999,
+                  90.19200000000001,
+                  125.044,
+                  102.19200000000001
+                ],
+                "value": "stock",
+                "header": "Clinic",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  128.04399999999998,
+                  90.19200000000001,
+                  158.68,
+                  102.19200000000001
+                ],
+                "value": "record",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  215.35,
+                  109.63499999999999,
+                  245.754,
+                  120.63499999999999
+                ],
+                "value": "Stock",
+                "header": "Clinic",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  62.05,
+                  109.82000000000005,
+                  95.818,
+                  121.82000000000005
+                ],
+                "value": "هسانش",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  407.2,
+                  109.82000000000005,
+                  435.064,
+                  121.82000000000005
+                ],
+                "value": "رادقم",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c1",
+                "header": "شناسه",
+                "value": "09001",
+                "bbox": [
+                  57.0,
+                  126.975,
+                  210.075,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  61.95,
+                  133.93500000000006,
+                  96.88600000000001,
+                  144.93500000000006
+                ],
+                "value": "09001",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c2",
+                "header": "Stock",
+                "value": "4",
+                "bbox": [
+                  210.075,
+                  126.975,
+                  401.875,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  215.35,
+                  133.93500000000006,
+                  222.346,
+                  144.93500000000006
+                ],
+                "value": "4",
+                "header": "Clinic",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c3",
+                "header": "مقدار",
+                "value": "۴",
+                "bbox": [
+                  401.875,
+                  126.975,
+                  554.95,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  407.1,
+                  134.12,
+                  413.54400000000004,
+                  146.12
+                ],
+                "value": "۴",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c1",
+                "header": "شناسه",
+                "value": "09002",
+                "bbox": [
+                  57.0,
+                  151.275,
+                  210.075,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  61.95,
+                  158.235,
+                  96.88600000000001,
+                  169.235
+                ],
+                "value": "09002",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c2",
+                "header": "Stock",
+                "value": "6",
+                "bbox": [
+                  210.075,
+                  151.275,
+                  401.875,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  215.35,
+                  158.235,
+                  222.346,
+                  169.235
+                ],
+                "value": "6",
+                "header": "Clinic",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c3",
+                "header": "مقدار",
+                "value": "۶",
+                "bbox": [
+                  401.875,
+                  151.275,
+                  554.95,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  407.1,
+                  158.42000000000007,
+                  413.54400000000004,
+                  170.42000000000007
+                ],
+                "value": "۶",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c1",
+                "header": "شناسه",
+                "value": "09003",
+                "bbox": [
+                  57.0,
+                  175.575,
+                  210.075,
+                  199.55
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  61.95,
+                  182.53500000000008,
+                  96.88600000000001,
+                  193.53500000000008
+                ],
+                "value": "09003",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c2",
+                "header": "Stock",
+                "value": "9",
+                "bbox": [
+                  210.075,
+                  175.575,
+                  401.875,
+                  199.55
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  215.35,
+                  182.53500000000008,
+                  222.346,
+                  193.53500000000008
+                ],
+                "value": "9",
+                "header": "Clinic",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c3",
+                "header": "مقدار",
+                "value": "۹",
+                "bbox": [
+                  401.875,
+                  175.575,
+                  554.95,
+                  199.55
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  407.1,
+                  182.72000000000003,
+                  413.54400000000004,
+                  194.72000000000003
+                ],
+                "value": "۹",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  201.192,
+                  76.096,
+                  213.192
+                ],
+                "value": "End",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  79.096,
+                  201.192,
+                  89.092,
+                  213.192
+                ],
+                "value": "of",
+                "header": "Clinic",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.092,
+                  201.192,
+                  122.72800000000001,
+                  213.192
+                ],
+                "value": "record",
+                "header": "stock",
+                "status": "assigned"
+              }
+            }
+          ]
+        },
+        "geometry_v2": {
+          "counts": {
+            "expected": 9,
+            "emitted": 23,
+            "numeric_exact": 9,
+            "pairs": 0,
+            "covered": 3,
+            "abstentions": 19,
+            "missing": 0,
+            "extra": 14
+          },
+          "failures": [
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.9,
+                  61.770000000000095,
+                  73.10000000000001,
+                  73.7700000000001
+                ],
+                "value": "لااک",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  76.904,
+                  61.770000000000095,
+                  98.96,
+                  73.7700000000001
+                ],
+                "value": "هگرب",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  76.39199999999994,
+                  102.736,
+                  88.39199999999994
+                ],
+                "value": "Location:",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  105.71199999999999,
+                  76.39199999999994,
+                  132.35199999999998,
+                  88.39199999999994
+                ],
+                "value": "Ward",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  135.35199999999998,
+                  76.39199999999994,
+                  164.68,
+                  88.39199999999994
+                ],
+                "value": "Seven",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  90.19200000000001,
+                  96.72399999999999,
+                  102.19200000000001
+                ],
+                "value": "Verified",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  99.72399999999999,
+                  90.19200000000001,
+                  125.044,
+                  102.19200000000001
+                ],
+                "value": "stock",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  128.04399999999998,
+                  90.19200000000001,
+                  158.68,
+                  102.19200000000001
+                ],
+                "value": "record",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  215.35,
+                  109.63499999999999,
+                  245.754,
+                  120.63499999999999
+                ],
+                "value": "Stock",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  62.05,
+                  109.82000000000005,
+                  95.818,
+                  121.82000000000005
+                ],
+                "value": "هسانش",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  407.2,
+                  109.82000000000005,
+                  435.064,
+                  121.82000000000005
+                ],
+                "value": "رادقم",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c1",
+                "header": "شناسه",
+                "value": "09001",
+                "bbox": [
+                  57.0,
+                  126.975,
+                  210.075,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  61.95,
+                  133.93500000000006,
+                  96.88600000000001,
+                  144.93500000000006
+                ],
+                "value": "09001",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c2",
+                "header": "Stock",
+                "value": "4",
+                "bbox": [
+                  210.075,
+                  126.975,
+                  401.875,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  215.35,
+                  133.93500000000006,
+                  222.346,
+                  144.93500000000006
+                ],
+                "value": "4",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c3",
+                "header": "مقدار",
+                "value": "۴",
+                "bbox": [
+                  401.875,
+                  126.975,
+                  554.95,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  407.1,
+                  134.12,
+                  413.54400000000004,
+                  146.12
+                ],
+                "value": "۴",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c1",
+                "header": "شناسه",
+                "value": "09002",
+                "bbox": [
+                  57.0,
+                  151.275,
+                  210.075,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  61.95,
+                  158.235,
+                  96.88600000000001,
+                  169.235
+                ],
+                "value": "09002",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c2",
+                "header": "Stock",
+                "value": "6",
+                "bbox": [
+                  210.075,
+                  151.275,
+                  401.875,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  215.35,
+                  158.235,
+                  222.346,
+                  169.235
+                ],
+                "value": "6",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c3",
+                "header": "مقدار",
+                "value": "۶",
+                "bbox": [
+                  401.875,
+                  151.275,
+                  554.95,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  407.1,
+                  158.42000000000007,
+                  413.54400000000004,
+                  170.42000000000007
+                ],
+                "value": "۶",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c1",
+                "header": "شناسه",
+                "value": "09003",
+                "bbox": [
+                  57.0,
+                  175.575,
+                  210.075,
+                  199.55
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  61.95,
+                  182.53500000000008,
+                  96.88600000000001,
+                  193.53500000000008
+                ],
+                "value": "09003",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c2",
+                "header": "Stock",
+                "value": "9",
+                "bbox": [
+                  210.075,
+                  175.575,
+                  401.875,
+                  199.55
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  215.35,
+                  182.53500000000008,
+                  222.346,
+                  193.53500000000008
+                ],
+                "value": "9",
+                "header": "stock",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c3",
+                "header": "مقدار",
+                "value": "۹",
+                "bbox": [
+                  401.875,
+                  175.575,
+                  554.95,
+                  199.55
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  407.1,
+                  182.72000000000003,
+                  413.54400000000004,
+                  194.72000000000003
+                ],
+                "value": "۹",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  201.192,
+                  76.096,
+                  213.192
+                ],
+                "value": "End",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  79.096,
+                  201.192,
+                  89.092,
+                  213.192
+                ],
+                "value": "of",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.092,
+                  201.192,
+                  122.72800000000001,
+                  213.192
+                ],
+                "value": "record",
+                "header": null,
+                "status": "abstain"
+              }
+            }
+          ]
+        },
+        "geometry_v3": {
+          "counts": {
+            "expected": 9,
+            "emitted": 9,
+            "numeric_exact": 9,
+            "pairs": 9,
+            "covered": 9,
+            "abstentions": 0,
+            "missing": 0,
+            "extra": 0
+          },
+          "failures": []
+        }
+      },
+      "paired_v3_minus_v2": {
+        "numeric_exact": 0,
+        "pairs": 9,
+        "covered": 6,
+        "abstentions": -19,
+        "missing": 0,
+        "extra": -14
+      }
+    },
+    {
+      "file": "market-order.pdf",
+      "methods": {
+        "baseline": {
+          "counts": {
+            "expected": 16,
+            "emitted": 31,
+            "numeric_exact": 16,
+            "pairs": 0,
+            "covered": 6,
+            "abstentions": 16,
+            "missing": 0,
+            "extra": 15
+          },
+          "failures": [
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.9,
+                  61.770000000000095,
+                  78.8,
+                  73.7700000000001
+                ],
+                "value": "رازاب",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  82.592,
+                  61.770000000000095,
+                  122.75599999999999,
+                  73.7700000000001
+                ],
+                "value": "شرافس",
+                "header": "Market",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  76.39199999999994,
+                  108.688,
+                  88.39199999999994
+                ],
+                "value": "Reference:",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  111.7,
+                  76.39199999999994,
+                  136.324,
+                  88.39199999999994
+                ],
+                "value": "West",
+                "header": "Market",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  139.336,
+                  76.39199999999994,
+                  175.31200000000004,
+                  88.39199999999994
+                ],
+                "value": "counter",
+                "header": "order",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  90.19200000000001,
+                  96.72399999999999,
+                  102.19200000000001
+                ],
+                "value": "Verified",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  99.72399999999999,
+                  90.19200000000001,
+                  125.044,
+                  102.19200000000001
+                ],
+                "value": "stock",
+                "header": "Market",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  128.04399999999998,
+                  90.19200000000001,
+                  158.68,
+                  102.19200000000001
+                ],
+                "value": "record",
+                "header": "order",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  249.75,
+                  109.03500000000008,
+                  282.387,
+                  120.03500000000008
+                ],
+                "value": "Count",
+                "header": "Market",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  523.35,
+                  109.03500000000008,
+                  550.8720000000001,
+                  120.03500000000008
+                ],
+                "value": "Total",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  155.45,
+                  109.22000000000003,
+                  167.45,
+                  121.22000000000003
+                ],
+                "value": "دک",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  379.85,
+                  109.22000000000003,
+                  397.526,
+                  121.22000000000003
+                ],
+                "value": "خرن",
+                "header": "order",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c1",
+                "header": "کد",
+                "value": "00671",
+                "bbox": [
+                  56.7,
+                  125.5,
+                  171.7,
+                  148.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  132.4,
+                  132.135,
+                  167.336,
+                  143.135
+                ],
+                "value": "00671",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c3",
+                "header": "نرخ",
+                "value": "12",
+                "bbox": [
+                  286.7,
+                  125.5,
+                  401.7,
+                  148.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  383.5,
+                  132.135,
+                  397.448,
+                  143.135
+                ],
+                "value": "12",
+                "header": "order",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c4",
+                "header": "Total",
+                "value": "36",
+                "bbox": [
+                  401.7,
+                  125.5,
+                  555.5,
+                  148.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.95,
+                  132.135,
+                  550.898,
+                  143.135
+                ],
+                "value": "36",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c2",
+                "header": "Count",
+                "value": "۳",
+                "bbox": [
+                  171.7,
+                  125.5,
+                  286.7,
+                  148.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  276.0,
+                  132.32000000000005,
+                  282.444,
+                  144.32000000000005
+                ],
+                "value": "۳",
+                "header": "Market",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c1",
+                "header": "کد",
+                "value": "00672",
+                "bbox": [
+                  56.7,
+                  148.5,
+                  171.7,
+                  171.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  132.4,
+                  155.235,
+                  167.336,
+                  166.235
+                ],
+                "value": "00672",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c3",
+                "header": "نرخ",
+                "value": "15",
+                "bbox": [
+                  286.7,
+                  148.5,
+                  401.7,
+                  171.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  383.5,
+                  155.235,
+                  397.448,
+                  166.235
+                ],
+                "value": "15",
+                "header": "order",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c4",
+                "header": "Total",
+                "value": "75",
+                "bbox": [
+                  401.7,
+                  148.5,
+                  555.5,
+                  171.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.95,
+                  155.235,
+                  550.898,
+                  166.235
+                ],
+                "value": "75",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c2",
+                "header": "Count",
+                "value": "۵",
+                "bbox": [
+                  171.7,
+                  148.5,
+                  286.7,
+                  171.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  276.0,
+                  155.42000000000007,
+                  282.444,
+                  167.42000000000007
+                ],
+                "value": "۵",
+                "header": "Market",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c1",
+                "header": "کد",
+                "value": "00673",
+                "bbox": [
+                  56.7,
+                  171.5,
+                  171.7,
+                  194.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  132.4,
+                  178.33500000000004,
+                  167.336,
+                  189.33500000000004
+                ],
+                "value": "00673",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c3",
+                "header": "نرخ",
+                "value": "20",
+                "bbox": [
+                  286.7,
+                  171.5,
+                  401.7,
+                  194.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  383.5,
+                  178.33500000000004,
+                  397.448,
+                  189.33500000000004
+                ],
+                "value": "20",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c4",
+                "header": "Total",
+                "value": "140",
+                "bbox": [
+                  401.7,
+                  171.5,
+                  555.5,
+                  194.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  529.95,
+                  178.33500000000004,
+                  550.894,
+                  189.33500000000004
+                ],
+                "value": "140",
+                "header": "Market",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c2",
+                "header": "Count",
+                "value": "۷",
+                "bbox": [
+                  171.7,
+                  171.5,
+                  286.7,
+                  194.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  276.0,
+                  178.5200000000001,
+                  282.444,
+                  190.5200000000001
+                ],
+                "value": "۷",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c1",
+                "header": "کد",
+                "value": "00674",
+                "bbox": [
+                  56.7,
+                  194.5,
+                  171.7,
+                  217
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  132.4,
+                  201.43500000000006,
+                  167.336,
+                  212.43500000000006
+                ],
+                "value": "00674",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c3",
+                "header": "نرخ",
+                "value": "30",
+                "bbox": [
+                  286.7,
+                  194.5,
+                  401.7,
+                  217
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  383.5,
+                  201.43500000000006,
+                  397.448,
+                  212.43500000000006
+                ],
+                "value": "30",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c4",
+                "header": "Total",
+                "value": "270",
+                "bbox": [
+                  401.7,
+                  194.5,
+                  555.5,
+                  217
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  529.95,
+                  201.43500000000006,
+                  550.894,
+                  212.43500000000006
+                ],
+                "value": "270",
+                "header": "Market",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c2",
+                "header": "Count",
+                "value": "۹",
+                "bbox": [
+                  171.7,
+                  194.5,
+                  286.7,
+                  217
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  276.0,
+                  201.62,
+                  282.444,
+                  213.62
+                ],
+                "value": "۹",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  219.49199999999996,
+                  76.096,
+                  231.49199999999996
+                ],
+                "value": "End",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  79.096,
+                  219.49199999999996,
+                  89.092,
+                  231.49199999999996
+                ],
+                "value": "of",
+                "header": "Market",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.092,
+                  219.49199999999996,
+                  122.72800000000001,
+                  231.49199999999996
+                ],
+                "value": "record",
+                "header": "order",
+                "status": "assigned"
+              }
+            }
+          ]
+        },
+        "geometry_v2": {
+          "counts": {
+            "expected": 16,
+            "emitted": 31,
+            "numeric_exact": 16,
+            "pairs": 0,
+            "covered": 4,
+            "abstentions": 26,
+            "missing": 0,
+            "extra": 15
+          },
+          "failures": [
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.9,
+                  61.770000000000095,
+                  78.8,
+                  73.7700000000001
+                ],
+                "value": "رازاب",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  82.592,
+                  61.770000000000095,
+                  122.75599999999999,
+                  73.7700000000001
+                ],
+                "value": "شرافس",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  76.39199999999994,
+                  108.688,
+                  88.39199999999994
+                ],
+                "value": "Reference:",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  111.7,
+                  76.39199999999994,
+                  136.324,
+                  88.39199999999994
+                ],
+                "value": "West",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  139.336,
+                  76.39199999999994,
+                  175.31200000000004,
+                  88.39199999999994
+                ],
+                "value": "counter",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  90.19200000000001,
+                  96.72399999999999,
+                  102.19200000000001
+                ],
+                "value": "Verified",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  99.72399999999999,
+                  90.19200000000001,
+                  125.044,
+                  102.19200000000001
+                ],
+                "value": "stock",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  128.04399999999998,
+                  90.19200000000001,
+                  158.68,
+                  102.19200000000001
+                ],
+                "value": "record",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  249.75,
+                  109.03500000000008,
+                  282.387,
+                  120.03500000000008
+                ],
+                "value": "Count",
+                "header": "order",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  523.35,
+                  109.03500000000008,
+                  550.8720000000001,
+                  120.03500000000008
+                ],
+                "value": "Total",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  155.45,
+                  109.22000000000003,
+                  167.45,
+                  121.22000000000003
+                ],
+                "value": "دک",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  379.85,
+                  109.22000000000003,
+                  397.526,
+                  121.22000000000003
+                ],
+                "value": "خرن",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c1",
+                "header": "کد",
+                "value": "00671",
+                "bbox": [
+                  56.7,
+                  125.5,
+                  171.7,
+                  148.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  132.4,
+                  132.135,
+                  167.336,
+                  143.135
+                ],
+                "value": "00671",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c3",
+                "header": "نرخ",
+                "value": "12",
+                "bbox": [
+                  286.7,
+                  125.5,
+                  401.7,
+                  148.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  383.5,
+                  132.135,
+                  397.448,
+                  143.135
+                ],
+                "value": "12",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c4",
+                "header": "Total",
+                "value": "36",
+                "bbox": [
+                  401.7,
+                  125.5,
+                  555.5,
+                  148.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.95,
+                  132.135,
+                  550.898,
+                  143.135
+                ],
+                "value": "36",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c2",
+                "header": "Count",
+                "value": "۳",
+                "bbox": [
+                  171.7,
+                  125.5,
+                  286.7,
+                  148.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  276.0,
+                  132.32000000000005,
+                  282.444,
+                  144.32000000000005
+                ],
+                "value": "۳",
+                "header": "order",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c1",
+                "header": "کد",
+                "value": "00672",
+                "bbox": [
+                  56.7,
+                  148.5,
+                  171.7,
+                  171.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  132.4,
+                  155.235,
+                  167.336,
+                  166.235
+                ],
+                "value": "00672",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c3",
+                "header": "نرخ",
+                "value": "15",
+                "bbox": [
+                  286.7,
+                  148.5,
+                  401.7,
+                  171.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  383.5,
+                  155.235,
+                  397.448,
+                  166.235
+                ],
+                "value": "15",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c4",
+                "header": "Total",
+                "value": "75",
+                "bbox": [
+                  401.7,
+                  148.5,
+                  555.5,
+                  171.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.95,
+                  155.235,
+                  550.898,
+                  166.235
+                ],
+                "value": "75",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c2",
+                "header": "Count",
+                "value": "۵",
+                "bbox": [
+                  171.7,
+                  148.5,
+                  286.7,
+                  171.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  276.0,
+                  155.42000000000007,
+                  282.444,
+                  167.42000000000007
+                ],
+                "value": "۵",
+                "header": "order",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c1",
+                "header": "کد",
+                "value": "00673",
+                "bbox": [
+                  56.7,
+                  171.5,
+                  171.7,
+                  194.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  132.4,
+                  178.33500000000004,
+                  167.336,
+                  189.33500000000004
+                ],
+                "value": "00673",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c3",
+                "header": "نرخ",
+                "value": "20",
+                "bbox": [
+                  286.7,
+                  171.5,
+                  401.7,
+                  194.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  383.5,
+                  178.33500000000004,
+                  397.448,
+                  189.33500000000004
+                ],
+                "value": "20",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c4",
+                "header": "Total",
+                "value": "140",
+                "bbox": [
+                  401.7,
+                  171.5,
+                  555.5,
+                  194.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  529.95,
+                  178.33500000000004,
+                  550.894,
+                  189.33500000000004
+                ],
+                "value": "140",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c2",
+                "header": "Count",
+                "value": "۷",
+                "bbox": [
+                  171.7,
+                  171.5,
+                  286.7,
+                  194.5
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  276.0,
+                  178.5200000000001,
+                  282.444,
+                  190.5200000000001
+                ],
+                "value": "۷",
+                "header": "order",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c1",
+                "header": "کد",
+                "value": "00674",
+                "bbox": [
+                  56.7,
+                  194.5,
+                  171.7,
+                  217
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  132.4,
+                  201.43500000000006,
+                  167.336,
+                  212.43500000000006
+                ],
+                "value": "00674",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c3",
+                "header": "نرخ",
+                "value": "30",
+                "bbox": [
+                  286.7,
+                  194.5,
+                  401.7,
+                  217
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  383.5,
+                  201.43500000000006,
+                  397.448,
+                  212.43500000000006
+                ],
+                "value": "30",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c4",
+                "header": "Total",
+                "value": "270",
+                "bbox": [
+                  401.7,
+                  194.5,
+                  555.5,
+                  217
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  529.95,
+                  201.43500000000006,
+                  550.894,
+                  212.43500000000006
+                ],
+                "value": "270",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c2",
+                "header": "Count",
+                "value": "۹",
+                "bbox": [
+                  171.7,
+                  194.5,
+                  286.7,
+                  217
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  276.0,
+                  201.62,
+                  282.444,
+                  213.62
+                ],
+                "value": "۹",
+                "header": "order",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  219.49199999999996,
+                  76.096,
+                  231.49199999999996
+                ],
+                "value": "End",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  79.096,
+                  219.49199999999996,
+                  89.092,
+                  231.49199999999996
+                ],
+                "value": "of",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.092,
+                  219.49199999999996,
+                  122.72800000000001,
+                  231.49199999999996
+                ],
+                "value": "record",
+                "header": null,
+                "status": "abstain"
+              }
+            }
+          ]
+        },
+        "geometry_v3": {
+          "counts": {
+            "expected": 16,
+            "emitted": 16,
+            "numeric_exact": 16,
+            "pairs": 16,
+            "covered": 16,
+            "abstentions": 0,
+            "missing": 0,
+            "extra": 0
+          },
+          "failures": []
+        }
+      },
+      "paired_v3_minus_v2": {
+        "numeric_exact": 0,
+        "pairs": 16,
+        "covered": 12,
+        "abstentions": -26,
+        "missing": 0,
+        "extra": -15
+      }
+    },
+    {
+      "file": "depot-close.pdf",
+      "methods": {
+        "baseline": {
+          "counts": {
+            "expected": 10,
+            "emitted": 26,
+            "numeric_exact": 10,
+            "pairs": 0,
+            "covered": 4,
+            "abstentions": 13,
+            "missing": 0,
+            "extra": 16
+          },
+          "failures": [
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.9,
+                  61.770000000000095,
+                  91.616,
+                  73.7700000000001
+                ],
+                "value": "یزکرم",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  95.42,
+                  61.770000000000095,
+                  115.136,
+                  73.7700000000001
+                ],
+                "value": "رابنا",
+                "header": "Depot",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  76.39199999999994,
+                  99.388,
+                  88.39199999999994
+                ],
+                "value": "Prepared",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  102.388,
+                  76.39199999999994,
+                  116.38,
+                  88.39199999999994
+                ],
+                "value": "for",
+                "header": "Depot",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  119.38,
+                  76.39199999999994,
+                  152.01999999999998,
+                  88.39199999999994
+                ],
+                "value": "review",
+                "header": "closing",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  90.19200000000001,
+                  96.72399999999999,
+                  102.19200000000001
+                ],
+                "value": "Verified",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  99.72399999999999,
+                  90.19200000000001,
+                  125.044,
+                  102.19200000000001
+                ],
+                "value": "stock",
+                "header": "Depot",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  128.04399999999998,
+                  90.19200000000001,
+                  158.68,
+                  102.19200000000001
+                ],
+                "value": "record",
+                "header": "closing",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  199.8,
+                  109.63499999999999,
+                  219.24800000000002,
+                  120.63499999999999
+                ],
+                "value": "Qty",
+                "header": "Depot",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  288.05,
+                  109.63499999999999,
+                  320.687,
+                  120.63499999999999
+                ],
+                "value": "Count",
+                "header": "closing",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  103.55,
+                  109.82000000000005,
+                  115.55,
+                  121.82000000000005
+                ],
+                "value": "دک",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  386.95,
+                  109.82000000000005,
+                  414.98199999999997,
+                  121.82000000000005
+                ],
+                "value": "تمیق",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  492.4,
+                  109.82000000000005,
+                  513.124,
+                  121.82000000000005
+                ],
+                "value": "عمج",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c1",
+                "header": "کد",
+                "value": "00701",
+                "bbox": [
+                  57.0,
+                  126.975,
+                  161.975,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.0,
+                  133.93500000000006,
+                  126.93599999999999,
+                  144.93500000000006
+                ],
+                "value": "00701",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c2",
+                "header": "Qty",
+                "value": "11",
+                "bbox": [
+                  161.975,
+                  126.975,
+                  256.875,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  202.55,
+                  133.93500000000006,
+                  216.49800000000002,
+                  144.93500000000006
+                ],
+                "value": "11",
+                "header": "Depot",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c3",
+                "header": "Count",
+                "value": "11",
+                "bbox": [
+                  256.875,
+                  126.975,
+                  351.675,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  297.4,
+                  133.93500000000006,
+                  311.34799999999996,
+                  144.93500000000006
+                ],
+                "value": "11",
+                "header": "closing",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c5",
+                "header": "جمع",
+                "value": "121",
+                "bbox": [
+                  449.875,
+                  126.975,
+                  554.95,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  492.25,
+                  133.93500000000006,
+                  513.194,
+                  144.93500000000006
+                ],
+                "value": "121",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c4",
+                "header": "قیمت",
+                "value": "۱۱",
+                "bbox": [
+                  351.675,
+                  126.975,
+                  449.875,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  394.45,
+                  134.12,
+                  407.29,
+                  146.12
+                ],
+                "value": "۱۱",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c1",
+                "header": "کد",
+                "value": "00702",
+                "bbox": [
+                  57.0,
+                  151.275,
+                  161.975,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.0,
+                  158.235,
+                  126.93599999999999,
+                  169.235
+                ],
+                "value": "00702",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c2",
+                "header": "Qty",
+                "value": "12",
+                "bbox": [
+                  161.975,
+                  151.275,
+                  256.875,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  202.55,
+                  158.235,
+                  216.49800000000002,
+                  169.235
+                ],
+                "value": "12",
+                "header": "Depot",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c3",
+                "header": "Count",
+                "value": "12",
+                "bbox": [
+                  256.875,
+                  151.275,
+                  351.675,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  297.4,
+                  158.235,
+                  311.34799999999996,
+                  169.235
+                ],
+                "value": "12",
+                "header": "closing",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c5",
+                "header": "جمع",
+                "value": "144",
+                "bbox": [
+                  449.875,
+                  151.275,
+                  554.95,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  492.25,
+                  158.235,
+                  513.194,
+                  169.235
+                ],
+                "value": "144",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c4",
+                "header": "قیمت",
+                "value": "۱۲",
+                "bbox": [
+                  351.675,
+                  151.275,
+                  449.875,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  394.45,
+                  158.42000000000007,
+                  407.29,
+                  170.42000000000007
+                ],
+                "value": "۱۲",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  176.89199999999994,
+                  76.096,
+                  188.89199999999994
+                ],
+                "value": "End",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  79.096,
+                  176.89199999999994,
+                  89.092,
+                  188.89199999999994
+                ],
+                "value": "of",
+                "header": "Depot",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.092,
+                  176.89199999999994,
+                  122.72800000000001,
+                  188.89199999999994
+                ],
+                "value": "record",
+                "header": "closing",
+                "status": "assigned"
+              }
+            }
+          ]
+        },
+        "geometry_v2": {
+          "counts": {
+            "expected": 10,
+            "emitted": 26,
+            "numeric_exact": 10,
+            "pairs": 0,
+            "covered": 2,
+            "abstentions": 23,
+            "missing": 0,
+            "extra": 16
+          },
+          "failures": [
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.9,
+                  61.770000000000095,
+                  91.616,
+                  73.7700000000001
+                ],
+                "value": "یزکرم",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  95.42,
+                  61.770000000000095,
+                  115.136,
+                  73.7700000000001
+                ],
+                "value": "رابنا",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  76.39199999999994,
+                  99.388,
+                  88.39199999999994
+                ],
+                "value": "Prepared",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  102.388,
+                  76.39199999999994,
+                  116.38,
+                  88.39199999999994
+                ],
+                "value": "for",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  119.38,
+                  76.39199999999994,
+                  152.01999999999998,
+                  88.39199999999994
+                ],
+                "value": "review",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  90.19200000000001,
+                  96.72399999999999,
+                  102.19200000000001
+                ],
+                "value": "Verified",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  99.72399999999999,
+                  90.19200000000001,
+                  125.044,
+                  102.19200000000001
+                ],
+                "value": "stock",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  128.04399999999998,
+                  90.19200000000001,
+                  158.68,
+                  102.19200000000001
+                ],
+                "value": "record",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  199.8,
+                  109.63499999999999,
+                  219.24800000000002,
+                  120.63499999999999
+                ],
+                "value": "Qty",
+                "header": "closing",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  288.05,
+                  109.63499999999999,
+                  320.687,
+                  120.63499999999999
+                ],
+                "value": "Count",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  103.55,
+                  109.82000000000005,
+                  115.55,
+                  121.82000000000005
+                ],
+                "value": "دک",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  386.95,
+                  109.82000000000005,
+                  414.98199999999997,
+                  121.82000000000005
+                ],
+                "value": "تمیق",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  492.4,
+                  109.82000000000005,
+                  513.124,
+                  121.82000000000005
+                ],
+                "value": "عمج",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c1",
+                "header": "کد",
+                "value": "00701",
+                "bbox": [
+                  57.0,
+                  126.975,
+                  161.975,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.0,
+                  133.93500000000006,
+                  126.93599999999999,
+                  144.93500000000006
+                ],
+                "value": "00701",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c2",
+                "header": "Qty",
+                "value": "11",
+                "bbox": [
+                  161.975,
+                  126.975,
+                  256.875,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  202.55,
+                  133.93500000000006,
+                  216.49800000000002,
+                  144.93500000000006
+                ],
+                "value": "11",
+                "header": "closing",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c3",
+                "header": "Count",
+                "value": "11",
+                "bbox": [
+                  256.875,
+                  126.975,
+                  351.675,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  297.4,
+                  133.93500000000006,
+                  311.34799999999996,
+                  144.93500000000006
+                ],
+                "value": "11",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c5",
+                "header": "جمع",
+                "value": "121",
+                "bbox": [
+                  449.875,
+                  126.975,
+                  554.95,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  492.25,
+                  133.93500000000006,
+                  513.194,
+                  144.93500000000006
+                ],
+                "value": "121",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c4",
+                "header": "قیمت",
+                "value": "۱۱",
+                "bbox": [
+                  351.675,
+                  126.975,
+                  449.875,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  394.45,
+                  134.12,
+                  407.29,
+                  146.12
+                ],
+                "value": "۱۱",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c1",
+                "header": "کد",
+                "value": "00702",
+                "bbox": [
+                  57.0,
+                  151.275,
+                  161.975,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.0,
+                  158.235,
+                  126.93599999999999,
+                  169.235
+                ],
+                "value": "00702",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c2",
+                "header": "Qty",
+                "value": "12",
+                "bbox": [
+                  161.975,
+                  151.275,
+                  256.875,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  202.55,
+                  158.235,
+                  216.49800000000002,
+                  169.235
+                ],
+                "value": "12",
+                "header": "closing",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c3",
+                "header": "Count",
+                "value": "12",
+                "bbox": [
+                  256.875,
+                  151.275,
+                  351.675,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  297.4,
+                  158.235,
+                  311.34799999999996,
+                  169.235
+                ],
+                "value": "12",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c5",
+                "header": "جمع",
+                "value": "144",
+                "bbox": [
+                  449.875,
+                  151.275,
+                  554.95,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  492.25,
+                  158.235,
+                  513.194,
+                  169.235
+                ],
+                "value": "144",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c4",
+                "header": "قیمت",
+                "value": "۱۲",
+                "bbox": [
+                  351.675,
+                  151.275,
+                  449.875,
+                  175.25
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  394.45,
+                  158.42000000000007,
+                  407.29,
+                  170.42000000000007
+                ],
+                "value": "۱۲",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  176.89199999999994,
+                  76.096,
+                  188.89199999999994
+                ],
+                "value": "End",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  79.096,
+                  176.89199999999994,
+                  89.092,
+                  188.89199999999994
+                ],
+                "value": "of",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.092,
+                  176.89199999999994,
+                  122.72800000000001,
+                  188.89199999999994
+                ],
+                "value": "record",
+                "header": null,
+                "status": "abstain"
+              }
+            }
+          ]
+        },
+        "geometry_v3": {
+          "counts": {
+            "expected": 10,
+            "emitted": 10,
+            "numeric_exact": 10,
+            "pairs": 10,
+            "covered": 10,
+            "abstentions": 0,
+            "missing": 0,
+            "extra": 0
+          },
+          "failures": []
+        }
+      },
+      "paired_v3_minus_v2": {
+        "numeric_exact": 0,
+        "pairs": 10,
+        "covered": 8,
+        "abstentions": -23,
+        "missing": 0,
+        "extra": -16
+      }
+    },
+    {
+      "file": "supply-receipt.pdf",
+      "methods": {
+        "baseline": {
+          "counts": {
+            "expected": 12,
+            "emitted": 26,
+            "numeric_exact": 12,
+            "pairs": 0,
+            "covered": 8,
+            "abstentions": 9,
+            "missing": 0,
+            "extra": 14
+          },
+          "failures": [
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.85,
+                  61.770000000000095,
+                  86.538,
+                  73.7700000000001
+                ],
+                "value": "لیوحت",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  90.33000000000001,
+                  61.770000000000095,
+                  116.046,
+                  73.7700000000001
+                ],
+                "value": "دیسر",
+                "header": "Supply",
+                "status": "review"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  76.39199999999994,
+                  108.688,
+                  88.39199999999994
+                ],
+                "value": "Reference:",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  111.7,
+                  76.39199999999994,
+                  139.684,
+                  88.39199999999994
+                ],
+                "value": "South",
+                "header": "Supply",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  142.684,
+                  76.39199999999994,
+                  164.68,
+                  88.39199999999994
+                ],
+                "value": "desk",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  90.19200000000001,
+                  96.72399999999999,
+                  102.19200000000001
+                ],
+                "value": "Verified",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  99.72399999999999,
+                  90.19200000000001,
+                  125.044,
+                  102.19200000000001
+                ],
+                "value": "stock",
+                "header": "Supply",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  128.04399999999998,
+                  90.19200000000001,
+                  158.68,
+                  102.19200000000001
+                ],
+                "value": "record",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  368.75,
+                  109.63499999999999,
+                  396.81100000000004,
+                  120.63499999999999
+                ],
+                "value": "Units",
+                "header": "Supply",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  210.85,
+                  109.82000000000005,
+                  243.514,
+                  121.82000000000005
+                ],
+                "value": "هرامش",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  530.0,
+                  109.82000000000005,
+                  550.3639999999999,
+                  121.82000000000005
+                ],
+                "value": "غلبم",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c1",
+                "header": "شماره",
+                "value": "00450",
+                "bbox": [
+                  57.0,
+                  126.975,
+                  248.475,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  208.5,
+                  133.93500000000006,
+                  243.436,
+                  144.93500000000006
+                ],
+                "value": "00450",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c3",
+                "header": "مبلغ",
+                "value": "17",
+                "bbox": [
+                  401.875,
+                  126.975,
+                  554.95,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.35,
+                  133.93500000000006,
+                  550.298,
+                  144.93500000000006
+                ],
+                "value": "17",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c2",
+                "header": "Units",
+                "value": "۱۷",
+                "bbox": [
+                  248.475,
+                  126.975,
+                  401.875,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  384.0,
+                  134.12,
+                  396.84000000000003,
+                  146.12
+                ],
+                "value": "۱۷",
+                "header": "Supply",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c1",
+                "header": "شماره",
+                "value": "00451",
+                "bbox": [
+                  57.0,
+                  151.275,
+                  248.475,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  208.5,
+                  158.235,
+                  243.436,
+                  169.235
+                ],
+                "value": "00451",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c3",
+                "header": "مبلغ",
+                "value": "21",
+                "bbox": [
+                  401.875,
+                  151.275,
+                  554.95,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.35,
+                  158.235,
+                  550.298,
+                  169.235
+                ],
+                "value": "21",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c2",
+                "header": "Units",
+                "value": "۲۱",
+                "bbox": [
+                  248.475,
+                  151.275,
+                  401.875,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  384.0,
+                  158.42000000000007,
+                  396.84000000000003,
+                  170.42000000000007
+                ],
+                "value": "۲۱",
+                "header": "Supply",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c1",
+                "header": "شماره",
+                "value": "00452",
+                "bbox": [
+                  57.0,
+                  175.575,
+                  248.475,
+                  199.875
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  208.5,
+                  182.53500000000008,
+                  243.436,
+                  193.53500000000008
+                ],
+                "value": "00452",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c3",
+                "header": "مبلغ",
+                "value": "24",
+                "bbox": [
+                  401.875,
+                  175.575,
+                  554.95,
+                  199.875
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.35,
+                  182.53500000000008,
+                  550.298,
+                  193.53500000000008
+                ],
+                "value": "24",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c2",
+                "header": "Units",
+                "value": "۲۴",
+                "bbox": [
+                  248.475,
+                  175.575,
+                  401.875,
+                  199.875
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  384.0,
+                  182.72000000000003,
+                  396.84000000000003,
+                  194.72000000000003
+                ],
+                "value": "۲۴",
+                "header": "Supply",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c1",
+                "header": "شماره",
+                "value": "00453",
+                "bbox": [
+                  57.0,
+                  199.875,
+                  248.475,
+                  223.85
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  208.5,
+                  206.83500000000004,
+                  243.436,
+                  217.83500000000004
+                ],
+                "value": "00453",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c3",
+                "header": "مبلغ",
+                "value": "28",
+                "bbox": [
+                  401.875,
+                  199.875,
+                  554.95,
+                  223.85
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.35,
+                  206.83500000000004,
+                  550.298,
+                  217.83500000000004
+                ],
+                "value": "28",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c2",
+                "header": "Units",
+                "value": "۲۸",
+                "bbox": [
+                  248.475,
+                  199.875,
+                  401.875,
+                  223.85
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  384.0,
+                  207.0200000000001,
+                  396.84000000000003,
+                  219.0200000000001
+                ],
+                "value": "۲۸",
+                "header": "Supply",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  225.49199999999996,
+                  76.096,
+                  237.49199999999996
+                ],
+                "value": "End",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  79.096,
+                  225.49199999999996,
+                  89.092,
+                  237.49199999999996
+                ],
+                "value": "of",
+                "header": "Supply",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.092,
+                  225.49199999999996,
+                  122.72800000000001,
+                  237.49199999999996
+                ],
+                "value": "record",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            }
+          ]
+        },
+        "geometry_v2": {
+          "counts": {
+            "expected": 12,
+            "emitted": 26,
+            "numeric_exact": 12,
+            "pairs": 0,
+            "covered": 4,
+            "abstentions": 21,
+            "missing": 0,
+            "extra": 14
+          },
+          "failures": [
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.85,
+                  61.770000000000095,
+                  86.538,
+                  73.7700000000001
+                ],
+                "value": "لیوحت",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  90.33000000000001,
+                  61.770000000000095,
+                  116.046,
+                  73.7700000000001
+                ],
+                "value": "دیسر",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  76.39199999999994,
+                  108.688,
+                  88.39199999999994
+                ],
+                "value": "Reference:",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  111.7,
+                  76.39199999999994,
+                  139.684,
+                  88.39199999999994
+                ],
+                "value": "South",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  142.684,
+                  76.39199999999994,
+                  164.68,
+                  88.39199999999994
+                ],
+                "value": "desk",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  90.19200000000001,
+                  96.72399999999999,
+                  102.19200000000001
+                ],
+                "value": "Verified",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  99.72399999999999,
+                  90.19200000000001,
+                  125.044,
+                  102.19200000000001
+                ],
+                "value": "stock",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  128.04399999999998,
+                  90.19200000000001,
+                  158.68,
+                  102.19200000000001
+                ],
+                "value": "record",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  368.75,
+                  109.63499999999999,
+                  396.81100000000004,
+                  120.63499999999999
+                ],
+                "value": "Units",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  210.85,
+                  109.82000000000005,
+                  243.514,
+                  121.82000000000005
+                ],
+                "value": "هرامش",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  530.0,
+                  109.82000000000005,
+                  550.3639999999999,
+                  121.82000000000005
+                ],
+                "value": "غلبم",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c1",
+                "header": "شماره",
+                "value": "00450",
+                "bbox": [
+                  57.0,
+                  126.975,
+                  248.475,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  208.5,
+                  133.93500000000006,
+                  243.436,
+                  144.93500000000006
+                ],
+                "value": "00450",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c3",
+                "header": "مبلغ",
+                "value": "17",
+                "bbox": [
+                  401.875,
+                  126.975,
+                  554.95,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.35,
+                  133.93500000000006,
+                  550.298,
+                  144.93500000000006
+                ],
+                "value": "17",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r1c2",
+                "header": "Units",
+                "value": "۱۷",
+                "bbox": [
+                  248.475,
+                  126.975,
+                  401.875,
+                  151.275
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  384.0,
+                  134.12,
+                  396.84000000000003,
+                  146.12
+                ],
+                "value": "۱۷",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c1",
+                "header": "شماره",
+                "value": "00451",
+                "bbox": [
+                  57.0,
+                  151.275,
+                  248.475,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  208.5,
+                  158.235,
+                  243.436,
+                  169.235
+                ],
+                "value": "00451",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c3",
+                "header": "مبلغ",
+                "value": "21",
+                "bbox": [
+                  401.875,
+                  151.275,
+                  554.95,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.35,
+                  158.235,
+                  550.298,
+                  169.235
+                ],
+                "value": "21",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r2c2",
+                "header": "Units",
+                "value": "۲۱",
+                "bbox": [
+                  248.475,
+                  151.275,
+                  401.875,
+                  175.575
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  384.0,
+                  158.42000000000007,
+                  396.84000000000003,
+                  170.42000000000007
+                ],
+                "value": "۲۱",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c1",
+                "header": "شماره",
+                "value": "00452",
+                "bbox": [
+                  57.0,
+                  175.575,
+                  248.475,
+                  199.875
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  208.5,
+                  182.53500000000008,
+                  243.436,
+                  193.53500000000008
+                ],
+                "value": "00452",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c3",
+                "header": "مبلغ",
+                "value": "24",
+                "bbox": [
+                  401.875,
+                  175.575,
+                  554.95,
+                  199.875
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.35,
+                  182.53500000000008,
+                  550.298,
+                  193.53500000000008
+                ],
+                "value": "24",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r3c2",
+                "header": "Units",
+                "value": "۲۴",
+                "bbox": [
+                  248.475,
+                  175.575,
+                  401.875,
+                  199.875
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  384.0,
+                  182.72000000000003,
+                  396.84000000000003,
+                  194.72000000000003
+                ],
+                "value": "۲۴",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c1",
+                "header": "شماره",
+                "value": "00453",
+                "bbox": [
+                  57.0,
+                  199.875,
+                  248.475,
+                  223.85
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  208.5,
+                  206.83500000000004,
+                  243.436,
+                  217.83500000000004
+                ],
+                "value": "00453",
+                "header": "receipt",
+                "status": "assigned"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c3",
+                "header": "مبلغ",
+                "value": "28",
+                "bbox": [
+                  401.875,
+                  199.875,
+                  554.95,
+                  223.85
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  536.35,
+                  206.83500000000004,
+                  550.298,
+                  217.83500000000004
+                ],
+                "value": "28",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "mismatch",
+              "expected": {
+                "id": "r4c2",
+                "header": "Units",
+                "value": "۲۸",
+                "bbox": [
+                  248.475,
+                  199.875,
+                  401.875,
+                  223.85
+                ]
+              },
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  384.0,
+                  207.0200000000001,
+                  396.84000000000003,
+                  219.0200000000001
+                ],
+                "value": "۲۸",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  56.8,
+                  225.49199999999996,
+                  76.096,
+                  237.49199999999996
+                ],
+                "value": "End",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  79.096,
+                  225.49199999999996,
+                  89.092,
+                  237.49199999999996
+                ],
+                "value": "of",
+                "header": null,
+                "status": "abstain"
+              }
+            },
+            {
+              "kind": "extra",
+              "actual": {
+                "page": 1,
+                "bbox": [
+                  92.092,
+                  225.49199999999996,
+                  122.72800000000001,
+                  237.49199999999996
+                ],
+                "value": "record",
+                "header": null,
+                "status": "abstain"
+              }
+            }
+          ]
+        },
+        "geometry_v3": {
+          "counts": {
+            "expected": 12,
+            "emitted": 12,
+            "numeric_exact": 12,
+            "pairs": 12,
+            "covered": 12,
+            "abstentions": 0,
+            "missing": 0,
+            "extra": 0
+          },
+          "failures": []
+        }
+      },
+      "paired_v3_minus_v2": {
+        "numeric_exact": 0,
+        "pairs": 12,
+        "covered": 8,
+        "abstentions": -21,
+        "missing": 0,
+        "extra": -14
+      }
+    }
+  ]
+}
