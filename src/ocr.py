@@ -121,7 +121,9 @@ def extract_document(path, dpi=200):
         try:
             for index, page in enumerate(source.pages):
                 if page.chars:
-                    output.extend(dict(source='text', **asdict(cell)) for cell in extract_page(page, 'geometry_v2'))
+                    output.extend(dict(source='text', page_index=index, bbox=cell.bbox, text=cell.value,
+                                       header=cell.header, confidence=None, status=cell.status)
+                                  for cell in extract_page(page, 'geometry_v2'))
                 else:
                     exe = check_engine()
                     output.extend(dict(source='ocr', **asdict(cell)) for cell in ocr_page(pdf[index], index, exe, dpi))

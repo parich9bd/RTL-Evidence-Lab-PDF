@@ -41,3 +41,28 @@ def test_ocr_engine_or_explicit_error():
     result = extract_document(ROOT / 'fixtures/phase03/pdf/orchard-1.pdf')
     assert result and all(c['source'] == 'ocr' and c['status'] in {'review','abstain'} for c in result)
     assert all(0 <= c['bbox'][0] < c['bbox'][2] <= 540 and 0 <= c['bbox'][1] < c['bbox'][3] <= 200 for c in result)
+
+
+def test_document_page_index_is_consistent():
+    cells = extract_document(ROOT / 'fixtures/pdf/ledger-1.pdf')
+    assert cells and all(cell['page_index'] == 0 and 'page' not in cell for cell in cells)
+    assert all(cell['confidence'] is None for cell in cells)
+
+
+def test_spatial_grouping_keeps_text_and_boxes():
+    from src.ocr31 import spatial_lines
+    words = [dict(text='۰۰۱۲', bbox=(30, 50, 60, 60)),
+             dict(text='0013', bbox=(100, 52, 130, 62)),
+             dict(text='0040', bbox=(30, 80, 60, 90))]
+    output = spatial_lines(words)
+    assert [w['text'] for w in output] == ['۰۰۱۲', '0013', '0040']
+    assert output[0]['bbox'] == (30, 50, 60, 60)
+    assert output[0]['line'] == output[1]['line'] != output[2]['line']
+
+
+def test_fresh_fixtures_are_image_only():
+    paths = sorted((ROOT / 'fixtures/phase031/pdf').glob('*.pdf'))
+    assert len(paths) == 12
+    for path in paths:
+        with pdfplumber.open(path) as pdf:
+            assert not pdf.pages[0].chars and pdf.pages[0].images

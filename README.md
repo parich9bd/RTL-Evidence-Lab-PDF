@@ -98,3 +98,21 @@ python -m src.ocr fixtures/phase03/pdf/orchard-1.pdf
 The OCR adapter emits raw Tesseract strings and confidence scores. Scores are not calibrated probabilities. OCR cells use a zero-based `page_index` and top-left PDF point coordinates. Each associated OCR value requires review. Unassociated values abstain. Pages with selectable characters use the original text extraction pipeline, which returns its existing one-based `page` field. The adapter rejects rotated or cropped image pages. Text detection by presence of any character can misclassify mixed-content pages. It supports a single header row and repeated value tracks, and does not reliably recover complex tables or every OCR word. OCR preprocessing, headers and associations can fail independently. No numeric repair is performed.
 
 The Phase 03 scans and evaluation are synthetic. Five templates share a renderer, font and row layout, with different column widths and text. They are not fully independent. Image resolution and mild noise/blur vary by case. One development scan places a shared header between adjacent value tracks and omits the second header. The measured [OCR results](reports/phase03-results.json) include per-document errors. Scans are evaluated as an end-to-end pipeline, so segmentation errors can add extra tokens. Character error rate includes unnormalised OCR control characters. The reported numbers do not establish real-world performance.
+
+## Phase 03.1 · OCR segmentation investigation
+
+The frozen `sparse` candidate in `src/ocr31.py` uses Tesseract PSM 11 and groups words by vertical overlap. The Phase 03 baseline remains available. The [development report](reports/phase031-dev.json) compares the baseline, spatial grouping, fixed thresholding and sparse OCR. The [fresh held-out report](reports/phase031-heldout.json) compares only the frozen candidate with the baseline. Fresh templates still share the Phase 03 renderer and font. The [freeze record](docs/phase031-freeze.md) records the method and selection trade-off.
+
+The OCR document adapters now expose a zero-based `page_index` for both text and image pages. This changes the earlier text-page adapter output, which used one-based `page`; the standalone Phase 01 extractor remains unchanged. Values are returned as Tesseract supplied them, including any control characters. Source boxes remain in top-left PDF points.
+
+The fresh test exposed a severe parsing failure in one sparse OCR output. A token contains multiple TSV records, inflating character error rate and causing missing values. The frozen method was not adjusted after the held-out run. It is an unresolved defect and these results are not ready for deployment.
+
+For Phase 04, **the interface must visibly label all scanned-document results as requiring human review until independently validated**, regardless of OCR confidence or association status. Phase 04 has not been implemented.
+
+```bash
+export TESSDATA_PREFIX="$PWD/tmp/tessdata"
+python -m evaluation.phase031
+python fixtures/phase031/generate.py
+python -m evaluation.phase031 --fresh
+python -m pytest -q
+```

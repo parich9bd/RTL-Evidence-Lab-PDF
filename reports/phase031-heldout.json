@@ -1,0 +1,3118 @@
+{
+  "totals": {
+    "baseline": {
+      "expected": 96,
+      "emitted": 101,
+      "assigned": 72,
+      "abstained": 29,
+      "characters": 576,
+      "edits": 213,
+      "numeric_exact": 51,
+      "header_correct": 41,
+      "pairs": 25,
+      "seconds": 1.1472482919998583,
+      "extra": 5
+    },
+    "sparse": {
+      "expected": 96,
+      "emitted": 94,
+      "assigned": 64,
+      "abstained": 30,
+      "characters": 576,
+      "edits": 1235,
+      "numeric_exact": 53,
+      "header_correct": 62,
+      "pairs": 39,
+      "seconds": 1.163693542001056,
+      "extra": 5,
+      "missing": 7
+    }
+  },
+  "runs": [
+    {
+      "file": "birch-1.pdf",
+      "method": "baseline",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 13,
+        "numeric_exact": 5,
+        "header_correct": 5,
+        "pairs": 3,
+        "seconds": 0.10204766600054427
+      },
+      "failures": [
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۷۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              193.32,
+              71.22302158273381,
+              233.64,
+              81.65467625899281
+            ],
+            "text": "coVoo)",
+            "header": "تعداد",
+            "confidence": 54.492805,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "007002"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              70.14388489208633,
+              424.44,
+              81.65467625899281
+            ],
+            "text": "007002",
+            "header": "‎Price‏",
+            "confidence": 96.711571,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              111.15107913669065,
+              415.08,
+              121.58273381294964
+            ],
+            "text": "ooVolP",
+            "header": "‎Price‏",
+            "confidence": 47.840683,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۷۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              193.32,
+              151.0791366906475,
+              235.08,
+              161.5107913669065
+            ],
+            "text": "۰۰۷۰۲",
+            "header": "تعداد",
+            "confidence": 65.870033,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "007022"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              150.0,
+              424.44,
+              161.5107913669065
+            ],
+            "text": "007022",
+            "header": "‎Price‏",
+            "confidence": 96.739548,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "birch-1.pdf",
+      "method": "sparse",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 13,
+        "numeric_exact": 5,
+        "header_correct": 8,
+        "pairs": 5,
+        "seconds": 0.09494212500067079
+      },
+      "failures": [
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۷۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              193.32,
+              71.22302158273381,
+              233.64,
+              81.65467625899281
+            ],
+            "text": "۰۰۷/۰۰۱",
+            "header": "تعداد",
+            "confidence": 68.19445,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              111.15107913669065,
+              415.08,
+              121.58273381294964
+            ],
+            "text": "ooVolP",
+            "header": "Price",
+            "confidence": 30.940727,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۷۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              193.32,
+              151.0791366906475,
+              235.08,
+              161.5107913669065
+            ],
+            "text": "ooVoP)",
+            "header": "تعداد",
+            "confidence": 31.279516,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "birch-2.pdf",
+      "method": "baseline",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 4,
+        "header_correct": 3,
+        "pairs": 1,
+        "seconds": 0.08947050000006129
+      },
+      "failures": [
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              72.36,
+              81.65467625899281
+            ],
+            "text": "ooVloo",
+            "header": "UIs",
+            "confidence": 44.779694,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "007101"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              70.14388489208633,
+              242.64,
+              81.65467625899281
+            ],
+            "text": "007101",
+            "header": "‏تعداد‎",
+            "confidence": 96.202904,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              71.22302158273381,
+              414.0,
+              81.65467625899281
+            ],
+            "text": "ooVloP",
+            "header": "Price",
+            "confidence": 31.707272,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "007110"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              109.71223021582733,
+              85.32,
+              121.58273381294964
+            ],
+            "text": "007110",
+            "header": "UIs",
+            "confidence": 96.70211,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              73.8,
+              161.5107913669065
+            ],
+            "text": "ooV\\Po",
+            "header": "UIs",
+            "confidence": 40.394295,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "007121"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              149.64028776978418,
+              242.64,
+              161.5107913669065
+            ],
+            "text": "007121",
+            "header": "‏تعداد‎",
+            "confidence": 96.683517,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              151.0791366906475,
+              415.8,
+              161.5107913669065
+            ],
+            "text": "ooV\\PP",
+            "header": "Price",
+            "confidence": 74.837051,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "birch-2.pdf",
+      "method": "sparse",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 4,
+        "header_correct": 8,
+        "pairs": 4,
+        "seconds": 0.09360212499996123
+      },
+      "failures": [
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              71.22302158273381,
+              414.0,
+              81.65467625899281
+            ],
+            "text": "ooV\\oP",
+            "header": "Price",
+            "confidence": 18.070993,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              72.36,
+              81.65467625899281
+            ],
+            "text": "ooVloo",
+            "header": "کالا",
+            "confidence": 27.26379,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              373.32,
+              151.0791366906475,
+              415.8,
+              161.5107913669065
+            ],
+            "text": "ooVIPP",
+            "header": "Price",
+            "confidence": 20.404144,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              73.8,
+              161.5107913669065
+            ],
+            "text": "eoV\\Po",
+            "header": "کالا",
+            "confidence": 20.862083,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "birch-3.pdf",
+      "method": "baseline",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 5,
+        "numeric_exact": 6,
+        "header_correct": 2,
+        "pairs": 2,
+        "seconds": 0.09685991700007435
+      },
+      "failures": [
+        {
+          "expected": [
+            "کالا",
+            "007200"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              69.7841726618705,
+              84.24,
+              81.65467625899281
+            ],
+            "text": "007200",
+            "header": "Vis",
+            "confidence": 96.777832,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۷۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              71.22302158273381,
+              235.08,
+              81.65467625899281
+            ],
+            "text": "۰۰۷۲۰۱",
+            "header": "‏تعداد‎",
+            "confidence": 64.908295,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              74.88,
+              121.58273381294964
+            ],
+            "text": "۰۷۳۰",
+            "header": "Vis",
+            "confidence": 45.138683,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "007211"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.6,
+              109.71223021582733,
+              241.92,
+              121.58273381294964
+            ],
+            "text": "007211",
+            "header": "‏تعداد‎",
+            "confidence": 96.246323,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "007220"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              150.0,
+              84.24,
+              161.8705035971223
+            ],
+            "text": "007220",
+            "header": "Vis",
+            "confidence": 96.71151,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۷۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              151.0791366906475,
+              236.16,
+              161.8705035971223
+            ],
+            "text": "۰۰۷۳۳۱",
+            "header": "‏تعداد‎",
+            "confidence": 53.647694,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "birch-3.pdf",
+      "method": "sparse",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 3,
+        "numeric_exact": 7,
+        "header_correct": 8,
+        "pairs": 7,
+        "seconds": 0.0980318330002774
+      },
+      "failures": [
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              74.88,
+              121.58273381294964
+            ],
+            "text": "۰۷۳۰",
+            "header": "کالا",
+            "confidence": 28.170328,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "birch-4.pdf",
+      "method": "baseline",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 9,
+        "assigned": 0,
+        "abstained": 9,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 3,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 1,
+        "seconds": 0.10036158299953968
+      },
+      "failures": [
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              78.48,
+              81.65467625899281
+            ],
+            "text": "coVWoo",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "007301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.6,
+              69.7841726618705,
+              242.64,
+              82.01438848920863
+            ],
+            "text": "007301",
+            "header": null,
+            "confidence": 96.758347,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              71.22302158273381,
+              393.84,
+              81.65467625899281
+            ],
+            "text": "ooV",
+            "header": null,
+            "confidence": 85.670425,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              401.4,
+              71.22302158273381,
+              420.12,
+              81.65467625899281
+            ],
+            "text": "oP",
+            "header": null,
+            "confidence": 59.873016,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "۰۰۷۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.96,
+              107.19424460431655,
+              233.64,
+              126.61870503597122
+            ],
+            "text": "۰0۷۳۱۱",
+            "header": null,
+            "confidence": 59.725891,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "007312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.6,
+              109.71223021582733,
+              425.52,
+              121.58273381294964
+            ],
+            "text": "007312",
+            "header": null,
+            "confidence": 96.08802,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              79.92,
+              161.5107913669065
+            ],
+            "text": "۰/۳۳۰",
+            "header": null,
+            "confidence": 36.790245,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "تعداد",
+            "007321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.6,
+              149.64028776978418,
+              242.64,
+              161.5107913669065
+            ],
+            "text": "007321",
+            "header": null,
+            "confidence": 96.752434,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              151.0791366906475,
+              421.92,
+              161.5107913669065
+            ],
+            "text": "ooVPPP",
+            "header": null,
+            "confidence": 49.31916,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "birch-4.pdf",
+      "method": "sparse",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 4,
+        "header_correct": 8,
+        "pairs": 4,
+        "seconds": 0.09795779199976096
+      },
+      "failures": [
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              71.22302158273381,
+              420.12,
+              81.65467625899281
+            ],
+            "text": "ooVPoP",
+            "header": "Price",
+            "confidence": 49.517357,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              78.48,
+              81.65467625899281
+            ],
+            "text": "ooVPoo",
+            "header": "کالا",
+            "confidence": 32.629147,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Price",
+            "۰۰۷۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              372.96,
+              151.0791366906475,
+              421.92,
+              161.5107913669065
+            ],
+            "text": "ooVPPP",
+            "header": "Price",
+            "confidence": 57.29203,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کالا",
+            "۰۰۷۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              79.92,
+              161.5107913669065
+            ],
+            "text": "ooVPPo",
+            "header": "کالا",
+            "confidence": 44.528156,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "river-1.pdf",
+      "method": "baseline",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 14,
+        "numeric_exact": 5,
+        "header_correct": 5,
+        "pairs": 4,
+        "seconds": 0.09222029200009274
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "۰۰۸۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              233.28,
+              69.06474820143885,
+              273.6,
+              87.05035971223022
+            ],
+            "text": "۰/۰۰۱",
+            "header": "‏شماره‎",
+            "confidence": 0.0,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008011"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.92,
+              110.07194244604317,
+              281.88,
+              121.58273381294964
+            ],
+            "text": "008011",
+            "header": "‏شماره‎",
+            "confidence": 96.429237,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              111.15107913669065,
+              405.36,
+              121.94244604316546
+            ],
+            "text": "coAolP",
+            "header": "Qty",
+            "confidence": 51.876675,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۸۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              233.28,
+              151.0791366906475,
+              275.04,
+              161.8705035971223
+            ],
+            "text": "coAoP)",
+            "header": "‏شماره‎",
+            "confidence": 2.602396,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "river-1.pdf",
+      "method": "sparse",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 8,
+        "numeric_exact": 6,
+        "header_correct": 8,
+        "pairs": 6,
+        "seconds": 0.09801037499983067
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "۰۰۸۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              233.28,
+              71.22302158273381,
+              273.6,
+              82.01438848920863
+            ],
+            "text": "۸۰۰۱",
+            "header": "شماره",
+            "confidence": 45.670006,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              111.15107913669065,
+              405.36,
+              121.94244604316546
+            ],
+            "text": "ooAolP",
+            "header": "Qty",
+            "confidence": 26.344786,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "river-2.pdf",
+      "method": "baseline",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 27,
+        "numeric_exact": 4,
+        "header_correct": 6,
+        "pairs": 2,
+        "seconds": 0.09103183299976081
+      },
+      "failures": [
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              69.06474820143885,
+              72.36,
+              86.33093525179856
+            ],
+            "text": "ooA)\\oo",
+            "header": "Amount",
+            "confidence": 8.955107,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008101"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.92,
+              70.14388489208633,
+              282.6,
+              81.65467625899281
+            ],
+            "text": "008101",
+            "header": "‏شماره‎",
+            "confidence": 95.69239,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              71.22302158273381,
+              404.28,
+              81.65467625899281
+            ],
+            "text": "ooA\\oP",
+            "header": "Qty",
+            "confidence": 27.468334,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              149.64028776978418,
+              73.8,
+              166.18705035971223
+            ],
+            "text": "ooA\\VPo",
+            "header": "Amount",
+            "confidence": 27.066479,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008121"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.92,
+              149.64028776978418,
+              282.6,
+              161.5107913669065
+            ],
+            "text": "008121",
+            "header": "‏شماره‎",
+            "confidence": 96.606735,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              151.0791366906475,
+              405.72,
+              161.5107913669065
+            ],
+            "text": "ooA\\PYP",
+            "header": "Qty",
+            "confidence": 10.341616,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "river-2.pdf",
+      "method": "sparse",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 25,
+        "numeric_exact": 4,
+        "header_correct": 6,
+        "pairs": 2,
+        "seconds": 0.09583662499971979
+      },
+      "failures": [
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              71.22302158273381,
+              404.28,
+              81.65467625899281
+            ],
+            "text": "ooAloP",
+            "header": "Qty",
+            "confidence": 4.268246,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008101"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.92,
+              70.14388489208633,
+              282.6,
+              81.65467625899281
+            ],
+            "text": "008101",
+            "header": "اره",
+            "confidence": 96.231071,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              72.36,
+              81.65467625899281
+            ],
+            "text": "ooA)\\oo",
+            "header": "Amount",
+            "confidence": 17.065477,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              151.0791366906475,
+              405.72,
+              161.5107913669065
+            ],
+            "text": "ooA\\PY",
+            "header": "Qty",
+            "confidence": 21.412973,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008121"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.92,
+              149.64028776978418,
+              282.6,
+              161.5107913669065
+            ],
+            "text": "008121",
+            "header": "اره",
+            "confidence": 95.926216,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              73.8,
+              161.5107913669065
+            ],
+            "text": "eoA\\Po",
+            "header": "Amount",
+            "confidence": 15.704498,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "river-3.pdf",
+      "method": "baseline",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 6,
+        "numeric_exact": 5,
+        "header_correct": 5,
+        "pairs": 4,
+        "seconds": 0.10013358300057007
+      },
+      "failures": [
+        {
+          "expected": [
+            "شماره",
+            "۰۰۸۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              233.28,
+              67.62589928057554,
+              275.04,
+              87.76978417266187
+            ],
+            "text": "۰۸۱۲۰۱",
+            "header": "‏شماره‎",
+            "confidence": 62.726238,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              74.88,
+              121.94244604316546
+            ],
+            "text": "۰۸۲۰",
+            "header": "Amount",
+            "confidence": 55.894455,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008211"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.56,
+              110.07194244604317,
+              281.88,
+              121.58273381294964
+            ],
+            "text": "008211",
+            "header": "‏شماره‎",
+            "confidence": 96.713219,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۸۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              233.28,
+              147.4820143884892,
+              276.12,
+              167.62589928057554
+            ],
+            "text": "۰۸۱۲۲۱",
+            "header": "‏شماره‎",
+            "confidence": 54.405983,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "river-3.pdf",
+      "method": "sparse",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 12,
+        "numeric_exact": 6,
+        "header_correct": 8,
+        "pairs": 6,
+        "seconds": 0.09685499999977765
+      },
+      "failures": [
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              74.88,
+              121.94244604316546
+            ],
+            "text": "coAPlo",
+            "header": "Amount",
+            "confidence": 31.008282,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۸۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              233.28,
+              151.0791366906475,
+              276.12,
+              161.8705035971223
+            ],
+            "text": "ooAPP)",
+            "header": "شماره",
+            "confidence": 16.253767,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "river-4.pdf",
+      "method": "baseline",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 24,
+        "numeric_exact": 4,
+        "header_correct": 5,
+        "pairs": 1,
+        "seconds": 0.09690404200046032
+      },
+      "failures": [
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              78.48,
+              81.65467625899281
+            ],
+            "text": "eoAPoo",
+            "header": "Amount",
+            "confidence": 43.565285,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.56,
+              69.7841726618705,
+              282.6,
+              82.01438848920863
+            ],
+            "text": "008301",
+            "header": "‏شماره‎",
+            "confidence": 96.977028,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              71.22302158273381,
+              410.4,
+              81.65467625899281
+            ],
+            "text": "ooAPoP",
+            "header": "Qty",
+            "confidence": 15.552607,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۸۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.92,
+              107.19424460431655,
+              273.6,
+              126.97841726618705
+            ],
+            "text": "۰۰۸۳۱۱",
+            "header": "‏شماره‎",
+            "confidence": 63.859959,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              79.92,
+              161.5107913669065
+            ],
+            "text": "ooAPPo",
+            "header": "Amount",
+            "confidence": 8.92292,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.56,
+              149.64028776978418,
+              282.6,
+              161.5107913669065
+            ],
+            "text": "008321",
+            "header": "‏شماره‎",
+            "confidence": 96.926651,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              151.0791366906475,
+              411.84,
+              161.5107913669065
+            ],
+            "text": "ooAPPP",
+            "header": "Qty",
+            "confidence": 30.152454,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "river-4.pdf",
+      "method": "sparse",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 9,
+        "assigned": 0,
+        "abstained": 9,
+        "characters": 48,
+        "edits": 28,
+        "numeric_exact": 4,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 1,
+        "seconds": 0.10104212500027643
+      },
+      "failures": [
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              71.22302158273381,
+              384.12,
+              81.65467625899281
+            ],
+            "text": "ooA",
+            "header": null,
+            "confidence": 32.415764,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              387.36,
+              71.22302158273381,
+              410.4,
+              81.65467625899281
+            ],
+            "text": "PoP",
+            "header": null,
+            "confidence": 66.25473,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.56,
+              69.7841726618705,
+              282.6,
+              82.01438848920863
+            ],
+            "text": "008301",
+            "header": null,
+            "confidence": 96.718796,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              78.48,
+              81.65467625899281
+            ],
+            "text": "oo\\Poo",
+            "header": null,
+            "confidence": 60.8979,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "008312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              362.88,
+              109.71223021582733,
+              415.44,
+              121.58273381294964
+            ],
+            "text": "008312",
+            "header": null,
+            "confidence": 96.397545,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "۰۰۸۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.92,
+              111.15107913669065,
+              273.6,
+              121.58273381294964
+            ],
+            "text": "۰۰۸۳۱۱",
+            "header": null,
+            "confidence": 61.526619,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Qty",
+            "۰۰۸۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              363.24,
+              151.0791366906475,
+              411.84,
+              161.5107913669065
+            ],
+            "text": "ooAPPYP",
+            "header": null,
+            "confidence": 31.196686,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "شماره",
+            "008321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              232.56,
+              149.64028776978418,
+              282.6,
+              161.5107913669065
+            ],
+            "text": "008321",
+            "header": null,
+            "confidence": 96.504189,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Amount",
+            "۰۰۸۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              79.92,
+              161.5107913669065
+            ],
+            "text": "coAPPo",
+            "header": null,
+            "confidence": 48.767132,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "quartz-1.pdf",
+      "method": "baseline",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 10,
+        "numeric_exact": 5,
+        "header_correct": 5,
+        "pairs": 4,
+        "seconds": 0.0898980419997315
+      },
+      "failures": [
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.48,
+              68.70503597122303,
+              207.0,
+              88.12949640287769
+            ],
+            "text": "9٩۹۰۱",
+            "header": "‎Rate‏",
+            "confidence": 25.767017,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009011"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.12,
+              110.07194244604317,
+              217.08,
+              121.58273381294964
+            ],
+            "text": "009011",
+            "header": "‎Rate‏",
+            "confidence": 96.843521,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.56,
+              111.15107913669065,
+              398.52,
+              121.58273381294964
+            ],
+            "text": "eo4olP",
+            "header": "مبلغ",
+            "confidence": 49.224239,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.48,
+              151.0791366906475,
+              208.08,
+              161.5107913669065
+            ],
+            "text": "۰۹۰۲۱",
+            "header": "‎Rate‏",
+            "confidence": 52.713661,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "quartz-1.pdf",
+      "method": "sparse",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 13,
+        "numeric_exact": 5,
+        "header_correct": 8,
+        "pairs": 5,
+        "seconds": 0.091573249999783
+      },
+      "failures": [
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۰۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.48,
+              71.22302158273381,
+              207.0,
+              81.65467625899281
+            ],
+            "text": "00400)",
+            "header": "Rate",
+            "confidence": 44.340855,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۰۱۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.56,
+              111.15107913669065,
+              398.52,
+              121.58273381294964
+            ],
+            "text": "004o\\P",
+            "header": "مبلغ",
+            "confidence": 52.32328,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۰۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.48,
+              151.0791366906475,
+              208.08,
+              161.5107913669065
+            ],
+            "text": "۰۹۰۲۱",
+            "header": "Rate",
+            "confidence": 57.795425,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "quartz-2.pdf",
+      "method": "baseline",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 10,
+        "assigned": 0,
+        "abstained": 10,
+        "characters": 48,
+        "edits": 27,
+        "numeric_exact": 4,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 2,
+        "seconds": 0.09036495799955446
+      },
+      "failures": [
+        {
+          "expected": [
+            "کد",
+            "۰۰۹۱۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              70.56,
+              81.65467625899281
+            ],
+            "text": "۹10۰",
+            "header": null,
+            "confidence": 46.898823,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009101"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.12,
+              70.14388489208633,
+              217.8,
+              81.65467625899281
+            ],
+            "text": "009101",
+            "header": null,
+            "confidence": 96.368805,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.2,
+              71.22302158273381,
+              375.84,
+              81.65467625899281
+            ],
+            "text": "004",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              379.08,
+              71.22302158273381,
+              397.44,
+              81.65467625899281
+            ],
+            "text": "loP",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "009110"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              109.71223021582733,
+              85.32,
+              121.58273381294964
+            ],
+            "text": "009110",
+            "header": null,
+            "confidence": 96.631393,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "009112"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              357.84,
+              109.71223021582733,
+              410.4,
+              121.58273381294964
+            ],
+            "text": "009112",
+            "header": null,
+            "confidence": 96.075317,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۹۱۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              151.0791366906475,
+              72.0,
+              161.5107913669065
+            ],
+            "text": "004\\Po",
+            "header": null,
+            "confidence": 57.293324,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009121"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.12,
+              149.64028776978418,
+              217.8,
+              161.5107913669065
+            ],
+            "text": "009121",
+            "header": null,
+            "confidence": 96.256042,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۱۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.2,
+              151.0791366906475,
+              377.28,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 15.785656,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              382.68,
+              151.0791366906475,
+              398.88,
+              161.5107913669065
+            ],
+            "text": "PP",
+            "header": null,
+            "confidence": 15.785656,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "quartz-2.pdf",
+      "method": "sparse",
+      "quality": "easy",
+      "counts": {
+        "expected": 8,
+        "emitted": 1,
+        "assigned": 0,
+        "abstained": 1,
+        "characters": 48,
+        "edits": 1036,
+        "numeric_exact": 0,
+        "header_correct": 0,
+        "pairs": 0,
+        "missing": 7,
+        "seconds": 0.09369599999990896
+      },
+      "failures": [
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۱۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.2,
+              71.22302158273381,
+              397.44,
+              81.65467625899281
+            ],
+            "text": "٩۱۲\n2\t1\t5\t0\t0\t0\t467\t195\t138\t32\t-1\t\n3\t1\t5\t1\t0\t0\t467\t195\t138\t32\t-1\t\n4\t1\t5\t1\t1\t0\t467\t195\t138\t32\t-1\t\n5\t1\t5\t1\t1\t1\t467\t195\t138\t32\t96.544067\t009101\n2\t1\t6\t0\t0\t0\t92\t198\t104\t29\t-1\t\n3\t1\t6\t1\t0\t0\t92\t198\t104\t29\t-1\t\n4\t1\t6\t1\t1\t0\t92\t198\t104\t29\t-1\t\n5\t1\t6\t1\t1\t1\t92\t198\t104\t29\t46.652336\t004\\oo\n2\t1\t7\t0\t0\t0\t994\t305\t146\t33\t-1\t\n3\t1\t7\t1\t0\t0\t994\t305\t146\t33\t-1\t\n4\t1\t7\t1\t1\t0\t994\t305\t146\t33\t-1\t\n5\t1\t7\t1\t1\t1\t994\t305\t146\t33\t96.682831\t009112\n2\t1\t8\t0\t0\t0\t92\t305\t145\t33\t-1\t\n3\t1\t8\t1\t0\t0\t92\t305\t145\t33\t-1\t\n4\t1\t8\t1\t1\t0\t92\t305\t145\t33\t-1\t\n5\t1\t8\t1\t1\t1\t92\t305\t145\t33\t96.464455\t009110\n2\t1\t9\t0\t0\t0\t995\t420\t113\t29\t-1\t\n3\t1\t9\t1\t0\t0\t995\t420\t113\t29\t-1\t\n4\t1\t9\t1\t1\t0\t995\t420\t113\t29\t-1\t\n5\t1\t9\t1\t1\t1\t995\t420\t53\t29\t15.063171\too\n5\t1\t9\t1\t1\t2\t1071\t420\t37\t29\t24.075607\tPY\n2\t1\t10\t0\t0\t0\t467\t416\t138\t33\t-1\t\n3\t1\t10\t1\t0\t0\t467\t416\t138\t33\t-1\t\n4\t1\t10\t1\t1\t0\t467\t416\t138\t33\t-1\t\n5\t1\t10\t1\t1\t1\t467\t416\t138\t33\t95.973541\t009121\n2\t1\t11\t0\t0\t0\t92\t420\t108\t29\t-1\t\n3\t1\t11\t1\t0\t0\t92\t420\t108\t29\t-1\t\n4\t1\t11\t1\t1\t0\t92\t420\t108\t29\t-1\t\n5\t1\t11\t1\t1\t1\t92\t420\t108\t29\t28.852320\t004\\Po\n",
+            "header": null,
+            "confidence": 33.14402,
+            "status": "abstain"
+          }
+        },
+        {
+          "missing": [
+            "کد",
+            "۰۰۹۱۰۰"
+          ]
+        },
+        {
+          "missing": [
+            "Rate",
+            "009101"
+          ]
+        },
+        {
+          "missing": [
+            "کد",
+            "009110"
+          ]
+        },
+        {
+          "missing": [
+            "مبلغ",
+            "009112"
+          ]
+        },
+        {
+          "missing": [
+            "کد",
+            "۰۰۹۱۲۰"
+          ]
+        },
+        {
+          "missing": [
+            "Rate",
+            "009121"
+          ]
+        },
+        {
+          "missing": [
+            "مبلغ",
+            "۰۰۹۱۲۲"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "quartz-3.pdf",
+      "method": "baseline",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 8,
+        "assigned": 8,
+        "abstained": 0,
+        "characters": 48,
+        "edits": 10,
+        "numeric_exact": 4,
+        "header_correct": 5,
+        "pairs": 4,
+        "seconds": 0.09687670899984369
+      },
+      "failures": [
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.48,
+              67.26618705035972,
+              208.44,
+              88.84892086330935
+            ],
+            "text": "۰۹۲۰۱",
+            "header": "‎Rate‏",
+            "confidence": 56.941929,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۹۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              72.72,
+              121.58273381294964
+            ],
+            "text": "‎٩۳۰",
+            "header": "کد",
+            "confidence": 21.819862,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009211"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              167.76,
+              110.07194244604317,
+              217.08,
+              121.58273381294964
+            ],
+            "text": "009211‏",
+            "header": "‎Rate‏",
+            "confidence": 96.859436,
+            "status": "review"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.48,
+              147.4820143884892,
+              209.52,
+              169.06474820143885
+            ],
+            "text": "۰۹٩۳۲۱",
+            "header": "‎Rate‏",
+            "confidence": 39.631748,
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "file": "quartz-3.pdf",
+      "method": "sparse",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 9,
+        "assigned": 0,
+        "abstained": 9,
+        "characters": 48,
+        "edits": 16,
+        "numeric_exact": 5,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 1,
+        "seconds": 0.09973725000054401
+      },
+      "failures": [
+        {
+          "expected": [
+            "مبلغ",
+            "009202"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              357.84,
+              69.7841726618705,
+              409.68,
+              81.65467625899281
+            ],
+            "text": "009202",
+            "header": null,
+            "confidence": 96.11171,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۲۰۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.48,
+              71.22302158273381,
+              208.44,
+              81.65467625899281
+            ],
+            "text": "0٩۲۰۱",
+            "header": null,
+            "confidence": 36.606747,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "009200"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              69.7841726618705,
+              84.24,
+              81.65467625899281
+            ],
+            "text": "009200",
+            "header": null,
+            "confidence": 96.487831,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009211"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              167.76,
+              110.07194244604317,
+              217.08,
+              121.58273381294964
+            ],
+            "text": "009211",
+            "header": null,
+            "confidence": 96.527802,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۹۲۱۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              111.15107913669065,
+              72.72,
+              121.58273381294964
+            ],
+            "text": "۰:۳۰",
+            "header": null,
+            "confidence": 35.706963,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "009222"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              357.84,
+              150.0,
+              409.68,
+              161.8705035971223
+            ],
+            "text": "009222",
+            "header": null,
+            "confidence": 96.597717,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۲۲۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.48,
+              151.0791366906475,
+              187.92,
+              161.8705035971223
+            ],
+            "text": "004",
+            "header": null,
+            "confidence": 20.83292,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              192.6,
+              151.0791366906475,
+              209.52,
+              161.8705035971223
+            ],
+            "text": "PP)",
+            "header": null,
+            "confidence": 41.361404,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "009220"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              32.76,
+              150.0,
+              84.24,
+              161.8705035971223
+            ],
+            "text": "009220",
+            "header": null,
+            "confidence": 96.481186,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "quartz-4.pdf",
+      "method": "baseline",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 10,
+        "assigned": 0,
+        "abstained": 10,
+        "characters": 48,
+        "edits": 29,
+        "numeric_exact": 2,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 2,
+        "seconds": 0.10107916699962516
+      },
+      "failures": [
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              71.22302158273381,
+              403.56,
+              81.65467625899281
+            ],
+            "text": "‎oP‏",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.2,
+              71.22302158273381,
+              376.56,
+              81.65467625899281
+            ],
+            "text": "004",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              167.76,
+              69.7841726618705,
+              217.8,
+              81.65467625899281
+            ],
+            "text": "009301",
+            "header": null,
+            "confidence": 96.045486,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۹۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              76.68,
+              81.65467625899281
+            ],
+            "text": "م۳",
+            "header": null,
+            "confidence": 55.350021,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.12,
+              106.83453237410072,
+              207.0,
+              128.05755395683454
+            ],
+            "text": "‎۶٩۳۱۱",
+            "header": null,
+            "confidence": 57.962933,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "009312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              357.84,
+              109.71223021582733,
+              410.4,
+              121.58273381294964
+            ],
+            "text": "009312‏",
+            "header": null,
+            "confidence": 96.929306,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۹۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              150.71942446043167,
+              78.12,
+              161.5107913669065
+            ],
+            "text": "۹۳۲۰",
+            "header": null,
+            "confidence": 50.186592,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              167.76,
+              149.64028776978418,
+              217.8,
+              161.5107913669065
+            ],
+            "text": "009321",
+            "header": null,
+            "confidence": 96.280945,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.2,
+              150.71942446043167,
+              377.28,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 77.55703,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              151.0791366906475,
+              405.0,
+              161.5107913669065
+            ],
+            "text": "MPP",
+            "header": null,
+            "confidence": 56.257137,
+            "status": "abstain"
+          }
+        }
+      ]
+    },
+    {
+      "file": "quartz-4.pdf",
+      "method": "sparse",
+      "quality": "degraded",
+      "counts": {
+        "expected": 8,
+        "emitted": 11,
+        "assigned": 0,
+        "abstained": 11,
+        "characters": 48,
+        "edits": 33,
+        "numeric_exact": 3,
+        "header_correct": 0,
+        "pairs": 0,
+        "extra": 3,
+        "seconds": 0.10240904200054501
+      },
+      "failures": [
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۳۰۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.2,
+              71.22302158273381,
+              376.56,
+              81.65467625899281
+            ],
+            "text": "004",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              384.84,
+              71.22302158273381,
+              403.56,
+              81.65467625899281
+            ],
+            "text": "oP",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009301"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              167.76,
+              69.7841726618705,
+              217.8,
+              81.65467625899281
+            ],
+            "text": "009301",
+            "header": null,
+            "confidence": 96.649002,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۹۳۰۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              71.22302158273381,
+              76.68,
+              81.65467625899281
+            ],
+            "text": "00foo",
+            "header": null,
+            "confidence": 22.999363,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "009312"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              357.84,
+              109.71223021582733,
+              410.4,
+              121.58273381294964
+            ],
+            "text": "009312",
+            "header": null,
+            "confidence": 96.862083,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "۰۰۹۳۱۱"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              168.12,
+              110.79136690647482,
+              207.0,
+              121.58273381294964
+            ],
+            "text": "۰٩۳۱۱",
+            "header": null,
+            "confidence": 62.138294,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "مبلغ",
+            "۰۰۹۳۲۲"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              358.2,
+              150.71942446043167,
+              377.28,
+              161.5107913669065
+            ],
+            "text": "oof",
+            "header": null,
+            "confidence": 60.7272,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              383.04,
+              151.0791366906475,
+              405.0,
+              161.5107913669065
+            ],
+            "text": "PPP",
+            "header": null,
+            "confidence": 79.280319,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "Rate",
+            "009321"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              167.76,
+              149.64028776978418,
+              217.8,
+              161.5107913669065
+            ],
+            "text": "009321",
+            "header": null,
+            "confidence": 96.491005,
+            "status": "abstain"
+          }
+        },
+        {
+          "expected": [
+            "کد",
+            "۰۰۹۳۲۰"
+          ],
+          "actual": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              33.12,
+              150.71942446043167,
+              52.2,
+              161.5107913669065
+            ],
+            "text": "004",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        },
+        {
+          "extra": {
+            "source": "ocr",
+            "page_index": 0,
+            "bbox": [
+              64.44,
+              151.0791366906475,
+              78.12,
+              161.5107913669065
+            ],
+            "text": "Po",
+            "header": null,
+            "confidence": 0.0,
+            "status": "abstain"
+          }
+        }
+      ]
+    }
+  ]
+}
