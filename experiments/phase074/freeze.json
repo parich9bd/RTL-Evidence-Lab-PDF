@@ -1,0 +1,77 @@
+{
+  "source_commit": "c93feb12ef82e67efe2626555ce2930ad3722699",
+  "files_sha256": {
+    "experiments/phase073/run.py": "6b98c3ea04506d7d9c89eed44340c783501a5139e4e55b022d0e1d9a73d2c9d4",
+    "experiments/phase073/config.json": "d32f23a7acdbc55fe4e1f9e9994401aba78f3a1e8429dfe74d66e6d71e680c61",
+    "experiments/phase073/feature-schema.json": "82a3828f46017ee6350bc57cd2398fee26123d0aeb9ee8b3ace0022094261ecb",
+    "experiments/phase073/report.json": "027774ff2a528323b74e5105b9409137b6c8eddfb56f1aa8def98da30be1e220",
+    "fixtures/phase072/aggregate.json": "7537afbb37ac89104329473079f8ee9ee86d8742caaf0b0786440658dcf8ab25",
+    "requirements-phase07-lock.txt": "89a7b777eef41e8748d66a2afa281c4f7dea575fba336b93613cb6acd845371f"
+  },
+  "feature_names": [
+    "abs_left_gap_page",
+    "abs_center_gap_page",
+    "vertical_gap_page",
+    "horizontal_overlap",
+    "header_width_page",
+    "header_word_count",
+    "numeric_row_neighbours",
+    "numeric_column_neighbours",
+    "header_column_support",
+    "closer_text_rows",
+    "candidate_is_below_title_band"
+  ],
+  "logistic": {
+    "threshold": 0.05,
+    "scaler_mean": [
+      0.1284204217499308,
+      0.12765425457526786,
+      0.16036222455628943,
+      0.3090010733637411,
+      0.07852576188382511,
+      1.3406976744186045,
+      1.808139534883721,
+      1.9546511627906977,
+      1.7186046511627906,
+      0.42790697674418604,
+      0.727906976744186
+    ],
+    "scaler_scale": [
+      0.10131023491206767,
+      0.09138492158996017,
+      0.11189186180699327,
+      0.4558368482132795,
+      0.0454182593727361,
+      0.5094177951294948,
+      0.7065663971299893,
+      0.8913221139805302,
+      1.581102914137684,
+      0.5852153574561154,
+      0.4450375376879172
+    ],
+    "coefficients": [
+      -1.9237149753601603,
+      -1.0420290652742255,
+      0.7261718560550556,
+      1.8394416222231236,
+      1.3666003123623038,
+      2.31189680270281,
+      -0.3549931596040199,
+      -0.017464525156024126,
+      1.7464358721789959,
+      -5.956242011132242,
+      1.3452367299219308
+    ],
+    "intercept": -11.904904154574037,
+    "classes": [
+      0,
+      1
+    ]
+  },
+  "baseline": {
+    "threshold": 0.75,
+    "formula": "clamp(0.30 + 0.16*min(row,2) + 0.08*min(col,3) + 0.10*min(support,3) - 2*dx - 1.5*dy - 0.18*between, 0, 1)",
+    "implementation": "experiments/phase073/run.py:baseline_score"
+  },
+  "protocol": "Freeze established before opening held-out manifests, PDFs or labels; use Phase 07.3 candidate generation, scoring and exact physical-box matching unchanged."
+}

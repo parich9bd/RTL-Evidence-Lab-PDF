@@ -1,0 +1,428 @@
+{
+  "provenance": {
+    "freeze_sha256": "bc37eb5f7e9e30ec66a92b7054584938a95188b3d102fff18d027cdf33ed03c3",
+    "evaluator_sha256": "1bcc5652c384581e178cc292537e9532f08a9eb24d097ae509016f0a3ba37349",
+    "source_commit": "c93feb12ef82e67efe2626555ce2930ad3722699",
+    "manifests": [
+      {
+        "path": "fixtures/phase071/heldout.json",
+        "sha256": "c0bbcfdf5d04d90fc4d139eeb40fb65b35c6f63fe7b0579d116c9d861096d8dc"
+      },
+      {
+        "path": "fixtures/phase072/heldout.json",
+        "sha256": "ef96f2e4579e18e4f62a20b6c128542ccc7e08756bb89f115c6112fb13a84fab"
+      }
+    ],
+    "pdfs": [
+      {
+        "path": "fixtures/phase071/pdf/indigo-1.pdf",
+        "sha256": "d3d27341f1748ef91e5a1fe0082d05a4453ada438c0f82695cbecf65fbfa30d2"
+      },
+      {
+        "path": "fixtures/phase071/pdf/indigo-2.pdf",
+        "sha256": "5b10f129f7d5955c97f3f240fee11c5ea1b7552e7bb69d4b82541bffa73a6837"
+      },
+      {
+        "path": "fixtures/phase071/pdf/indigo-3.pdf",
+        "sha256": "c61e5298af5a43acd43a3e9c849cf900eabf9e9a8fb49f2c5f18222f1f62b485"
+      },
+      {
+        "path": "fixtures/phase071/pdf/willow-1.pdf",
+        "sha256": "ee92ab8cb24726f3dd07c09234ca8c9af99c85bdbe1d3a6c48519fbe46c0bd9a"
+      },
+      {
+        "path": "fixtures/phase071/pdf/willow-2.pdf",
+        "sha256": "f5cca13266e23b5c9c943d4f3ef6b269e3bf0608b33f133ba683f2c56b3c1877"
+      },
+      {
+        "path": "fixtures/phase071/pdf/willow-3.pdf",
+        "sha256": "2687d7d7066ee782d3f7c29bc13ce541d020668a16c7b5dca0f8edeee6fa9e3a"
+      },
+      {
+        "path": "fixtures/phase071/pdf/topaz-1.pdf",
+        "sha256": "5bc67dca76a53d32d4a26b5901eafc863173e09f3a19f0d26232a414e61dc8da"
+      },
+      {
+        "path": "fixtures/phase071/pdf/topaz-2.pdf",
+        "sha256": "8d3f94e54441e9a99f67544ba0d4eba032d8399f0c56f0de1ee837dfd60ee498"
+      },
+      {
+        "path": "fixtures/phase071/pdf/topaz-3.pdf",
+        "sha256": "928b6594f6aeef0010c4ffecd1841b707194717d1bcb1c297416ac8fa9b18d56"
+      },
+      {
+        "path": "fixtures/phase072/pdf/lo-ember-1.pdf",
+        "sha256": "440b98e18a9787453708b64dc883de27b3957c6661932cebc40ba69a41c5b4b5"
+      },
+      {
+        "path": "fixtures/phase072/pdf/lo-ember-2.pdf",
+        "sha256": "d6820cc95cc8606b2202ee68be4c32377f092dc9592adb075637eaf8bdecff20"
+      },
+      {
+        "path": "fixtures/phase072/pdf/lo-ember-3.pdf",
+        "sha256": "3891f158e31cbaa32322c1189aa319c4696cd0571d266292d9ff511539bc2e49"
+      },
+      {
+        "path": "fixtures/phase072/pdf/lo-fjord-1.pdf",
+        "sha256": "c0d6bbcd811f863d7d7b50209e29cc39117dc9aa9c8975b7440388c306fc8001"
+      },
+      {
+        "path": "fixtures/phase072/pdf/lo-fjord-2.pdf",
+        "sha256": "a8e157c7f6123bd4f0496a249cd1de919faf74e5df73f4ea38df2218d9b24dfd"
+      },
+      {
+        "path": "fixtures/phase072/pdf/lo-fjord-3.pdf",
+        "sha256": "b02c02e53f61e558755ae29a62e9499783834e5a93c4e5a0b581847b7094cc60"
+      }
+    ],
+    "python": "3.13.9",
+    "numpy": "2.6.0",
+    "pdfplumber": "0.11.11",
+    "sklearn": "1.7.2"
+  },
+  "documents": 15,
+  "families": 5,
+  "annotations": 183,
+  "observed_numeric_tokens": 183,
+  "candidate_recall": {
+    "found": 162,
+    "total": 162,
+    "recall": 1.0,
+    "missing": [],
+    "missing_numeric_tokens": 0
+  },
+  "models": {
+    "logistic": {
+      "threshold": 0.05,
+      "overall": {
+        "tp": 162,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.9642857142857143,
+        "recall": 1.0,
+        "f1": 0.9818181818181818,
+        "coverage": 0.9180327868852459,
+        "assigned": 168,
+        "numeric_tokens": 183,
+        "non_table_false_positives": 6
+      },
+      "by_family": {
+        "indigo": {
+          "metrics": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.8571428571428571,
+            "assigned": 36,
+            "numeric_tokens": 42,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 36,
+            "total": 36,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "lo-ember": {
+          "metrics": {
+            "tp": 33,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.9166666666666666,
+            "recall": 1.0,
+            "f1": 0.9565217391304348,
+            "coverage": 1.0,
+            "assigned": 36,
+            "numeric_tokens": 36,
+            "non_table_false_positives": 3
+          },
+          "candidate_recall": {
+            "found": 33,
+            "total": 33,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "lo-fjord": {
+          "metrics": {
+            "tp": 33,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.9166666666666666,
+            "recall": 1.0,
+            "f1": 0.9565217391304348,
+            "coverage": 1.0,
+            "assigned": 36,
+            "numeric_tokens": 36,
+            "non_table_false_positives": 3
+          },
+          "candidate_recall": {
+            "found": 33,
+            "total": 33,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "topaz": {
+          "metrics": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.8461538461538461,
+            "assigned": 33,
+            "numeric_tokens": 39,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 33,
+            "total": 33,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "willow": {
+          "metrics": {
+            "tp": 27,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.9,
+            "assigned": 27,
+            "numeric_tokens": 30,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 27,
+            "total": 27,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      },
+      "by_renderer": {
+        "LibreOffice": {
+          "metrics": {
+            "tp": 66,
+            "fp": 6,
+            "fn": 0,
+            "precision": 0.9166666666666666,
+            "recall": 1.0,
+            "f1": 0.9565217391304348,
+            "coverage": 1.0,
+            "assigned": 72,
+            "numeric_tokens": 72,
+            "non_table_false_positives": 6
+          },
+          "candidate_recall": {
+            "found": 66,
+            "total": 66,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "ReportLab": {
+          "metrics": {
+            "tp": 96,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "coverage": 0.8648648648648649,
+            "assigned": 96,
+            "numeric_tokens": 111,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 96,
+            "total": 96,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      }
+    },
+    "baseline": {
+      "threshold": 0.75,
+      "overall": {
+        "tp": 42,
+        "fp": 102,
+        "fn": 120,
+        "precision": 0.2916666666666667,
+        "recall": 0.25925925925925924,
+        "f1": 0.27450980392156865,
+        "coverage": 0.7868852459016393,
+        "assigned": 144,
+        "numeric_tokens": 183,
+        "non_table_false_positives": 3
+      },
+      "by_family": {
+        "indigo": {
+          "metrics": {
+            "tp": 27,
+            "fp": 9,
+            "fn": 9,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "coverage": 0.8571428571428571,
+            "assigned": 36,
+            "numeric_tokens": 42,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 36,
+            "total": 36,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "lo-ember": {
+          "metrics": {
+            "tp": 9,
+            "fp": 24,
+            "fn": 24,
+            "precision": 0.2727272727272727,
+            "recall": 0.2727272727272727,
+            "f1": 0.2727272727272727,
+            "coverage": 0.9166666666666666,
+            "assigned": 33,
+            "numeric_tokens": 36,
+            "non_table_false_positives": 3
+          },
+          "candidate_recall": {
+            "found": 33,
+            "total": 33,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "lo-fjord": {
+          "metrics": {
+            "tp": 0,
+            "fp": 18,
+            "fn": 33,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.5,
+            "assigned": 18,
+            "numeric_tokens": 36,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 33,
+            "total": 33,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "topaz": {
+          "metrics": {
+            "tp": 6,
+            "fp": 24,
+            "fn": 27,
+            "precision": 0.2,
+            "recall": 0.18181818181818182,
+            "f1": 0.1904761904761905,
+            "coverage": 0.7692307692307693,
+            "assigned": 30,
+            "numeric_tokens": 39,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 33,
+            "total": 33,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "willow": {
+          "metrics": {
+            "tp": 0,
+            "fp": 27,
+            "fn": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.9,
+            "assigned": 27,
+            "numeric_tokens": 30,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 27,
+            "total": 27,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      },
+      "by_renderer": {
+        "LibreOffice": {
+          "metrics": {
+            "tp": 9,
+            "fp": 42,
+            "fn": 57,
+            "precision": 0.17647058823529413,
+            "recall": 0.13636363636363635,
+            "f1": 0.15384615384615383,
+            "coverage": 0.7083333333333334,
+            "assigned": 51,
+            "numeric_tokens": 72,
+            "non_table_false_positives": 3
+          },
+          "candidate_recall": {
+            "found": 66,
+            "total": 66,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        },
+        "ReportLab": {
+          "metrics": {
+            "tp": 33,
+            "fp": 60,
+            "fn": 63,
+            "precision": 0.3548387096774194,
+            "recall": 0.34375,
+            "f1": 0.3492063492063492,
+            "coverage": 0.8378378378378378,
+            "assigned": 93,
+            "numeric_tokens": 111,
+            "non_table_false_positives": 0
+          },
+          "candidate_recall": {
+            "found": 96,
+            "total": 96,
+            "recall": 1.0,
+            "missing": [],
+            "missing_numeric_tokens": 0
+          }
+        }
+      }
+    }
+  }
+}
