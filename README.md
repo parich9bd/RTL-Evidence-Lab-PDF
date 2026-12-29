@@ -107,7 +107,7 @@ The OCR document adapters now expose a zero-based `page_index` for both text and
 
 The fresh test exposed a severe parsing failure in one sparse OCR output. A token contains multiple TSV records, inflating character error rate and causing missing values. The frozen method was not adjusted after the held-out run. It is an unresolved defect and these results are not ready for deployment.
 
-For Phase 04, **the interface must visibly label all scanned-document results as requiring human review until independently validated**, regardless of OCR confidence or association status. Phase 04 has not been implemented.
+For Phase 04, **the interface must visibly label all scanned-document results as requiring human review until independently validated**, regardless of OCR confidence or association status.
 
 ```bash
 export TESSDATA_PREFIX="$PWD/tmp/tessdata"
@@ -150,14 +150,14 @@ On the saved Phase 03.1 `quartz-2.pdf` reproduction, the frozen parser emitted o
 
 The new Next.js workspace uses the existing `geometry_v2` extractor through a local FastAPI service. PDF.js renders the original PDF in the browser; selecting a value highlights its source coordinates. English and Persian controls switch the interface direction. The original Python viewer above and all extraction engines remain available.
 
-Use Python 3.12 or 3.13 and Node.js 20 or newer. From the repository root:
+The following setup was verified on macOS with Python 3.13.9, Node.js 24.12.0 and local Google Chrome. Install Python 3.13 and Node.js first. From the repository root, create a separate environment (replace `python3.13` with the path to your Python 3.13 executable if needed):
 
 ```bash
-python3.13 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements-web.txt
+python3.13 -m venv .venv313
+source .venv313/bin/activate
+python -m pip install -r requirements-web-lock.txt
 cd frontend
-npm install
+npm ci
 cd ..
 python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
 ```
@@ -169,6 +169,16 @@ cd frontend
 npm run dev -- --hostname 127.0.0.1
 ```
 
-Open http://127.0.0.1:3000. For verification, from the repository root run `python -m pytest -q`; then `cd frontend && npm run build && npx playwright install chromium && npm run test:e2e`. The integration test starts both services and requires ports 3000 and 8000 to be free.
+Open http://127.0.0.1:3000. To run the checks from the repository root:
 
+```bash
+TESSDATA_PREFIX="$PWD/tmp/tessdata" .venv313/bin/python -m pytest -q
+cd frontend
+npm run lint
+npm run typecheck
+npm run build
+PLAYWRIGHT_CHROME=1 npm run test:e2e
+```
+
+The full Python run requires Tesseract and the `fas` and `eng` language data described in Phase 03 above; without them the OCR integration case is skipped. The browser test starts both services and requires ports 3000 and 8000 to be free. The command above uses an installed Google Chrome, as in the verified setup. Alternatively run `npx playwright install chromium` once and use `npm run test:e2e` to use Playwright's Chromium. The Python lock captures the tested environment; `requirements-web.txt` remains the top-level dependency specification.
 Only run these development services on loopback. The API accepts PDFs up to 10 MiB and 30 pages, rejects rotated or cropped pages, and processes bytes in memory. It detects scans by the absence of selectable text, so mixed pages can be misclassified. OCR is experimental and is not run here; scanned pages require human review. Extraction is limited to the supported layouts and can omit or misassociate values; verify every result against the source. This is a local foundation, not a hardened public multi-user service.

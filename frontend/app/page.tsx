@@ -38,7 +38,7 @@ export default function Home() {
         canvas.current.width = viewport.width; canvas.current.height = viewport.height;
         task = p.render({ canvasContext: ctx, viewport });
         await task.promise;
-      } catch (e) { if (!cancelled) { setError(t.renderError); setState('error'); } }
+      } catch { if (!cancelled) { setError(t.renderError); setState('error'); } }
     })();
     return () => { cancelled = true; task?.cancel(); };
   }, [pdf, page, current, t.renderError]);
