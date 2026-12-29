@@ -1,0 +1,402 @@
+[
+  {
+    "id": "lo-amber",
+    "title": "Workshop dispatch",
+    "font": "DejaVu Sans",
+    "metadata": "00{v}",
+    "meta_x": 2,
+    "meta_y": 2.2,
+    "tables": [
+      {
+        "x": 2,
+        "y": 4,
+        "widths": [
+          4.3,
+          4.2,
+          4.8
+        ],
+        "headers": [
+          "Parts issued",
+          "Unit charge",
+          "Line total"
+        ],
+        "rows": [
+          [
+            "001",
+            "12",
+            "12"
+          ],
+          [
+            "004",
+            null,
+            "48"
+          ],
+          [
+            "007",
+            "07",
+            "49"
+          ]
+        ],
+        "row_height": 1.05,
+        "borders": "grid",
+        "shade": true,
+        "size": 11
+      },
+      {
+        "x": 4,
+        "y": 11,
+        "widths": [
+          5.2,
+          5.1
+        ],
+        "headers": [
+          "Items returned",
+          "Credit amount"
+        ],
+        "rows": [
+          [
+            "02",
+            "14"
+          ],
+          [
+            "01",
+            "07"
+          ]
+        ],
+        "row_height": 1.05,
+        "borders": "rules",
+        "shade": false,
+        "size": 11
+      }
+    ],
+    "landscape": false
+  },
+  {
+    "id": "lo-brook",
+    "title": "Lab supply register",
+    "font": "Liberation Sans",
+    "metadata": "10{v}",
+    "meta_x": 14,
+    "meta_y": 2.5,
+    "tables": [
+      {
+        "x": 3,
+        "y": 5,
+        "widths": [
+          3.5,
+          4.3,
+          4.5,
+          4
+        ],
+        "headers": [
+          "Shelf code",
+          "Units held",
+          "New stock",
+          "Total units"
+        ],
+        "rows": [
+          [
+            "۰۱",
+            "۱۲",
+            "۱۲",
+            "۲۴"
+          ],
+          [
+            "۰۲",
+            null,
+            "۰۸",
+            "۰۸"
+          ],
+          [
+            "۰۳",
+            "۲۱",
+            "۰۱",
+            "۲۲"
+          ],
+          [
+            "۰۴",
+            "۱۰",
+            null,
+            "۱۰"
+          ]
+        ],
+        "row_height": 1.2,
+        "borders": "rules",
+        "shade": false,
+        "size": 10
+      }
+    ],
+    "landscape": false
+  },
+  {
+    "id": "lo-canvas",
+    "title": "Membership revenue",
+    "font": "DejaVu Sans",
+    "metadata": "20{v}",
+    "meta_x": 2,
+    "meta_y": 2.6,
+    "tables": [
+      {
+        "x": 1.7,
+        "y": 4.5,
+        "widths": [
+          5.5,
+          5.2,
+          5.0
+        ],
+        "headers": [
+          "Member count",
+          "Monthly fee",
+          "Gross income"
+        ],
+        "rows": [
+          [
+            "001",
+            "25",
+            "25"
+          ],
+          [
+            "012",
+            "25",
+            "300"
+          ],
+          [
+            null,
+            "50",
+            "50"
+          ]
+        ],
+        "row_height": 1.3,
+        "borders": "grid",
+        "shade": true,
+        "size": 11
+      },
+      {
+        "x": 8,
+        "y": 12,
+        "widths": [
+          4.8,
+          4.8
+        ],
+        "headers": [
+          "Refund count",
+          "Refund value"
+        ],
+        "rows": [
+          [
+            "02",
+            "50"
+          ],
+          [
+            "00",
+            "00"
+          ]
+        ],
+        "row_height": 1.1,
+        "borders": "grid",
+        "shade": false,
+        "size": 11
+      }
+    ],
+    "landscape": false
+  },
+  {
+    "id": "lo-dune",
+    "title": "Service allocations",
+    "font": "Liberation Sans",
+    "metadata": "30{v}",
+    "meta_x": 13,
+    "meta_y": 2.2,
+    "tables": [
+      {
+        "x": 2.4,
+        "y": 6,
+        "widths": [
+          4.6,
+          4.2,
+          4.7
+        ],
+        "headers": [
+          "Hours logged",
+          "Rate per hour",
+          "Charge total"
+        ],
+        "rows": [
+          [
+            "08",
+            "55",
+            "440"
+          ],
+          [
+            "04",
+            "55",
+            "220"
+          ],
+          [
+            "00",
+            null,
+            "00"
+          ],
+          [
+            "12",
+            "55",
+            "660"
+          ]
+        ],
+        "row_height": 1.15,
+        "borders": "none",
+        "shade": false,
+        "size": 11
+      },
+      {
+        "x": 2.4,
+        "y": 14,
+        "widths": [
+          5.8,
+          5.8
+        ],
+        "headers": [
+          "Approved hours",
+          "Balance hours"
+        ],
+        "rows": [
+          [
+            "24",
+            "00"
+          ],
+          [
+            "18",
+            "06"
+          ]
+        ],
+        "row_height": 1.05,
+        "borders": "rules",
+        "shade": false,
+        "size": 11
+      }
+    ],
+    "landscape": false
+  },
+  {
+    "id": "lo-ember",
+    "title": "District planning",
+    "font": "DejaVu Sans",
+    "metadata": "40{v}",
+    "meta_x": 2,
+    "meta_y": 2.7,
+    "tables": [
+      {
+        "x": 1.8,
+        "y": 4,
+        "widths": [
+          4.3,
+          4.3,
+          4.3,
+          4.3
+        ],
+        "headers": [
+          "District code",
+          "Target count",
+          "Actual count",
+          "Difference"
+        ],
+        "rows": [
+          [
+            "۰۰۱",
+            "۱۰۰",
+            "۹۸",
+            "۰۲"
+          ],
+          [
+            "۰۰۲",
+            "۷۵",
+            null,
+            "۷۵"
+          ],
+          [
+            "۰۰۳",
+            "۶۰",
+            "۶۰",
+            "۰۰"
+          ]
+        ],
+        "row_height": 1.4,
+        "borders": "grid",
+        "shade": true,
+        "size": 10
+      }
+    ],
+    "landscape": false
+  },
+  {
+    "id": "lo-fjord",
+    "title": "Equipment inspection",
+    "font": "Liberation Sans",
+    "metadata": "50{v}",
+    "meta_x": 14,
+    "meta_y": 3,
+    "tables": [
+      {
+        "x": 4,
+        "y": 5,
+        "widths": [
+          5.4,
+          5.5
+        ],
+        "headers": [
+          "Inspection count",
+          "Defect count"
+        ],
+        "rows": [
+          [
+            "09",
+            "01"
+          ],
+          [
+            "14",
+            "02"
+          ],
+          [
+            "03",
+            "00"
+          ]
+        ],
+        "row_height": 1.25,
+        "borders": "grid",
+        "shade": false,
+        "size": 11
+      },
+      {
+        "x": 2,
+        "y": 13,
+        "widths": [
+          3.8,
+          4.5,
+          4.5
+        ],
+        "headers": [
+          "Yearly total",
+          "Repair cost",
+          "Amount due"
+        ],
+        "rows": [
+          [
+            "026",
+            "110",
+            "110"
+          ],
+          [
+            "003",
+            null,
+            "000"
+          ]
+        ],
+        "row_height": 1.25,
+        "borders": "rules",
+        "shade": true,
+        "size": 11
+      }
+    ],
+    "landscape": false
+  }
+]

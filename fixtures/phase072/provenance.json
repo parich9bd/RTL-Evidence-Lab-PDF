@@ -1,0 +1,22 @@
+{
+  "renderer": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+  "export_filter": "draw_pdf_Export",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "pdfplumber": "0.11.11",
+  "pypdfium2": "5.16.1",
+  "font_sources": [
+    {
+      "family": "DejaVu Sans",
+      "path": "../phase06/fonts/DejaVuSans.ttf",
+      "sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+      "licence": "../phase06/fonts/LICENSE.txt"
+    },
+    {
+      "family": "Liberation Sans",
+      "version": "2.1.5",
+      "path": "fonts/LiberationSans-Regular.ttf",
+      "sha256": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
+      "licence": "fonts/Liberation-OFL.txt"
+    }
+  ]
+}

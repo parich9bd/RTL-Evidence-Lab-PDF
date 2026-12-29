@@ -1,0 +1,2097 @@
+{
+  "split": "heldout",
+  "families": [
+    "lo-ember",
+    "lo-fjord"
+  ],
+  "documents": [
+    {
+      "id": "lo-ember-1",
+      "family": "lo-ember",
+      "pdf": "pdf/lo-ember-1.pdf",
+      "sha256": "440b98e18a9787453708b64dc883de27b3957c6661932cebc40ba69a41c5b4b5",
+      "source": "source/lo-ember-1.odg",
+      "source_sha256": "2d6c73ff3c3794696c484d1b4ad85f9d56330dc2bb11e2aecd0b43c5d6234999",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "District code",
+          "bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Target count",
+          "bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Actual count",
+          "bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Difference",
+          "bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "401",
+          "bbox": [
+            63.78,
+            700.329,
+            82.821,
+            710.335
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            58.11,
+            623.794,
+            74.18,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۰۰۲",
+          "bbox": [
+            58.11,
+            584.109,
+            74.18,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۰۰۳",
+          "bbox": [
+            58.11,
+            544.424,
+            74.18,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            180.0,
+            623.794,
+            196.07,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۷۵",
+          "bbox": [
+            180.0,
+            584.109,
+            190.706,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            180.0,
+            544.424,
+            190.706,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۹۸",
+          "bbox": [
+            301.89,
+            623.794,
+            312.596,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Actual count",
+          "header_bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            301.89,
+            544.424,
+            312.596,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Actual count",
+          "header_bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۰۲",
+          "bbox": [
+            423.78,
+            623.794,
+            434.486,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۷۵",
+          "bbox": [
+            423.78,
+            584.109,
+            434.486,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-ember-1",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            423.78,
+            544.424,
+            434.486,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-ember-2",
+      "family": "lo-ember",
+      "pdf": "pdf/lo-ember-2.pdf",
+      "sha256": "d6820cc95cc8606b2202ee68be4c32377f092dc9592adb075637eaf8bdecff20",
+      "source": "source/lo-ember-2.odg",
+      "source_sha256": "e6069f36ac77051f0cb509482c5deb7b43db0e546111e0f92d787135e1f85944",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "District code",
+          "bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Target count",
+          "bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Actual count",
+          "bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Difference",
+          "bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "402",
+          "bbox": [
+            63.78,
+            700.329,
+            82.821,
+            710.335
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            58.11,
+            623.794,
+            74.18,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۰۰۲",
+          "bbox": [
+            58.11,
+            584.109,
+            74.18,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۰۰۳",
+          "bbox": [
+            58.11,
+            544.424,
+            74.18,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            180.0,
+            623.794,
+            196.07,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۷۵",
+          "bbox": [
+            180.0,
+            584.109,
+            190.706,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            180.0,
+            544.424,
+            190.706,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۹۸",
+          "bbox": [
+            301.89,
+            623.794,
+            312.596,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Actual count",
+          "header_bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            301.89,
+            544.424,
+            312.596,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Actual count",
+          "header_bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۰۲",
+          "bbox": [
+            423.78,
+            623.794,
+            434.486,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۷۵",
+          "bbox": [
+            423.78,
+            584.109,
+            434.486,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-ember-2",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            423.78,
+            544.424,
+            434.486,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-ember-3",
+      "family": "lo-ember",
+      "pdf": "pdf/lo-ember-3.pdf",
+      "sha256": "3891f158e31cbaa32322c1189aa319c4696cd0571d266292d9ff511539bc2e49",
+      "source": "source/lo-ember-3.odg",
+      "source_sha256": "07a853ff5001c7b5ac82bcacbc4eb093b3114dd31153762d25917daafa388fbe",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "District code",
+          "bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Target count",
+          "bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Actual count",
+          "bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Difference",
+          "bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "403",
+          "bbox": [
+            63.78,
+            700.329,
+            82.821,
+            710.335
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۰۰۱",
+          "bbox": [
+            58.11,
+            623.794,
+            74.18,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۰۰۲",
+          "bbox": [
+            58.11,
+            584.109,
+            74.18,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۰۰۳",
+          "bbox": [
+            58.11,
+            544.424,
+            74.18,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "District code",
+          "header_bbox": [
+            58.11,
+            663.479,
+            121.078,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۱۰۰",
+          "bbox": [
+            180.0,
+            623.794,
+            196.07,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۷۵",
+          "bbox": [
+            180.0,
+            584.109,
+            190.706,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            180.0,
+            544.424,
+            190.706,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Target count",
+          "header_bbox": [
+            180.0,
+            663.479,
+            242.107,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۹۸",
+          "bbox": [
+            301.89,
+            623.794,
+            312.596,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Actual count",
+          "header_bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۶۰",
+          "bbox": [
+            301.89,
+            544.424,
+            312.596,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Actual count",
+          "header_bbox": [
+            301.89,
+            663.479,
+            364.357,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۰۲",
+          "bbox": [
+            423.78,
+            623.794,
+            434.486,
+            633.8
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۷۵",
+          "bbox": [
+            423.78,
+            584.109,
+            434.486,
+            594.115
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-ember-3",
+          "page_index": 0,
+          "value": "۰۰",
+          "bbox": [
+            423.78,
+            544.424,
+            434.486,
+            554.43
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Difference",
+          "header_bbox": [
+            423.78,
+            663.479,
+            475.151,
+            673.485
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-fjord-1",
+      "family": "lo-fjord",
+      "pdf": "pdf/lo-fjord-1.pdf",
+      "sha256": "c0d6bbcd811f863d7d7b50209e29cc39117dc9aa9c8975b7440388c306fc8001",
+      "source": "source/lo-fjord-1.odg",
+      "source_sha256": "aac005e6bea56bb2eefec439acf4863bb4d5ca71d956a7c16f96a314c2d1b988",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Inspection count",
+          "bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Defect count",
+          "bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Yearly total",
+          "bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Repair cost",
+          "bbox": [
+            171.496,
+            407.682,
+            227.201,
+            418.68
+          ]
+        },
+        {
+          "id": "p0-t2-h3",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Amount due",
+          "bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "501",
+          "bbox": [
+            403.937,
+            692.292,
+            420.567,
+            702.298
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "09",
+          "bbox": [
+            120.472,
+            599.021,
+            132.702,
+            610.019
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "14",
+          "bbox": [
+            120.472,
+            563.588,
+            132.702,
+            574.586
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "03",
+          "bbox": [
+            120.472,
+            528.155,
+            132.702,
+            539.153
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            273.543,
+            599.021,
+            285.773,
+            610.019
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            273.543,
+            563.588,
+            285.773,
+            574.586
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            273.543,
+            528.155,
+            285.773,
+            539.153
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "026",
+          "bbox": [
+            63.78,
+            372.249,
+            82.147,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Yearly total",
+          "header_bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            63.78,
+            336.816,
+            82.147,
+            347.814
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Yearly total",
+          "header_bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "110",
+          "bbox": [
+            171.496,
+            372.249,
+            189.049,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Repair cost",
+          "header_bbox": [
+            171.496,
+            407.682,
+            227.201,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "110",
+          "bbox": [
+            299.055,
+            372.249,
+            316.608,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h3",
+          "header_text": "Amount due",
+          "header_bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-fjord-1",
+          "page_index": 0,
+          "value": "000",
+          "bbox": [
+            299.055,
+            336.816,
+            317.422,
+            347.814
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h3",
+          "header_text": "Amount due",
+          "header_bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "LiberationSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-fjord-2",
+      "family": "lo-fjord",
+      "pdf": "pdf/lo-fjord-2.pdf",
+      "sha256": "a8e157c7f6123bd4f0496a249cd1de919faf74e5df73f4ea38df2218d9b24dfd",
+      "source": "source/lo-fjord-2.odg",
+      "source_sha256": "2e1e76a962403ae17ccc9e487c16126e50a4049057e72f07e61a015ef485b477",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Inspection count",
+          "bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Defect count",
+          "bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Yearly total",
+          "bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Repair cost",
+          "bbox": [
+            171.496,
+            407.682,
+            227.201,
+            418.68
+          ]
+        },
+        {
+          "id": "p0-t2-h3",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Amount due",
+          "bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "502",
+          "bbox": [
+            403.937,
+            692.292,
+            420.567,
+            702.298
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "09",
+          "bbox": [
+            120.472,
+            599.021,
+            132.702,
+            610.019
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "14",
+          "bbox": [
+            120.472,
+            563.588,
+            132.702,
+            574.586
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "03",
+          "bbox": [
+            120.472,
+            528.155,
+            132.702,
+            539.153
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            273.543,
+            599.021,
+            285.773,
+            610.019
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            273.543,
+            563.588,
+            285.773,
+            574.586
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            273.543,
+            528.155,
+            285.773,
+            539.153
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "026",
+          "bbox": [
+            63.78,
+            372.249,
+            82.147,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Yearly total",
+          "header_bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            63.78,
+            336.816,
+            82.147,
+            347.814
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Yearly total",
+          "header_bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "110",
+          "bbox": [
+            171.496,
+            372.249,
+            189.049,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Repair cost",
+          "header_bbox": [
+            171.496,
+            407.682,
+            227.201,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "110",
+          "bbox": [
+            299.055,
+            372.249,
+            316.608,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h3",
+          "header_text": "Amount due",
+          "header_bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-fjord-2",
+          "page_index": 0,
+          "value": "000",
+          "bbox": [
+            299.055,
+            336.816,
+            317.422,
+            347.814
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h3",
+          "header_text": "Amount due",
+          "header_bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "LiberationSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-fjord-3",
+      "family": "lo-fjord",
+      "pdf": "pdf/lo-fjord-3.pdf",
+      "sha256": "b02c02e53f61e558755ae29a62e9499783834e5a93c4e5a0b581847b7094cc60",
+      "source": "source/lo-fjord-3.odg",
+      "source_sha256": "748bed6ad97633bbfca3b4947db4c199a8822996efd285372af9550c3975116b",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Inspection count",
+          "bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Defect count",
+          "bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Yearly total",
+          "bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Repair cost",
+          "bbox": [
+            171.496,
+            407.682,
+            227.201,
+            418.68
+          ]
+        },
+        {
+          "id": "p0-t2-h3",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Amount due",
+          "bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "503",
+          "bbox": [
+            403.937,
+            692.292,
+            420.567,
+            702.298
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "09",
+          "bbox": [
+            120.472,
+            599.021,
+            132.702,
+            610.019
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "14",
+          "bbox": [
+            120.472,
+            563.588,
+            132.702,
+            574.586
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "03",
+          "bbox": [
+            120.472,
+            528.155,
+            132.702,
+            539.153
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Inspection count",
+          "header_bbox": [
+            120.472,
+            634.454,
+            200.68,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            273.543,
+            599.021,
+            285.773,
+            610.019
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            273.543,
+            563.588,
+            285.773,
+            574.586
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            273.543,
+            528.155,
+            285.773,
+            539.153
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Defect count",
+          "header_bbox": [
+            273.543,
+            634.454,
+            335.374,
+            645.452
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "026",
+          "bbox": [
+            63.78,
+            372.249,
+            82.147,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Yearly total",
+          "header_bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            63.78,
+            336.816,
+            82.147,
+            347.814
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Yearly total",
+          "header_bbox": [
+            63.78,
+            407.682,
+            117.857,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "110",
+          "bbox": [
+            171.496,
+            372.249,
+            189.049,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Repair cost",
+          "header_bbox": [
+            171.496,
+            407.682,
+            227.201,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "110",
+          "bbox": [
+            299.055,
+            372.249,
+            316.608,
+            383.247
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h3",
+          "header_text": "Amount due",
+          "header_bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-fjord-3",
+          "page_index": 0,
+          "value": "000",
+          "bbox": [
+            299.055,
+            336.816,
+            317.422,
+            347.814
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h3",
+          "header_text": "Amount due",
+          "header_bbox": [
+            299.055,
+            407.682,
+            358.433,
+            418.68
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "LiberationSans"
+      ],
+      "exceptions": []
+    }
+  ]
+}

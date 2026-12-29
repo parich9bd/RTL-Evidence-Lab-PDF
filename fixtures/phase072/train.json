@@ -1,0 +1,3508 @@
+{
+  "split": "train",
+  "families": [
+    "lo-amber",
+    "lo-brook",
+    "lo-canvas"
+  ],
+  "documents": [
+    {
+      "id": "lo-amber-1",
+      "family": "lo-amber",
+      "pdf": "pdf/lo-amber-1.pdf",
+      "sha256": "d66632ec1f2f15c343c9b6088917c00884c03e119076bd63aa1cda616391cf3c",
+      "source": "source/lo-amber-1.odg",
+      "source_sha256": "71e6270119548318ad122c11bbb9f05899fa237752ced83343f002cd993dd9ea",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Parts issued",
+          "bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Unit charge",
+          "bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Line total",
+          "bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Items returned",
+          "bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Credit amount",
+          "bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            63.78,
+            714.503,
+            82.821,
+            724.509
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            63.78,
+            632.517,
+            84.786,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "004",
+          "bbox": [
+            63.78,
+            602.754,
+            84.786,
+            613.752
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "007",
+          "bbox": [
+            63.78,
+            572.99,
+            84.786,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            185.669,
+            632.517,
+            199.658,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit charge",
+          "header_bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "07",
+          "bbox": [
+            185.669,
+            572.99,
+            199.658,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit charge",
+          "header_bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            304.724,
+            632.517,
+            318.713,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "48",
+          "bbox": [
+            304.724,
+            602.754,
+            318.713,
+            613.752
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "49",
+          "bbox": [
+            304.724,
+            572.99,
+            318.713,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            120.472,
+            434.092,
+            134.461,
+            445.09
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Items returned",
+          "header_bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            120.472,
+            404.328,
+            134.461,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Items returned",
+          "header_bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "14",
+          "bbox": [
+            267.874,
+            434.092,
+            281.863,
+            445.09
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Credit amount",
+          "header_bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-amber-1",
+          "page_index": 0,
+          "value": "07",
+          "bbox": [
+            267.874,
+            404.328,
+            281.863,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Credit amount",
+          "header_bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-amber-2",
+      "family": "lo-amber",
+      "pdf": "pdf/lo-amber-2.pdf",
+      "sha256": "2618c4fb0ad25489723dbcbc972350222bf2828098c1e70dfe5b2d43af7169eb",
+      "source": "source/lo-amber-2.odg",
+      "source_sha256": "e36d7ef3c95b5325b09b51ea40ba57f2b2ed03bdd5c32b998b5238590cb30364",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Parts issued",
+          "bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Unit charge",
+          "bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Line total",
+          "bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Items returned",
+          "bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Credit amount",
+          "bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "002",
+          "bbox": [
+            63.78,
+            714.503,
+            82.821,
+            724.509
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            63.78,
+            632.517,
+            84.786,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "004",
+          "bbox": [
+            63.78,
+            602.754,
+            84.786,
+            613.752
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "007",
+          "bbox": [
+            63.78,
+            572.99,
+            84.786,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            185.669,
+            632.517,
+            199.658,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit charge",
+          "header_bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "07",
+          "bbox": [
+            185.669,
+            572.99,
+            199.658,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit charge",
+          "header_bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            304.724,
+            632.517,
+            318.713,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "48",
+          "bbox": [
+            304.724,
+            602.754,
+            318.713,
+            613.752
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "49",
+          "bbox": [
+            304.724,
+            572.99,
+            318.713,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            120.472,
+            434.092,
+            134.461,
+            445.09
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Items returned",
+          "header_bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            120.472,
+            404.328,
+            134.461,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Items returned",
+          "header_bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "14",
+          "bbox": [
+            267.874,
+            434.092,
+            281.863,
+            445.09
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Credit amount",
+          "header_bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-amber-2",
+          "page_index": 0,
+          "value": "07",
+          "bbox": [
+            267.874,
+            404.328,
+            281.863,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Credit amount",
+          "header_bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-amber-3",
+      "family": "lo-amber",
+      "pdf": "pdf/lo-amber-3.pdf",
+      "sha256": "65c1550608e49e50e79259e16a0c1a74841112e2676ccd9307e909df92cbad6a",
+      "source": "source/lo-amber-3.odg",
+      "source_sha256": "2c820a476cb728c4e32feceee3d56674fca01531505139461fe4c2e58461fed9",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Parts issued",
+          "bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Unit charge",
+          "bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Line total",
+          "bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Items returned",
+          "bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Credit amount",
+          "bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "003",
+          "bbox": [
+            63.78,
+            714.503,
+            82.821,
+            724.509
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            63.78,
+            632.517,
+            84.786,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "004",
+          "bbox": [
+            63.78,
+            602.754,
+            84.786,
+            613.752
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "007",
+          "bbox": [
+            63.78,
+            572.99,
+            84.786,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Parts issued",
+          "header_bbox": [
+            63.78,
+            662.281,
+            130.054,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            185.669,
+            632.517,
+            199.658,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit charge",
+          "header_bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "07",
+          "bbox": [
+            185.669,
+            572.99,
+            199.658,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Unit charge",
+          "header_bbox": [
+            185.669,
+            662.281,
+            249.49,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            304.724,
+            632.517,
+            318.713,
+            643.515
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "48",
+          "bbox": [
+            304.724,
+            602.754,
+            318.713,
+            613.752
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "49",
+          "bbox": [
+            304.724,
+            572.99,
+            318.713,
+            583.988
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Line total",
+          "header_bbox": [
+            304.724,
+            662.281,
+            356.349,
+            673.279
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            120.472,
+            434.092,
+            134.461,
+            445.09
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Items returned",
+          "header_bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "01",
+          "bbox": [
+            120.472,
+            404.328,
+            134.461,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Items returned",
+          "header_bbox": [
+            120.472,
+            463.856,
+            202.242,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "14",
+          "bbox": [
+            267.874,
+            434.092,
+            281.863,
+            445.09
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Credit amount",
+          "header_bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-amber-3",
+          "page_index": 0,
+          "value": "07",
+          "bbox": [
+            267.874,
+            404.328,
+            281.863,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Credit amount",
+          "header_bbox": [
+            267.874,
+            463.856,
+            347.038,
+            474.854
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-brook-1",
+      "family": "lo-brook",
+      "pdf": "pdf/lo-brook-1.pdf",
+      "sha256": "8d141d382fbfe47d2d9fdd486d2fc3d927f045122e19c00b54c4c54f0ca99422",
+      "source": "source/lo-brook-1.odg",
+      "source_sha256": "341c777b26a8d5ea4e6ba70cbd02a351a6a52582d823db523aeec4cb8c5a01ed",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Shelf code",
+          "bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Units held",
+          "bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "New stock",
+          "bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total units",
+          "bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "101",
+          "bbox": [
+            403.937,
+            706.465,
+            420.567,
+            716.471
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۰۱",
+          "bbox": [
+            92.126,
+            601.343,
+            102.882,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۰۲",
+          "bbox": [
+            92.126,
+            567.328,
+            102.882,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۰۳",
+          "bbox": [
+            92.126,
+            533.312,
+            102.882,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۰۴",
+          "bbox": [
+            92.126,
+            499.296,
+            102.882,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            191.339,
+            601.343,
+            202.095,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۲۱",
+          "bbox": [
+            191.339,
+            533.312,
+            202.095,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۱۰",
+          "bbox": [
+            191.339,
+            499.296,
+            202.095,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            313.228,
+            601.343,
+            323.984,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            313.228,
+            567.328,
+            323.984,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۰۱",
+          "bbox": [
+            313.228,
+            533.312,
+            323.984,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۲۴",
+          "bbox": [
+            440.787,
+            601.343,
+            451.543,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            440.787,
+            567.328,
+            451.543,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۲۲",
+          "bbox": [
+            440.787,
+            533.312,
+            451.543,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n15",
+          "document_id": "lo-brook-1",
+          "page_index": 0,
+          "value": "۱۰",
+          "bbox": [
+            440.787,
+            499.296,
+            451.543,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans",
+        "LiberationSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-brook-2",
+      "family": "lo-brook",
+      "pdf": "pdf/lo-brook-2.pdf",
+      "sha256": "3da55c31987c49343e6c494c02b3790f4c703619867a95310fe8c5c682b373b4",
+      "source": "source/lo-brook-2.odg",
+      "source_sha256": "78ec6b8a00ea1f3fcd5132c579a3f7edad235dc98e98368f903dfab30601d6bc",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Shelf code",
+          "bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Units held",
+          "bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "New stock",
+          "bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total units",
+          "bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "102",
+          "bbox": [
+            403.937,
+            706.465,
+            420.567,
+            716.471
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۰۱",
+          "bbox": [
+            92.126,
+            601.343,
+            102.882,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۰۲",
+          "bbox": [
+            92.126,
+            567.328,
+            102.882,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۰۳",
+          "bbox": [
+            92.126,
+            533.312,
+            102.882,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۰۴",
+          "bbox": [
+            92.126,
+            499.296,
+            102.882,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            191.339,
+            601.343,
+            202.095,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۲۱",
+          "bbox": [
+            191.339,
+            533.312,
+            202.095,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۱۰",
+          "bbox": [
+            191.339,
+            499.296,
+            202.095,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            313.228,
+            601.343,
+            323.984,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            313.228,
+            567.328,
+            323.984,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۰۱",
+          "bbox": [
+            313.228,
+            533.312,
+            323.984,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۲۴",
+          "bbox": [
+            440.787,
+            601.343,
+            451.543,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            440.787,
+            567.328,
+            451.543,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۲۲",
+          "bbox": [
+            440.787,
+            533.312,
+            451.543,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n15",
+          "document_id": "lo-brook-2",
+          "page_index": 0,
+          "value": "۱۰",
+          "bbox": [
+            440.787,
+            499.296,
+            451.543,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans",
+        "LiberationSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-brook-3",
+      "family": "lo-brook",
+      "pdf": "pdf/lo-brook-3.pdf",
+      "sha256": "028ead0036163a0b3934ec03b4170afa3ac121e3af74f69993982c7771cb78ba",
+      "source": "source/lo-brook-3.odg",
+      "source_sha256": "e94081dac289157534e1c387ae361fce7dc009729ff67c18500880937742c7ea",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Shelf code",
+          "bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Units held",
+          "bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "New stock",
+          "bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ]
+        },
+        {
+          "id": "p0-t1-h4",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Total units",
+          "bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "103",
+          "bbox": [
+            403.937,
+            706.465,
+            420.567,
+            716.471
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۰۱",
+          "bbox": [
+            92.126,
+            601.343,
+            102.882,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۰۲",
+          "bbox": [
+            92.126,
+            567.328,
+            102.882,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۰۳",
+          "bbox": [
+            92.126,
+            533.312,
+            102.882,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۰۴",
+          "bbox": [
+            92.126,
+            499.296,
+            102.882,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Shelf code",
+          "header_bbox": [
+            92.126,
+            635.599,
+            139.214,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            191.339,
+            601.343,
+            202.095,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۲۱",
+          "bbox": [
+            191.339,
+            533.312,
+            202.095,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۱۰",
+          "bbox": [
+            191.339,
+            499.296,
+            202.095,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Units held",
+          "header_bbox": [
+            191.339,
+            635.599,
+            235.666,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۱۲",
+          "bbox": [
+            313.228,
+            601.343,
+            323.984,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            313.228,
+            567.328,
+            323.984,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۰۱",
+          "bbox": [
+            313.228,
+            533.312,
+            323.984,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "New stock",
+          "header_bbox": [
+            313.228,
+            635.599,
+            359.186,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۲۴",
+          "bbox": [
+            440.787,
+            601.343,
+            451.543,
+            611.349
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۰۸",
+          "bbox": [
+            440.787,
+            567.328,
+            451.543,
+            577.334
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۲۲",
+          "bbox": [
+            440.787,
+            533.312,
+            451.543,
+            543.318
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n15",
+          "document_id": "lo-brook-3",
+          "page_index": 0,
+          "value": "۱۰",
+          "bbox": [
+            440.787,
+            499.296,
+            451.543,
+            509.302
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h4",
+          "header_text": "Total units",
+          "header_bbox": [
+            440.787,
+            635.599,
+            485.674,
+            645.605
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans",
+        "LiberationSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-canvas-1",
+      "family": "lo-canvas",
+      "pdf": "pdf/lo-canvas-1.pdf",
+      "sha256": "97c577f5cd26ae8964400b0534042768424f7e43e8ad101ccc6641fe395851a7",
+      "source": "source/lo-canvas-1.odg",
+      "source_sha256": "b7b6f83765092af427089720c5cb899081a979628d24d55baad09158860ab57b",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Member count",
+          "bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Monthly fee",
+          "bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Gross income",
+          "bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Refund count",
+          "bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Refund value",
+          "bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "201",
+          "bbox": [
+            63.78,
+            703.164,
+            82.821,
+            713.17
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            55.276,
+            611.258,
+            76.282,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Member count",
+          "header_bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "012",
+          "bbox": [
+            55.276,
+            574.407,
+            76.282,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Member count",
+          "header_bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            211.181,
+            611.258,
+            225.17,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            211.181,
+            574.407,
+            225.17,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            211.181,
+            537.557,
+            225.17,
+            548.555
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            358.583,
+            611.258,
+            372.572,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "300",
+          "bbox": [
+            358.583,
+            574.407,
+            379.589,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            358.583,
+            537.557,
+            372.572,
+            548.555
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            233.858,
+            404.328,
+            247.847,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Refund count",
+          "header_bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            233.858,
+            373.147,
+            247.847,
+            384.145
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Refund count",
+          "header_bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            369.921,
+            404.328,
+            383.91,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Refund value",
+          "header_bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-canvas-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            369.921,
+            373.147,
+            383.91,
+            384.145
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Refund value",
+          "header_bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-canvas-2",
+      "family": "lo-canvas",
+      "pdf": "pdf/lo-canvas-2.pdf",
+      "sha256": "e143e6e59e28df6bf3919ee3f8a0b8770f8a60c996aab5885b7fb88560be5739",
+      "source": "source/lo-canvas-2.odg",
+      "source_sha256": "fd02d891484a43accce0192015257b4f7e1f241409b6705dcb4d6d8526a2fe0a",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Member count",
+          "bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Monthly fee",
+          "bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Gross income",
+          "bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Refund count",
+          "bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Refund value",
+          "bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "202",
+          "bbox": [
+            63.78,
+            703.164,
+            82.821,
+            713.17
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            55.276,
+            611.258,
+            76.282,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Member count",
+          "header_bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "012",
+          "bbox": [
+            55.276,
+            574.407,
+            76.282,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Member count",
+          "header_bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            211.181,
+            611.258,
+            225.17,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            211.181,
+            574.407,
+            225.17,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            211.181,
+            537.557,
+            225.17,
+            548.555
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            358.583,
+            611.258,
+            372.572,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "300",
+          "bbox": [
+            358.583,
+            574.407,
+            379.589,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            358.583,
+            537.557,
+            372.572,
+            548.555
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            233.858,
+            404.328,
+            247.847,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Refund count",
+          "header_bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            233.858,
+            373.147,
+            247.847,
+            384.145
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Refund count",
+          "header_bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            369.921,
+            404.328,
+            383.91,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Refund value",
+          "header_bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-canvas-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            369.921,
+            373.147,
+            383.91,
+            384.145
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Refund value",
+          "header_bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-canvas-3",
+      "family": "lo-canvas",
+      "pdf": "pdf/lo-canvas-3.pdf",
+      "sha256": "d5e412155d6f61d20a96e9f76c36df46c6d9cb18afe5c57079911770196edf0c",
+      "source": "source/lo-canvas-3.odg",
+      "source_sha256": "1060d98f8a14136d8c36efea39d4c0142f15b7e80ed3d3d69e5c55dde9d01563",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Member count",
+          "bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Monthly fee",
+          "bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Gross income",
+          "bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Refund count",
+          "bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Refund value",
+          "bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "203",
+          "bbox": [
+            63.78,
+            703.164,
+            82.821,
+            713.17
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "001",
+          "bbox": [
+            55.276,
+            611.258,
+            76.282,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Member count",
+          "header_bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "012",
+          "bbox": [
+            55.276,
+            574.407,
+            76.282,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Member count",
+          "header_bbox": [
+            55.276,
+            648.108,
+            135.176,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            211.181,
+            611.258,
+            225.17,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            211.181,
+            574.407,
+            225.17,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            211.181,
+            537.557,
+            225.17,
+            548.555
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Monthly fee",
+          "header_bbox": [
+            211.181,
+            648.108,
+            276.212,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "25",
+          "bbox": [
+            358.583,
+            611.258,
+            372.572,
+            622.256
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "300",
+          "bbox": [
+            358.583,
+            574.407,
+            379.589,
+            585.405
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            358.583,
+            537.557,
+            372.572,
+            548.555
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Gross income",
+          "header_bbox": [
+            358.583,
+            648.108,
+            433.479,
+            659.106
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "02",
+          "bbox": [
+            233.858,
+            404.328,
+            247.847,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Refund count",
+          "header_bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            233.858,
+            373.147,
+            247.847,
+            384.145
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Refund count",
+          "header_bbox": [
+            233.858,
+            435.509,
+            307.237,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "50",
+          "bbox": [
+            369.921,
+            404.328,
+            383.91,
+            415.326
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Refund value",
+          "header_bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-canvas-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            369.921,
+            373.147,
+            383.91,
+            384.145
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Refund value",
+          "header_bbox": [
+            369.921,
+            435.509,
+            442.288,
+            446.507
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "DejaVuSans"
+      ],
+      "exceptions": []
+    }
+  ]
+}

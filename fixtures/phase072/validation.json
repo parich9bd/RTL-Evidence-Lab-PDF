@@ -1,0 +1,1346 @@
+{
+  "split": "validation",
+  "families": [
+    "lo-dune"
+  ],
+  "documents": [
+    {
+      "id": "lo-dune-1",
+      "family": "lo-dune",
+      "pdf": "pdf/lo-dune-1.pdf",
+      "sha256": "813dfa3e3b19adbcf9f351a9e89772ab4616073662d5803ab7cce7a38ef3bf6b",
+      "source": "source/lo-dune-1.odg",
+      "source_sha256": "0da651b4621fe5000e34c1c7d4cd3083b332c6b388137744c5990026d1235b7f",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hours logged",
+          "bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Rate per hour",
+          "bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Charge total",
+          "bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Approved hours",
+          "bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Balance hours",
+          "bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "301",
+          "bbox": [
+            375.591,
+            714.969,
+            392.221,
+            724.975
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            75.118,
+            573.509,
+            87.348,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            75.118,
+            540.91,
+            87.348,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            75.118,
+            508.312,
+            87.348,
+            519.31
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            75.118,
+            475.714,
+            87.348,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            573.509,
+            217.742,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            540.91,
+            217.742,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            475.714,
+            217.742,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "440",
+          "bbox": [
+            324.567,
+            573.509,
+            342.934,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "220",
+          "bbox": [
+            324.567,
+            540.91,
+            342.934,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            324.567,
+            508.312,
+            336.797,
+            519.31
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "660",
+          "bbox": [
+            324.567,
+            475.714,
+            342.934,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "24",
+          "bbox": [
+            75.118,
+            349.572,
+            87.348,
+            360.57
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Approved hours",
+          "header_bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "18",
+          "bbox": [
+            75.118,
+            319.808,
+            87.348,
+            330.806
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Approved hours",
+          "header_bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n15",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            239.528,
+            349.572,
+            251.758,
+            360.57
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Balance hours",
+          "header_bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n16",
+          "document_id": "lo-dune-1",
+          "page_index": 0,
+          "value": "06",
+          "bbox": [
+            239.528,
+            319.808,
+            251.758,
+            330.806
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Balance hours",
+          "header_bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "LiberationSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-dune-2",
+      "family": "lo-dune",
+      "pdf": "pdf/lo-dune-2.pdf",
+      "sha256": "44a693f7a36f6b918a21862ff7f52152d3be5a5c6cbd1718c08b5f965a372ab0",
+      "source": "source/lo-dune-2.odg",
+      "source_sha256": "28677bd9c34d12272c043b97a24c02eca22f74648cc17f6ad8fc8c7aa66e0215",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hours logged",
+          "bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Rate per hour",
+          "bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Charge total",
+          "bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Approved hours",
+          "bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Balance hours",
+          "bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "302",
+          "bbox": [
+            375.591,
+            714.969,
+            392.221,
+            724.975
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            75.118,
+            573.509,
+            87.348,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            75.118,
+            540.91,
+            87.348,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            75.118,
+            508.312,
+            87.348,
+            519.31
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            75.118,
+            475.714,
+            87.348,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            573.509,
+            217.742,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            540.91,
+            217.742,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            475.714,
+            217.742,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "440",
+          "bbox": [
+            324.567,
+            573.509,
+            342.934,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "220",
+          "bbox": [
+            324.567,
+            540.91,
+            342.934,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            324.567,
+            508.312,
+            336.797,
+            519.31
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "660",
+          "bbox": [
+            324.567,
+            475.714,
+            342.934,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "24",
+          "bbox": [
+            75.118,
+            349.572,
+            87.348,
+            360.57
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Approved hours",
+          "header_bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "18",
+          "bbox": [
+            75.118,
+            319.808,
+            87.348,
+            330.806
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Approved hours",
+          "header_bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n15",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            239.528,
+            349.572,
+            251.758,
+            360.57
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Balance hours",
+          "header_bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n16",
+          "document_id": "lo-dune-2",
+          "page_index": 0,
+          "value": "06",
+          "bbox": [
+            239.528,
+            319.808,
+            251.758,
+            330.806
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Balance hours",
+          "header_bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "LiberationSans"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "lo-dune-3",
+      "family": "lo-dune",
+      "pdf": "pdf/lo-dune-3.pdf",
+      "sha256": "4cb36bc092c6447db545c50288b1b7344fd72b3f21f7f18ec10db3a74bbde4a7",
+      "source": "source/lo-dune-3.odg",
+      "source_sha256": "e889fffcd5467fdd0e2a1f40c3f4094b6603adbcaf04d465791019cbd4e054eb",
+      "pages": [
+        {
+          "index": 0,
+          "width": 612,
+          "height": 792
+        }
+      ],
+      "headers": [
+        {
+          "id": "p0-t1-h1",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Hours logged",
+          "bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t1-h2",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Rate per hour",
+          "bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t1-h3",
+          "table_id": "p0-t1",
+          "page_index": 0,
+          "text": "Charge total",
+          "bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ]
+        },
+        {
+          "id": "p0-t2-h1",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Approved hours",
+          "bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ]
+        },
+        {
+          "id": "p0-t2-h2",
+          "table_id": "p0-t2",
+          "page_index": 0,
+          "text": "Balance hours",
+          "bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "n1",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "303",
+          "bbox": [
+            375.591,
+            714.969,
+            392.221,
+            724.975
+          ],
+          "label": "non-table",
+          "table_id": null,
+          "header_id": null,
+          "header_text": null,
+          "header_bbox": null,
+          "status": "supported"
+        },
+        {
+          "id": "n2",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "08",
+          "bbox": [
+            75.118,
+            573.509,
+            87.348,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n3",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "04",
+          "bbox": [
+            75.118,
+            540.91,
+            87.348,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n4",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            75.118,
+            508.312,
+            87.348,
+            519.31
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n5",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "12",
+          "bbox": [
+            75.118,
+            475.714,
+            87.348,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h1",
+          "header_text": "Hours logged",
+          "header_bbox": [
+            75.118,
+            606.107,
+            140.655,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n6",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            573.509,
+            217.742,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n7",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            540.91,
+            217.742,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n8",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "55",
+          "bbox": [
+            205.512,
+            475.714,
+            217.742,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h2",
+          "header_text": "Rate per hour",
+          "header_bbox": [
+            205.512,
+            606.107,
+            272.842,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n9",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "440",
+          "bbox": [
+            324.567,
+            573.509,
+            342.934,
+            584.507
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n10",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "220",
+          "bbox": [
+            324.567,
+            540.91,
+            342.934,
+            551.908
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n11",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            324.567,
+            508.312,
+            336.797,
+            519.31
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n12",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "660",
+          "bbox": [
+            324.567,
+            475.714,
+            342.934,
+            486.712
+          ],
+          "label": "table",
+          "table_id": "p0-t1",
+          "header_id": "p0-t1-h3",
+          "header_text": "Charge total",
+          "header_bbox": [
+            324.567,
+            606.107,
+            384.55,
+            617.105
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n13",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "24",
+          "bbox": [
+            75.118,
+            349.572,
+            87.348,
+            360.57
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Approved hours",
+          "header_bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n14",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "18",
+          "bbox": [
+            75.118,
+            319.808,
+            87.348,
+            330.806
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h1",
+          "header_text": "Approved hours",
+          "header_bbox": [
+            75.118,
+            379.336,
+            152.863,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n15",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "00",
+          "bbox": [
+            239.528,
+            349.572,
+            251.758,
+            360.57
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Balance hours",
+          "header_bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ],
+          "status": "supported"
+        },
+        {
+          "id": "n16",
+          "document_id": "lo-dune-3",
+          "page_index": 0,
+          "value": "06",
+          "bbox": [
+            239.528,
+            319.808,
+            251.758,
+            330.806
+          ],
+          "label": "table",
+          "table_id": "p0-t2",
+          "header_id": "p0-t2-h2",
+          "header_text": "Balance hours",
+          "header_bbox": [
+            239.528,
+            379.336,
+            309.948,
+            390.334
+          ],
+          "status": "supported"
+        }
+      ],
+      "embedded_fonts": [
+        "LiberationSans"
+      ],
+      "exceptions": []
+    }
+  ]
+}

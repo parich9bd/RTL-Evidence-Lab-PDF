@@ -1,0 +1,44 @@
+{
+  "train": {
+    "families": {
+      "lo-amber": {
+        "documents": 3,
+        "tokens": 39
+      },
+      "lo-brook": {
+        "documents": 3,
+        "tokens": 45
+      },
+      "lo-canvas": {
+        "documents": 3,
+        "tokens": 39
+      }
+    },
+    "documents": 9,
+    "tokens": 123
+  },
+  "validation": {
+    "families": {
+      "lo-dune": {
+        "documents": 3,
+        "tokens": 48
+      }
+    },
+    "documents": 3,
+    "tokens": 48
+  },
+  "heldout": {
+    "families": {
+      "lo-ember": {
+        "documents": 3,
+        "tokens": 36
+      },
+      "lo-fjord": {
+        "documents": 3,
+        "tokens": 36
+      }
+    },
+    "documents": 6,
+    "tokens": 72
+  }
+}
