@@ -9,7 +9,7 @@
 | Repository showcase | Synthetic EN/FA account, My Documents and resumed workspace screenshots and review walkthrough are available. |
 | Accounts | Local-only accounts implemented; hosted invite or verified-email registration, secure deployment configuration and independent security review remain outstanding. |
 | Private documents | Local-only storage API and UI implemented; consent, retention policy, crash recovery, backups and independent security review remain outstanding. |
-| Untrusted PDF isolation | Not implemented. PDF parsing currently runs in the API process; existing size and page limits do not provide CPU, memory, execution-time or network isolation. |
+| Untrusted PDF isolation | Blocked. PDF parsing runs in a bounded local subprocess, which is not a security sandbox. A Linux container adapter and actual isolation verification are still required; see [Phase 11.3a-2](phase113a2-pdf-sandbox.md). |
 | Hosted configuration | Not implemented: same-origin routing, secure defaults, TLS, secrets, resource limits, backups and restore test. |
 | Dependency audit | Not completed. In this environment npm audit could not resolve the npm registry, and `pip_audit` is not installed. Existing lockfiles do not establish that dependencies are free of current advisories. |
 | Verification | Local account and existing demo suites have run as described below. Hosted isolation, accessibility and production-configuration release checks remain outstanding. Historical v0.1 results are recorded in [the release checklist](phase093-release.md). |

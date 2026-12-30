@@ -100,13 +100,25 @@ def count(data):
 
 def main():
     try:
-        request = json.loads(sys.stdin.buffer.read(4097))
+        pipe_mode = sys.argv[1:] == ['--pipe']
+        if sys.argv[1:] and not pipe_mode:
+            raise ValueError('Invalid worker arguments')
+        if pipe_mode:
+            header = sys.stdin.buffer.readline(4097)
+            if len(header) > 4096 or not header.endswith(b'\n'):
+                raise ValueError('Invalid worker request')
+            request = json.loads(header)
+        else:
+            request = json.loads(sys.stdin.buffer.read(4097))
         if (not isinstance(request, dict) or set(request) != {'operation', 'page'}
                 or request['operation'] not in ('inspect', 'evidence', 'count')
                 or type(request['page']) is not int):
             raise ValueError('Invalid worker request')
-        with open('input.pdf', 'rb') as source:
-            data = source.read(10 * 1024 * 1024 + 1)
+        if pipe_mode:
+            data = sys.stdin.buffer.read(10 * 1024 * 1024 + 1)
+        else:
+            with open('input.pdf', 'rb') as source:
+                data = source.read(10 * 1024 * 1024 + 1)
         if len(data) > 10 * 1024 * 1024 or not data.startswith(b'%PDF-'):
             raise ValueError('Invalid PDF')
         result = (inspect(data) if request['operation'] == 'inspect' else
