@@ -13,7 +13,8 @@ from fastapi import APIRouter, Request
 from fastapi.responses import JSONResponse, Response
 
 from api import accounts
-from api.pdf_process import run_pdf, PDFError
+from api.pdf_backend import run_pdf
+from api.pdf_process import PDFError
 
 router = APIRouter(prefix='/api/documents')
 MAX_FILE = 10 * 1024 * 1024

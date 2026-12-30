@@ -1,5 +1,7 @@
 # Phase 11.4a-1: local PDF broker
 
+Historical phase notes below describe their respective results; see [Phase 11.4b](phase114b-api-broker.md) for the later experimental API integration.
+
 Experimental local operator tool only. Hosted mode remains disabled; the API and local demo do not use this broker. Do not use it to process private or untrusted documents as a production service. The same-user macOS tests do not establish an OS privilege boundary. Docker access is privileged.
 
 Create a short, private socket directory and run from the repository root with the pinned worker image already installed and verified as described in [the launcher notes](phase113a2-pdf-sandbox.md):

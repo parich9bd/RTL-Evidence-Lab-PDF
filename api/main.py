@@ -1,13 +1,14 @@
 """Loopback-only API for the local document workspace."""
 import os
 
-from api import accounts, documents
+from api import accounts, documents, pdf_backend
 
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 
-from api.pdf_process import run_pdf, PDFError
+from api.pdf_backend import run_pdf
+from api.pdf_process import PDFError
 
 MAX_FILE = 10 * 1024 * 1024
 MAX_PAGES = 30
@@ -32,6 +33,10 @@ app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET", 
 def startup():
     if os.environ.get('RTL_HOSTED_MODE', '').lower() not in ('', '0', 'false'):
         raise RuntimeError('Hosted mode is disabled pending security hardening')
+    try:
+        pdf_backend.configuration()
+    except PDFError as exc:
+        raise RuntimeError(str(exc)) from exc
     accounts.migrate()
 
 
