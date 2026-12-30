@@ -1,0 +1,28 @@
+# Phase 08.5: conservative fragment evidence
+
+This is an experimental, review-only design. It does not alter or rescore Phases 08.2–08.4, establish real-world accuracy, run a classifier or integrate a model. No real pilot page or frozen stress page was rerun. The examples and tests use new synthetic records and temporary PDFs.
+
+## Extractor contract
+
+`experiments.phase085.fragments.extract_fragments(glyphs, *, cells, geometry, source_hash, page_index)` consumes an ordered list of actual PDF glyph evidence. Each glyph has one exact Unicode code point, a top-left display `box`, `line_id`, `direction`, `order`, `join_next` and source `provenance` containing `word_index` and `char_index`. The caller must independently verify the SHA-256 source and page; the API validates its format but cannot authenticate the file. The caller supplies real physical **row-cell** bounds and line identities, not just column bands. Both must come from independently supported layout evidence and use the same coordinate system as the glyphs. Overlapping cell bounds make glyph ownership ambiguous. Incorrect caller-supplied cell, line, reading-direction or continuity evidence can still mislead this API; those inputs must themselves be shown for review.
+
+`join_next` is `supported`, `break` or `unknown`. A supported edge is a caller-provided, independently justified continuity observation; proximity alone is not proof that adjacent numbers belong together. A proposal can join adjacent input glyphs only when all of the following hold:
+
+- Both glyphs are uniquely contained in the same supplied physical row cell and have the same confirmed line identity.
+- The source order is confirmed left-to-right, both glyphs have valid provenance and non-overlapping monotonic rectangles, and the line has no strong RTL or unconfirmed-order glyph. Mixed or RTL lines are left unresolved rather than reordered.
+- Their vertical intersection is at least 80% of the smaller glyph height, their horizontal gap is between zero and 25% of that height, and the edge is explicitly supported. These conservative fixed gates are experimental, not tuned thresholds or evidence that two nearby numbers are one value.
+- The complete proposed sequence is decimal Unicode digits, optionally separated by `.`, `,`, `٫`, `٬`, `/` or ASCII `-` only between digits. No character, separator, zero or script is invented, removed, normalised or joined across a known break.
+
+Unknown continuity, excessive spacing, invalid geometry, overlapping cells, duplicate provenance, mixed or RTL ordering, incompatible lines and invalid numeric sequences yield explicit unresolved reasons. Orphan punctuation is retained in raw evidence. An invalid sequence is not repaired: individually valid digit glyphs can remain standalone review proposals. Each proposal includes its original glyphs, component boxes and provenance, source hash and page, physical cell and line identity, and `review_required` status. Even a geometrically plausible supported join is **not an automatic acceptance**. Raw input glyphs and unresolved records remain available. Missing or unsupported geometry is rejected or reported; it is never filled in.
+
+## Geometry and matching
+
+A proposal's `display_union` is the bounding union of its component glyph boxes in top-left page coordinates. `pdf_union` is that same evidence converted to unrotated bottom-left PDF coordinates using the unchanged Phase 08.2 transform and verified crop. It is not a glyph-ink outline and is not the authored token region, table cell, or header cell. Component boxes are retained individually so the viewer can expose gaps and overlaps.
+
+`match_broad_reference(text, region, references)` is a **separate diagnostic**, not a change to the frozen symmetric token-region matcher or a score. Candidate and reference rectangles must be in the same known coordinate system. It requires exact digit-normalised identity with all separators preserved, candidate-centre containment and at least 50% of the candidate evidence area inside a reference region. It returns an identity only if exactly one reference satisfies the rule; overlapping eligible references remain ambiguous. This asymmetric test is appropriate for inspecting a narrow glyph union against a broad independently authored containing region, but it does not prove that the transcription, cell or match is correct. The caller must bind comparisons to the same verified source hash and page; this pure helper does not establish that binding.
+
+## Review-first MVP recommendation
+
+Show the original page image alongside per-glyph overlays, the proposed union, unmodified Unicode text, source/page identity, physical row cell and the provenance and continuity evidence. Display competing and invalid boxes, boundary reasons, unsupported direction, orphan separators and unlinked fragments as review items. Require a person to accept, reject or correct the proposed grouping and association; record the original evidence and the decision separately. If row-cell boundaries, line direction or continuity cannot be independently established, leave the fragments unjoined. Do not silently auto-populate a final numeric value or treat physical header containment as a verified header transcription.
+
+No classifier is ready for production on this evidence: the prior studies are small synthetic or AI-reviewed exploratory samples, header-region definitions and fragmentation affect availability, and the revised rule has not been evaluated on independent documents with human-verified ground truth. The next MVP step is a manual evidence viewer on independently sourced documents, followed by a separately frozen, human-reviewed evaluation before any automation or model integration.
