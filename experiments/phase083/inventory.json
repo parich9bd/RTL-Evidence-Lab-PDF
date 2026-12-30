@@ -1,0 +1,3867 @@
+{
+  "status": "POST-HOC EXPLORATORY DIAGNOSIS, NOT MODEL EVALUATION",
+  "inputs_sha256": {
+    "experiments/phase082/predictions.json": "e583b86bf9593cc1e6b1393eabbad106c10e44bc95e0903480fbabf65284e185",
+    "experiments/phase082/report.json": "0f006068be8f069aa4d4dd3895c436969a22ce9158330cfab050d17242964dd9",
+    "experiments/phase082/freeze.json": "dd6e3469dc7574f73aef4244529d78f7f43d7023a7f70548613922e8de106bdd",
+    "docs/phase083-protocol.md": "ece10361672efda410b0913c0461bd9a05c05134d983e75c8034167eb6919ffc",
+    "experiments/phase083/diagnostics.py": "ea6d272de3e5a86bc9cd86e5086a9bd443ff5fe4ebb54c2cf0c3df35e642d84f",
+    "experiments/phase083/inventory.py": "9ba19e8fd2df82ab146b8f17e0dc3fd0cb1f04be9f7a106cce8c7c739b846660"
+  },
+  "pages": {
+    "persian_rezaeian_2012_p7": {
+      "inventory": [
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n003",
+          "annotation_index": 2,
+          "row_id": "r01",
+          "column_id": "row",
+          "text": "١",
+          "region": [
+            213.666672,
+            709.0,
+            221.333344,
+            722.666687
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "١",
+              "region": [
+                214.32,
+                706.548,
+                219.06719999999999,
+                717.588
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n004",
+          "annotation_index": 3,
+          "row_id": "r01",
+          "column_id": "count",
+          "text": "٤٤٩",
+          "region": [
+            361.333344,
+            709.0,
+            378.333344,
+            722.666687
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 2,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "٤٤٩",
+              "region": [
+                361.92,
+                706.548,
+                376.09440000000006,
+                717.588
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n005",
+          "annotation_index": 4,
+          "row_id": "r02",
+          "column_id": "row",
+          "text": "٢",
+          "region": [
+            213.666672,
+            690.0,
+            221.333344,
+            703.666626
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "٢",
+              "region": [
+                214.32,
+                687.588,
+                219.06719999999999,
+                698.6279999999999
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n006",
+          "annotation_index": 5,
+          "row_id": "r02",
+          "column_id": "count",
+          "text": "١٨٩",
+          "region": [
+            361.333344,
+            690.0,
+            378.333344,
+            703.666626
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 4,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٨٩",
+              "region": [
+                361.92,
+                687.588,
+                376.09440000000006,
+                698.6279999999999
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n007",
+          "annotation_index": 6,
+          "row_id": "r03",
+          "column_id": "row",
+          "text": "٣",
+          "region": [
+            213.666672,
+            671.0,
+            221.333344,
+            684.666626
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "٣",
+              "region": [
+                214.32,
+                668.628,
+                219.06719999999999,
+                679.668
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n008",
+          "annotation_index": 7,
+          "row_id": "r03",
+          "column_id": "count",
+          "text": "١٨٧",
+          "region": [
+            361.333344,
+            671.0,
+            378.333344,
+            684.666626
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 6,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٨٧",
+              "region": [
+                361.92,
+                668.628,
+                376.09440000000006,
+                679.668
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n009",
+          "annotation_index": 8,
+          "row_id": "r04",
+          "column_id": "row",
+          "text": "٤",
+          "region": [
+            213.666672,
+            652.0,
+            221.333344,
+            665.666626
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "٤",
+              "region": [
+                214.32,
+                649.788,
+                219.06719999999999,
+                660.828
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n010",
+          "annotation_index": 9,
+          "row_id": "r04",
+          "column_id": "count",
+          "text": "١٨٣",
+          "region": [
+            361.333344,
+            652.0,
+            378.333344,
+            665.666626
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 8,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٨٣",
+              "region": [
+                361.92,
+                649.788,
+                376.09440000000006,
+                660.828
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n011",
+          "annotation_index": 10,
+          "row_id": "r05",
+          "column_id": "row",
+          "text": "٥",
+          "region": [
+            213.666672,
+            633.0,
+            221.333344,
+            646.666626
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "٥",
+              "region": [
+                214.32,
+                630.828,
+                219.06719999999999,
+                641.8679999999999
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n012",
+          "annotation_index": 11,
+          "row_id": "r05",
+          "column_id": "count",
+          "text": "١٨٢",
+          "region": [
+            361.333344,
+            633.0,
+            378.333344,
+            646.666626
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 10,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٨٢",
+              "region": [
+                361.92,
+                630.828,
+                376.09440000000006,
+                641.8679999999999
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n013",
+          "annotation_index": 12,
+          "row_id": "r06",
+          "column_id": "row",
+          "text": "٦",
+          "region": [
+            213.666672,
+            614.333313,
+            221.333344,
+            627.666626
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "٦",
+              "region": [
+                214.32,
+                611.868,
+                219.06719999999999,
+                622.908
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n014",
+          "annotation_index": 13,
+          "row_id": "r06",
+          "column_id": "count",
+          "text": "١٨٢",
+          "region": [
+            361.333344,
+            614.333313,
+            378.333344,
+            627.666626
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 12,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٨٢",
+              "region": [
+                361.92,
+                611.868,
+                376.09440000000006,
+                622.908
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n015",
+          "annotation_index": 14,
+          "row_id": "r07",
+          "column_id": "row",
+          "text": "٧",
+          "region": [
+            213.666672,
+            595.333313,
+            221.333344,
+            609.0
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "٧",
+              "region": [
+                214.32,
+                593.028,
+                219.06719999999999,
+                604.068
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n016",
+          "annotation_index": 15,
+          "row_id": "r07",
+          "column_id": "count",
+          "text": "١٤٢",
+          "region": [
+            361.333344,
+            595.333313,
+            378.333344,
+            609.0
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 14,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٤٢",
+              "region": [
+                361.92,
+                593.028,
+                376.09440000000006,
+                604.068
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n017",
+          "annotation_index": 16,
+          "row_id": "r08",
+          "column_id": "row",
+          "text": "٨",
+          "region": [
+            213.666672,
+            576.333313,
+            221.333344,
+            590.0
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "٨",
+              "region": [
+                214.32,
+                574.068,
+                219.06719999999999,
+                585.108
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n018",
+          "annotation_index": 17,
+          "row_id": "r08",
+          "column_id": "count",
+          "text": "١٣٩",
+          "region": [
+            361.333344,
+            576.333313,
+            378.333344,
+            590.0
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 16,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٣٩",
+              "region": [
+                361.92,
+                574.068,
+                376.09440000000006,
+                585.108
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n019",
+          "annotation_index": 18,
+          "row_id": "r09",
+          "column_id": "row",
+          "text": "٩",
+          "region": [
+            213.666672,
+            557.333313,
+            221.333344,
+            571.0
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "٩",
+              "region": [
+                214.32,
+                555.108,
+                219.06719999999999,
+                566.1479999999999
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n020",
+          "annotation_index": 19,
+          "row_id": "r09",
+          "column_id": "count",
+          "text": "١١٣",
+          "region": [
+            361.333344,
+            557.333313,
+            378.333344,
+            571.0
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 18,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١١٣",
+              "region": [
+                361.92,
+                555.108,
+                376.09440000000006,
+                566.1479999999999
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n021",
+          "annotation_index": 20,
+          "row_id": "r10",
+          "column_id": "row",
+          "text": "١٠",
+          "region": [
+            211.333344,
+            538.333313,
+            223.0,
+            552.0
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 19,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٠",
+              "region": [
+                211.92,
+                536.148,
+                221.4672,
+                547.188
+              ]
+            }
+          ],
+          "header_region": [
+            198,
+            725.5,
+            234.5,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "ﻒﯾدر",
+              "region": [
+                206.1599999999997,
+                728.84976,
+                227.32943999999972,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "row"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "persian_rezaeian_2012_p7:n022",
+          "annotation_index": 21,
+          "row_id": "r10",
+          "column_id": "count",
+          "text": "١٠٤",
+          "region": [
+            361.333344,
+            538.333313,
+            378.333344,
+            552.0
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 20,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "١٠٤",
+              "region": [
+                361.92,
+                536.148,
+                376.09440000000006,
+                547.188
+              ]
+            }
+          ],
+          "header_region": [
+            341.5,
+            725.5,
+            397,
+            752.5
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "دﺎﻨﺘﺳا",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                368.51231999999976,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "دﺎﻨﺘﺳا داﺪﻌﺗ",
+              "region": [
+                348.47999999999973,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "داﺪﻌﺗ",
+              "region": [
+                371.15999999999974,
+                728.84976,
+                389.4974399999997,
+                739.8897599999999
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        }
+      ],
+      "raw_word_count": 437,
+      "experimental_token_count": 43,
+      "token_counts": {
+        "decimal_word_region_mismatch": 9,
+        "matched": 11
+      },
+      "candidate_counts": {
+        "not_observed": 9,
+        "small_candidate_in_correct_cell": 11
+      }
+    },
+    "english_cdc_nndss_2023_p1": {
+      "inventory": [
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n004",
+          "annotation_index": 3,
+          "row_id": "r03",
+          "column_id": "count",
+          "text": "150",
+          "region": [
+            458.25,
+            659.119,
+            470.76,
+            667.619
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 1,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "150",
+              "region": [
+                459.25,
+                660.1185,
+                469.7605,
+                666.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "Case",
+              "region": [
+                400.06,
+                699.4485000000001,
+                413.9895,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Case Count",
+              "region": [
+                400.06,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Count",
+              "region": [
+                415.7835,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n005",
+          "annotation_index": 4,
+          "row_id": "r03",
+          "column_id": "rate",
+          "text": "0.04",
+          "region": [
+            567.9,
+            659.119,
+            581.821,
+            667.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.04",
+              "region": [
+                568.9,
+                660.1185,
+                580.821,
+                666.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n006",
+          "annotation_index": 5,
+          "row_id": "r05",
+          "column_id": "count",
+          "text": "7",
+          "region": [
+            465.25,
+            633.119,
+            470.753,
+            641.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "7",
+              "region": [
+                466.25,
+                634.1185,
+                469.7535,
+                640.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n007",
+          "annotation_index": 6,
+          "row_id": "r05",
+          "column_id": "rate",
+          "text": "0.00",
+          "region": [
+            567.9,
+            633.119,
+            581.821,
+            641.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.00",
+              "region": [
+                568.9,
+                634.1185,
+                580.821,
+                640.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n008",
+          "annotation_index": 7,
+          "row_id": "r08",
+          "column_id": "count",
+          "text": "20",
+          "region": [
+            461.75,
+            594.119,
+            470.757,
+            602.619
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 3,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "20",
+              "region": [
+                462.75,
+                595.1185,
+                469.75699999999995,
+                601.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "Case",
+              "region": [
+                400.06,
+                699.4485000000001,
+                413.9895,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Case Count",
+              "region": [
+                400.06,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Count",
+              "region": [
+                415.7835,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n009",
+          "annotation_index": 8,
+          "row_id": "r08",
+          "column_id": "rate",
+          "text": "0.01",
+          "region": [
+            567.9,
+            594.119,
+            581.821,
+            602.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.01",
+              "region": [
+                568.9,
+                595.1185,
+                580.821,
+                601.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n010",
+          "annotation_index": 9,
+          "row_id": "r09",
+          "column_id": "count",
+          "text": "7",
+          "region": [
+            465.25,
+            581.119,
+            470.753,
+            589.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "7",
+              "region": [
+                466.25,
+                582.1185,
+                469.7535,
+                588.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n011",
+          "annotation_index": 10,
+          "row_id": "r09",
+          "column_id": "rate",
+          "text": "0.00",
+          "region": [
+            567.9,
+            581.119,
+            581.821,
+            589.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.00",
+              "region": [
+                568.9,
+                582.1185,
+                580.821,
+                588.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n012",
+          "annotation_index": 11,
+          "row_id": "r11",
+          "column_id": "count",
+          "text": "34",
+          "region": [
+            461.75,
+            555.119,
+            470.757,
+            563.619
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 5,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "34",
+              "region": [
+                462.75,
+                556.1185,
+                469.75699999999995,
+                562.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "Case",
+              "region": [
+                400.06,
+                699.4485000000001,
+                413.9895,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Case Count",
+              "region": [
+                400.06,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Count",
+              "region": [
+                415.7835,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n013",
+          "annotation_index": 12,
+          "row_id": "r11",
+          "column_id": "rate",
+          "text": "0.01",
+          "region": [
+            567.9,
+            555.119,
+            581.821,
+            563.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.01",
+              "region": [
+                568.9,
+                556.1185,
+                580.821,
+                562.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n014",
+          "annotation_index": 13,
+          "row_id": "r12",
+          "column_id": "count",
+          "text": "1",
+          "region": [
+            465.25,
+            542.119,
+            470.753,
+            550.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "1",
+              "region": [
+                466.25,
+                543.1185,
+                469.7535,
+                549.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n015",
+          "annotation_index": 14,
+          "row_id": "r12",
+          "column_id": "rate",
+          "text": "0.00",
+          "region": [
+            567.9,
+            542.119,
+            581.821,
+            550.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.00",
+              "region": [
+                568.9,
+                543.1185,
+                580.821,
+                549.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n016",
+          "annotation_index": 15,
+          "row_id": "r14",
+          "column_id": "count",
+          "text": "47",
+          "region": [
+            461.75,
+            516.119,
+            470.757,
+            524.619
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 7,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "47",
+              "region": [
+                462.75,
+                517.1185,
+                469.75699999999995,
+                523.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "Case",
+              "region": [
+                400.06,
+                699.4485000000001,
+                413.9895,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Case Count",
+              "region": [
+                400.06,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Count",
+              "region": [
+                415.7835,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n017",
+          "annotation_index": 16,
+          "row_id": "r14",
+          "column_id": "rate",
+          "text": "0.01",
+          "region": [
+            567.9,
+            516.119,
+            581.821,
+            524.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.01",
+              "region": [
+                568.9,
+                517.1185,
+                580.821,
+                523.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n018",
+          "annotation_index": 17,
+          "row_id": "r15",
+          "column_id": "count",
+          "text": "2",
+          "region": [
+            465.25,
+            503.118,
+            470.753,
+            511.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "2",
+              "region": [
+                466.25,
+                504.1185,
+                469.7535,
+                510.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n019",
+          "annotation_index": 18,
+          "row_id": "r15",
+          "column_id": "rate",
+          "text": "0.00",
+          "region": [
+            567.9,
+            503.118,
+            581.821,
+            511.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.00",
+              "region": [
+                568.9,
+                504.1185,
+                580.821,
+                510.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n020",
+          "annotation_index": 19,
+          "row_id": "r17",
+          "column_id": "count",
+          "text": "14",
+          "region": [
+            461.75,
+            477.118,
+            470.757,
+            485.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 9,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "14",
+              "region": [
+                462.75,
+                478.1185,
+                469.75699999999995,
+                484.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "Case",
+              "region": [
+                400.06,
+                699.4485000000001,
+                413.9895,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Case Count",
+              "region": [
+                400.06,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Count",
+              "region": [
+                415.7835,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n021",
+          "annotation_index": 20,
+          "row_id": "r17",
+          "column_id": "rate",
+          "text": "0.00",
+          "region": [
+            567.9,
+            477.118,
+            581.821,
+            485.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.00",
+              "region": [
+                568.9,
+                478.1185,
+                580.821,
+                484.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n022",
+          "annotation_index": 21,
+          "row_id": "r18",
+          "column_id": "count",
+          "text": "7",
+          "region": [
+            465.25,
+            464.118,
+            470.753,
+            472.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "7",
+              "region": [
+                466.25,
+                465.1185,
+                469.7535,
+                471.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n023",
+          "annotation_index": 22,
+          "row_id": "r18",
+          "column_id": "rate",
+          "text": "0.00",
+          "region": [
+            567.9,
+            464.118,
+            581.821,
+            472.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.00",
+              "region": [
+                568.9,
+                465.1185,
+                580.821,
+                471.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n024",
+          "annotation_index": 23,
+          "row_id": "r20",
+          "column_id": "count",
+          "text": "1,791",
+          "region": [
+            453.33,
+            438.118,
+            470.755,
+            446.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "1,791",
+              "region": [
+                454.33,
+                439.1185,
+                469.75449999999995,
+                445.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n025",
+          "annotation_index": 24,
+          "row_id": "r20",
+          "column_id": "rate",
+          "text": "0.53",
+          "region": [
+            567.9,
+            438.118,
+            581.821,
+            446.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.53",
+              "region": [
+                568.9,
+                439.1185,
+                580.821,
+                445.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n026",
+          "annotation_index": 25,
+          "row_id": "r21",
+          "column_id": "count",
+          "text": "839",
+          "region": [
+            458.25,
+            425.118,
+            470.76,
+            433.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 11,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "839",
+              "region": [
+                459.25,
+                426.1185,
+                469.7605,
+                432.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "Case",
+              "region": [
+                400.06,
+                699.4485000000001,
+                413.9895,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Case Count",
+              "region": [
+                400.06,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Count",
+              "region": [
+                415.7835,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n027",
+          "annotation_index": 26,
+          "row_id": "r21",
+          "column_id": "rate",
+          "text": "0.25",
+          "region": [
+            567.9,
+            425.118,
+            581.821,
+            433.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.25",
+              "region": [
+                568.9,
+                426.1185,
+                580.821,
+                432.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n028",
+          "annotation_index": 27,
+          "row_id": "r26",
+          "column_id": "count",
+          "text": "3,116",
+          "region": [
+            453.33,
+            360.118,
+            470.755,
+            368.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "3,116",
+              "region": [
+                454.33,
+                361.1185,
+                469.75449999999995,
+                367.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n029",
+          "annotation_index": 28,
+          "row_id": "r26",
+          "column_id": "rate",
+          "text": "1.08",
+          "region": [
+            567.9,
+            360.118,
+            581.821,
+            368.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "1.08",
+              "region": [
+                568.9,
+                361.1185,
+                580.821,
+                367.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n030",
+          "annotation_index": 29,
+          "row_id": "r27",
+          "column_id": "count",
+          "text": "470",
+          "region": [
+            458.25,
+            347.118,
+            470.76,
+            355.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 12,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "470",
+              "region": [
+                459.25,
+                348.1185,
+                469.7605,
+                354.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "Case",
+              "region": [
+                400.06,
+                699.4485000000001,
+                413.9895,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Case Count",
+              "region": [
+                400.06,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Count",
+              "region": [
+                415.7835,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n031",
+          "annotation_index": 30,
+          "row_id": "r27",
+          "column_id": "rate",
+          "text": "0.16",
+          "region": [
+            567.9,
+            347.118,
+            581.821,
+            355.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.16",
+              "region": [
+                568.9,
+                348.1185,
+                580.821,
+                354.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n032",
+          "annotation_index": 31,
+          "row_id": "r28",
+          "column_id": "count",
+          "text": "3,586",
+          "region": [
+            453.33,
+            334.118,
+            470.755,
+            342.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "3,586",
+              "region": [
+                454.33,
+                335.1185,
+                469.75449999999995,
+                341.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n033",
+          "annotation_index": 32,
+          "row_id": "r28",
+          "column_id": "rate",
+          "text": "1.24",
+          "region": [
+            567.9,
+            334.118,
+            581.821,
+            342.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "1.24",
+              "region": [
+                568.9,
+                335.1185,
+                580.821,
+                341.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n034",
+          "annotation_index": 33,
+          "row_id": "r30",
+          "column_id": "count",
+          "text": "17",
+          "region": [
+            461.75,
+            308.118,
+            470.757,
+            316.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 13,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "small_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "17",
+              "region": [
+                462.75,
+                309.1185,
+                469.75699999999995,
+                315.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": [
+            {
+              "text": "Case",
+              "region": [
+                400.06,
+                699.4485000000001,
+                413.9895,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Case Count",
+              "region": [
+                400.06,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            },
+            {
+              "text": "Count",
+              "region": [
+                415.7835,
+                699.4485000000001,
+                434.2045,
+                705.9485000000001
+              ],
+              "diagnostic_status": "matched",
+              "eligible_cells": [
+                [
+                  "t01",
+                  "count"
+                ]
+              ],
+              "symmetric_match_expected": false
+            }
+          ]
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n035",
+          "annotation_index": 34,
+          "row_id": "r30",
+          "column_id": "rate",
+          "text": "0.01",
+          "region": [
+            567.9,
+            308.118,
+            581.821,
+            316.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.01",
+              "region": [
+                568.9,
+                309.1185,
+                580.821,
+                315.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n036",
+          "annotation_index": 35,
+          "row_id": "r31",
+          "column_id": "count",
+          "text": "174",
+          "region": [
+            458.25,
+            295.118,
+            470.76,
+            303.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 14,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "no_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "174",
+              "region": [
+                459.25,
+                296.1185,
+                469.7605,
+                302.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n037",
+          "annotation_index": 36,
+          "row_id": "r31",
+          "column_id": "rate",
+          "text": "4.77",
+          "region": [
+            567.9,
+            295.118,
+            581.821,
+            303.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "4.77",
+              "region": [
+                568.9,
+                296.1185,
+                580.821,
+                302.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n038",
+          "annotation_index": 37,
+          "row_id": "r32",
+          "column_id": "count",
+          "text": "14",
+          "region": [
+            461.75,
+            282.118,
+            470.757,
+            290.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 15,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "no_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "14",
+              "region": [
+                462.75,
+                283.1185,
+                469.75699999999995,
+                289.6185
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n039",
+          "annotation_index": 38,
+          "row_id": "r32",
+          "column_id": "rate",
+          "text": "0.00",
+          "region": [
+            567.9,
+            282.118,
+            581.821,
+            290.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.00",
+              "region": [
+                568.9,
+                283.1185,
+                580.821,
+                289.6185
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n040",
+          "annotation_index": 39,
+          "row_id": "r33",
+          "column_id": "count",
+          "text": "205",
+          "region": [
+            458.25,
+            269.118,
+            470.76,
+            277.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 16,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "no_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "205",
+              "region": [
+                459.25,
+                270.11850000000004,
+                469.7605,
+                276.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n041",
+          "annotation_index": 40,
+          "row_id": "r33",
+          "column_id": "rate",
+          "text": "0.06",
+          "region": [
+            567.9,
+            269.118,
+            581.821,
+            277.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.06",
+              "region": [
+                568.9,
+                270.11850000000004,
+                580.821,
+                276.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n042",
+          "annotation_index": 41,
+          "row_id": "r34",
+          "column_id": "count",
+          "text": "145",
+          "region": [
+            458.25,
+            256.118,
+            470.76,
+            264.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 17,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "no_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "145",
+              "region": [
+                459.25,
+                257.11850000000004,
+                469.7605,
+                263.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n043",
+          "annotation_index": 42,
+          "row_id": "r34",
+          "column_id": "rate",
+          "text": "0.04",
+          "region": [
+            567.9,
+            256.118,
+            581.821,
+            264.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.04",
+              "region": [
+                568.9,
+                257.11850000000004,
+                580.821,
+                263.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n044",
+          "annotation_index": 43,
+          "row_id": "r35",
+          "column_id": "count",
+          "text": "81,547",
+          "region": [
+            449.83,
+            243.119,
+            470.758,
+            251.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "81,547",
+              "region": [
+                450.83,
+                244.11850000000004,
+                469.758,
+                250.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n045",
+          "annotation_index": 44,
+          "row_id": "r35",
+          "column_id": "rate",
+          "text": "24.35",
+          "region": [
+            564.39,
+            243.119,
+            581.814,
+            251.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "24.35",
+              "region": [
+                565.39,
+                244.11850000000004,
+                580.8145000000001,
+                250.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n046",
+          "annotation_index": 45,
+          "row_id": "r37",
+          "column_id": "count",
+          "text": "3,200",
+          "region": [
+            453.33,
+            217.119,
+            470.755,
+            225.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "3,200",
+              "region": [
+                454.33,
+                218.11850000000004,
+                469.75449999999995,
+                224.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n047",
+          "annotation_index": 46,
+          "row_id": "r37",
+          "column_id": "rate",
+          "text": "1.04",
+          "region": [
+            567.9,
+            217.119,
+            581.821,
+            225.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "1.04",
+              "region": [
+                568.9,
+                218.11850000000004,
+                580.821,
+                224.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n048",
+          "annotation_index": 47,
+          "row_id": "r38",
+          "column_id": "count",
+          "text": "4,366",
+          "region": [
+            453.33,
+            204.119,
+            470.755,
+            212.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "4,366",
+              "region": [
+                454.33,
+                205.11850000000004,
+                469.75449999999995,
+                211.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n049",
+          "annotation_index": 48,
+          "row_id": "r38",
+          "column_id": "rate",
+          "text": "1.30",
+          "region": [
+            567.9,
+            204.119,
+            581.821,
+            212.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "1.30",
+              "region": [
+                568.9,
+                205.11850000000004,
+                580.821,
+                211.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n050",
+          "annotation_index": 49,
+          "row_id": "r39",
+          "column_id": "count",
+          "text": "6,910",
+          "region": [
+            453.33,
+            191.119,
+            470.755,
+            199.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "6,910",
+              "region": [
+                454.33,
+                192.11850000000004,
+                469.75449999999995,
+                198.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n051",
+          "annotation_index": 50,
+          "row_id": "r39",
+          "column_id": "rate",
+          "text": "2.50",
+          "region": [
+            567.9,
+            191.119,
+            581.821,
+            199.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "2.50",
+              "region": [
+                568.9,
+                192.11850000000004,
+                580.821,
+                198.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n052",
+          "annotation_index": 51,
+          "row_id": "r40",
+          "column_id": "count",
+          "text": "4",
+          "region": [
+            465.25,
+            178.119,
+            470.753,
+            186.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "decimal_word_region_mismatch",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "4",
+              "region": [
+                466.25,
+                179.11850000000004,
+                469.7535,
+                185.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n053",
+          "annotation_index": 52,
+          "row_id": "r40",
+          "column_id": "rate",
+          "text": "0.00",
+          "region": [
+            567.9,
+            178.119,
+            581.821,
+            186.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.00",
+              "region": [
+                568.9,
+                179.11850000000004,
+                580.821,
+                185.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n054",
+          "annotation_index": 53,
+          "row_id": "r41",
+          "column_id": "count",
+          "text": "1,648,444",
+          "region": [
+            441.41,
+            165.119,
+            470.755,
+            173.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "1,648,444",
+              "region": [
+                442.41,
+                166.11850000000004,
+                469.7555,
+                172.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n055",
+          "annotation_index": 54,
+          "row_id": "r41",
+          "column_id": "rate",
+          "text": "492.20",
+          "region": [
+            560.89,
+            165.119,
+            581.818,
+            173.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "492.20",
+              "region": [
+                561.89,
+                166.11850000000004,
+                580.818,
+                172.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n056",
+          "annotation_index": 55,
+          "row_id": "r42",
+          "column_id": "count",
+          "text": "19",
+          "region": [
+            461.75,
+            152.119,
+            470.757,
+            160.619
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 19,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "no_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "19",
+              "region": [
+                462.75,
+                153.11850000000004,
+                469.75699999999995,
+                159.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n057",
+          "annotation_index": 56,
+          "row_id": "r42",
+          "column_id": "rate",
+          "text": "0.01",
+          "region": [
+            567.9,
+            152.119,
+            581.821,
+            160.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.01",
+              "region": [
+                568.9,
+                153.11850000000004,
+                580.821,
+                159.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n058",
+          "annotation_index": 57,
+          "row_id": "r44",
+          "column_id": "count",
+          "text": "20,685",
+          "region": [
+            449.83,
+            126.118,
+            470.758,
+            134.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "20,685",
+              "region": [
+                450.83,
+                127.11850000000004,
+                469.758,
+                133.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n059",
+          "annotation_index": 58,
+          "row_id": "r44",
+          "column_id": "rate",
+          "text": "14.65",
+          "region": [
+            564.39,
+            126.118,
+            581.814,
+            134.619
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "14.65",
+              "region": [
+                565.39,
+                127.11850000000004,
+                580.8145000000001,
+                133.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n060",
+          "annotation_index": 59,
+          "row_id": "r45",
+          "column_id": "count",
+          "text": "327",
+          "region": [
+            458.25,
+            113.118,
+            470.76,
+            121.618
+          ],
+          "legacy_annotation_status": "matched",
+          "legacy_prediction_index": 20,
+          "token_diagnosis": "matched",
+          "candidate_diagnosis": "no_candidate_in_correct_cell",
+          "matching_raw_words": [
+            {
+              "text": "327",
+              "region": [
+                459.25,
+                114.11850000000004,
+                469.7605,
+                120.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n061",
+          "annotation_index": 60,
+          "row_id": "r45",
+          "column_id": "rate",
+          "text": "0.23",
+          "region": [
+            567.9,
+            113.118,
+            581.821,
+            121.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "0.23",
+              "region": [
+                568.9,
+                114.11850000000004,
+                580.821,
+                120.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n062",
+          "annotation_index": 61,
+          "row_id": "r46",
+          "column_id": "count",
+          "text": "21,012",
+          "region": [
+            449.83,
+            100.118,
+            470.758,
+            108.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "21,012",
+              "region": [
+                450.83,
+                101.11850000000004,
+                469.758,
+                107.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n063",
+          "annotation_index": 62,
+          "row_id": "r46",
+          "column_id": "rate",
+          "text": "14.88",
+          "region": [
+            564.39,
+            100.118,
+            581.814,
+            108.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "14.88",
+              "region": [
+                565.39,
+                101.11850000000004,
+                580.8145000000001,
+                107.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n066",
+          "annotation_index": 65,
+          "row_id": "r48",
+          "column_id": "count",
+          "text": "4,896,251",
+          "region": [
+            441.41,
+            74.118,
+            470.755,
+            82.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "4,896,251",
+              "region": [
+                442.41,
+                75.11850000000004,
+                469.7555,
+                81.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            361.5,
+            696,
+            472.5,
+            708
+          ],
+          "correct_cell_candidates": []
+        },
+        {
+          "annotation_id": "english_cdc_nndss_2023_p1:n067",
+          "annotation_index": 66,
+          "row_id": "r48",
+          "column_id": "rate",
+          "text": "1706.69",
+          "region": [
+            557.39,
+            74.118,
+            581.822,
+            82.618
+          ],
+          "legacy_annotation_status": "unmatched",
+          "legacy_prediction_index": null,
+          "token_diagnosis": "separator_word_rejected_by_isdecimal",
+          "candidate_diagnosis": "not_observed",
+          "matching_raw_words": [
+            {
+              "text": "1706.69",
+              "region": [
+                558.39,
+                75.11850000000004,
+                580.8215,
+                81.61850000000004
+              ]
+            }
+          ],
+          "header_region": [
+            472.5,
+            696,
+            584,
+            708
+          ],
+          "correct_cell_candidates": []
+        }
+      ],
+      "raw_word_count": 194,
+      "experimental_token_count": 68,
+      "token_counts": {
+        "matched": 14,
+        "separator_word_rejected_by_isdecimal": 42,
+        "decimal_word_region_mismatch": 6
+      },
+      "candidate_counts": {
+        "small_candidate_in_correct_cell": 8,
+        "not_observed": 48,
+        "no_candidate_in_correct_cell": 6
+      }
+    }
+  }
+}

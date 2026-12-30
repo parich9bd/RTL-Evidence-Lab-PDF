@@ -1,0 +1,17 @@
+# Phase 08.3 experimental diagnostic protocol
+
+This protocol is fixed for the post-hoc diagnosis before examining additional extracted words. It is not a new Phase 08.2 score, a validated inference pipeline, or a fresh evaluation. The source pages and annotations were already seen; all counts on them are exploratory. Use only saved Phase 08.2 predictions and annotations, plus pdfplumber words from the two explicitly authorised pages. Do not run either model. Preserve all Phase 08.2 artefacts.
+
+## Experimental numeric-token extraction
+
+Scan each extracted word separately, left to right, for maximal runs of Unicode decimal digits with optional internal `.`, `,`, `٫`, `٬`, `/` or ASCII `-` between immediately adjacent decimal digits. Preserve every character, digit script and leading zero. Exclude surrounding punctuation; do not normalise, interpret, join across words or infer missing characters. Numbers inside text labels are returned as numeric fragments, not classified as quantitative values. Each result carries its exact source word and character offsets; its bounding rectangle is the **whole source word's box**, not an invented substring box. Separate words stay separate, including fragmented numbers. The extractor intentionally makes no claim that a separator is a decimal mark, grouping mark, date or minus sign. Any future matching of substrings needs independently derived character geometry.
+
+## Experimental header-cell diagnostic
+
+Validate positive finite rectangles. For each candidate text rectangle, find physical leaf-header cell rectangles whose inclusive bounds contain its centre and whose intersection covers at least 50% of the **candidate** rectangle. Return a match only when exactly one cell qualifies; otherwise return unmatched or ambiguous. Header text and models are not inputs. This is diagnostic containment, distinct from Phase 08.2's symmetric token/header region rule, which additionally requires 50% of the cell itself to be covered. Do not convert diagnostic matches into Phase 08.2 scores or claim improved accuracy. Cells and candidates must use the same verified page coordinate system.
+
+## Inventory
+
+Produce one record for each annotated table cell, retaining page, annotation ID, row, column, value and region. Determine Phase 08.2 token match status from saved scoring; for unmatched annotations inspect the raw word records by exact digit-normalised identity and positive area overlap. Report separator-containing matching words rejected by legacy `isdecimal()`, matching legacy decimal words with a token-region or uniqueness failure, embedded or fragmented/otherwise non-decimal raw text, and no matching raw word separately. Evidence is descriptive and can be inconclusive; do not infer missing OCR or reconstruct tokens. For matched observations, classify physical correct-header candidate availability using the fixed Phase 08.2 rule and the new containment diagnostic; identify narrow candidates rejected only by the symmetric cell-coverage requirement, missing/wrong-column candidates and ambiguous overlapping cells. Save supporting raw word and candidate regions, plus machine-readable input hashes and counts. Categories describe different stages and their denominators; they are not accuracy measures.
+
+Future evaluation must use previously unseen documents, a separately frozen dataset and protocol, independent annotation review and a precommitted comparison. Do not run the models, recalculate pilot metrics or alter labels here.
