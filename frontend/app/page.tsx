@@ -15,6 +15,10 @@ const copy = {
 
 export default function Home() {
   const [dragging, setDragging] = useState(false);
+  const [collapsed, setCollapsed] = useState(false);
+  const drawer = useRef<HTMLDialogElement>(null);
+  const uploadInput = useRef<HTMLInputElement>(null);
+  const requestedMode = useRef<'extraction' | 'evidence'>('extraction');
   const [mode, setMode] = useState<'extraction' | 'evidence'>('extraction');
   const [evidenceDirty, setEvidenceDirty] = useState(false);
   const [file, setFile] = useState<File | null>(null);
@@ -32,6 +36,11 @@ export default function Home() {
   const canvas = useRef<HTMLCanvasElement>(null);
   const sequence = useRef(0);
   const page = pages[current];
+  useEffect(() => {
+    const warn = (event: BeforeUnloadEvent) => { if (evidenceDirty || Object.keys(reviews).length) { event.preventDefault(); event.returnValue = ''; } };
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [evidenceDirty, reviews]);
   useEffect(() => { document.documentElement.lang = lang; document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr'; }, [lang]);
   useEffect(() => {
     if (!pdf || !page || !canvas.current) return;
@@ -93,24 +102,48 @@ export default function Home() {
       await open(new File([await response.blob()], 'evidence-demo.pdf', { type: 'application/pdf' }), 'evidence');
     } catch (e) { setError(e instanceof Error ? e.message : t.error); setState('error'); }
   }
-  const upload = <label className="button button-primary upload-control"><Icon name="upload" />{t.choose}<input className="sr-only" type="file" accept="application/pdf,.pdf" onChange={e => { const f = e.target.files?.[0]; if (f && canReplace()) void open(f); e.target.value = ''; }} /></label>;
+  function goHome(id: string) {
+    drawer.current?.close();
+    if (state !== 'empty') {
+      if (!canReplace()) return;
+      ++sequence.current; setState('empty'); setFile(null); setPdf(null); setPages([]); setReviews({}); setEvidenceDirty(false);
+    }
+    window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }), 0);
+  }
+  function goWorkspace(next: 'extraction' | 'evidence', resume = false) {
+    drawer.current?.close();
+    if (!pages.length) { requestedMode.current = next; uploadInput.current?.click(); return; }
+    setMode(next);
+    window.setTimeout(() => document.getElementById(resume ? 'session-actions' : 'workspace')?.scrollIntoView({ behavior: 'smooth' }), 0);
+  }
+  const repo = 'https://github.com/parich9bd/RTL-Evidence-Lab-PDF';
+  const docs = `${repo}/blob/feature/premium-evidence-ui`;
+  const external = (event: React.MouseEvent<HTMLAnchorElement>) => { if (!canReplace()) event.preventDefault(); };
+  const sidebar = <nav className="side-nav" aria-label={lang === 'fa' ? 'ناوبری اصلی' : 'Main navigation'}>
+    <div className="nav-group"><p>{lang === 'fa' ? 'فضای کاری' : 'WORKSPACE'}</p><button aria-current={pages.length > 0 && mode === 'evidence' ? 'page' : undefined} onClick={() => goWorkspace('evidence')}><Icon name="file"/><span>{lang === 'fa' ? 'بررسی شواهد PDF' : 'PDF Evidence Review'}</span></button><button aria-current={pages.length > 0 && mode === 'extraction' ? 'page' : undefined} onClick={() => goWorkspace('extraction')}><Icon name="eye"/><span>{lang === 'fa' ? 'استخراج' : 'Extraction'}</span></button><button onClick={() => goWorkspace('evidence', true)}><Icon name="restore"/><span>{lang === 'fa' ? 'ادامه نشست' : 'Resume Session'}</span></button></div>
+    <div className="nav-group"><p>{lang === 'fa' ? 'راهنما' : 'GUIDE'}</p><button onClick={() => goHome('how-it-works')}><Icon name="check"/><span>{lang === 'fa' ? 'روش کار' : 'How it works'}</span></button><button onClick={() => goHome('output-schema')}><Icon name="link"/><span>{lang === 'fa' ? 'ساختار خروجی' : 'Output Schema'}</span></button><button onClick={() => goHome('faq')}><Icon name="file"/><span>{lang === 'fa' ? 'پرسش‌های متداول' : 'FAQ'}</span></button></div>
+    <div className="nav-group"><p>{lang === 'fa' ? 'پروژه' : 'PROJECT'}</p><a onClick={external} href={`${docs}/docs/phase093-case-study.md`}><Icon name="file"/><span>{lang === 'fa' ? 'مطالعه موردی' : 'Case Study'}</span></a><a onClick={external} href={`${docs}/docs/phase093-release.md`}><Icon name="file"/><span>{lang === 'fa' ? 'گزارش انتشار' : 'Changelog'}</span></a><a onClick={external} href={`${repo}#limits-and-roadmap`}><Icon name="arrow"/><span>{lang === 'fa' ? 'نقشه راه' : 'Roadmap'}</span></a><a onClick={external} href={repo}><Icon name="link"/><span>GitHub</span></a></div>
+  </nav>;
+  const upload = <label className="button button-primary upload-control"><Icon name="upload" />{t.choose}<input ref={uploadInput} className="sr-only" type="file" accept="application/pdf,.pdf" onChange={e => { const f = e.target.files?.[0]; if (f && canReplace()) void open(f, requestedMode.current); requestedMode.current = 'extraction'; e.target.value = ''; }} /></label>;
   return <main className="min-h-screen" dir={lang === 'fa' ? 'rtl' : 'ltr'}>
-    <header className="topbar"><div className="topbar-inner"><div className="identity"><Mark /><div><strong className="identity-title">{t.title}</strong><p>{lang === 'fa' ? 'فضای بررسی اسناد' : 'DOCUMENT REVIEW WORKSPACE'}</p></div></div><div className="top-actions"><span className="local-indicator"><span />{lang === 'fa' ? 'محلی و خصوصی' : 'LOCAL & PRIVATE'}</span><button className="language-switch" onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} aria-label={lang === 'en' ? 'Switch to Persian' : 'Switch to English'}>{lang === 'en' ? 'فارسی' : 'English'}</button></div></div></header>
-    <div className="app-shell">
+    <header className="topbar"><div className="topbar-inner"><button className="drawer-toggle" aria-label={lang === 'fa' ? 'باز کردن فهرست' : 'Open navigation'} onClick={() => drawer.current?.showModal()}>☰</button><button className="identity" onClick={() => goHome('product')}><Mark /><strong className="identity-title">{t.title}</strong></button><nav className="header-nav" aria-label={lang === 'fa' ? 'پیوندهای سربرگ' : 'Header navigation'}><button onClick={() => goHome('product')}>{lang === 'fa' ? 'محصول' : 'Product'}</button><button onClick={() => goHome('how-it-works')}>{lang === 'fa' ? 'راهنما' : 'Guide'}</button><a href={repo} onClick={external}>GitHub</a></nav><div className="top-actions"><button className="language-switch" onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} aria-label={lang === 'en' ? 'Switch to Persian' : 'Switch to English'}>EN / FA</button><button className="button button-primary header-demo" onClick={() => void tryDemo()}>{lang === 'fa' ? 'آزمایش نمونه' : 'Try Demo'}</button></div></div></header>
+    <dialog ref={drawer} className="nav-drawer" aria-label={lang === 'fa' ? 'فهرست ناوبری' : 'Navigation menu'}><div className="drawer-heading"><strong>{t.title}</strong><button onClick={() => drawer.current?.close()} aria-label={lang === 'fa' ? 'بستن فهرست' : 'Close navigation'}><Icon name="close" /></button></div>{sidebar}</dialog>
+    <div className={`page-layout ${collapsed ? 'sidebar-collapsed' : ''}`}><aside className="desktop-sidebar"><button className="collapse-nav" onClick={() => setCollapsed(!collapsed)} aria-expanded={!collapsed} aria-label={collapsed ? (lang === 'fa' ? 'باز کردن ناوبری' : 'Expand navigation') : (lang === 'fa' ? 'جمع کردن ناوبری' : 'Collapse navigation')}>{collapsed ? '☰' : '‹'}</button>{!collapsed && sidebar}</aside>
+    <div className="app-shell" id="product">
       {state === 'empty' ? <>
         <section className={`welcome ${dragging ? 'is-dragging' : ''}`} onDragOver={e => { e.preventDefault(); setDragging(true); }} onDragLeave={e => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setDragging(false); }} onDrop={e => { e.preventDefault(); setDragging(false); const f = e.dataTransfer.files[0]; if (f && canReplace()) void open(f); }}>
           <div className="welcome-copy">
             <h1>{lang === 'fa' ? 'جدول‌های PDF را بررسی کنید و خروجی تأییدشده بگیرید.' : 'Review PDF tables. Export approved evidence.'}</h1>
             <p className="hero-description">{lang === 'fa' ? 'اعداد فایل‌های PDF دیجیتال فارسی و انگلیسی را بررسی کنید، به عنوان ستون اصلی پیوند دهید، اصلاح کنید و خروجی JSON بازبینی‌شده توسط انسان بگیرید.' : 'Inspect numbers in Persian and English digital PDFs, link them to their original column headers, correct them and export human-reviewed JSON.'}</p>
             <div className="drop-zone"><Icon name="upload" /><div><strong>{lang === 'fa' ? 'PDF را اینجا رها کنید' : 'Drop a PDF here'}</strong><p>{lang === 'fa' ? 'فقط PDF دیجیتال؛ بررسی و تأیید دستی لازم است.' : 'Digital PDFs only. Manual review and approval required.'}</p><div className="hero-actions">{upload}<button className="button button-secondary" onClick={() => void tryDemo()}><Icon name="file" />{lang === 'fa' ? 'آزمایش PDF نمونه' : 'Try sample PDF'}</button></div></div></div>
-            <p className="privacy-note">{lang === 'fa' ? 'پردازش به‌صورت محلی روی دستگاه شما انجام می‌شود.' : 'Processed locally on your device.'}</p>
+            <p className="privacy-note">{lang === 'fa' ? 'در این نسخه، PDF برای پردازش به API محلی ارسال می‌شود.' : 'In this setup, the PDF is sent to the local API for processing.'}</p>
           </div>
           <WorkflowAnimation fa={lang === 'fa'} />
         </section>
-        <ProductExplanation fa={lang === 'fa'} />
+        <ProductExplanation fa={lang === 'fa'} onDemo={() => void tryDemo()} onWorkspace={goWorkspace} onExternal={external} />
       </> : <div className="document-bar"><div className="document-name"><span className="document-icon"><Icon name="file" /></span><div><span className="micro-label">{lang === 'fa' ? 'سند محلی' : 'LOCAL DOCUMENT'}</span><strong dir="auto">{name || t.none}</strong></div></div><div className="document-controls"><span className="document-status" role="status" aria-live="polite">{state === 'loading' ? t.opening : state === 'ready' ? t.ready : ''}</span>{upload}</div></div>}
       {state === 'empty' && <span className="sr-only" role="status" aria-live="polite" />}
-      {pages.length > 0 && <div className="mode-bar"><div><span className="micro-label">{lang === 'fa' ? 'فضای کاری' : 'WORKSPACE'}</span><p>{lang === 'fa' ? 'حالت بررسی را انتخاب کنید' : 'Choose how to inspect'}</p></div><div className="mode-tabs"><button className="mode-tab" aria-pressed={mode === 'extraction'} onClick={() => setMode('extraction')}>{lang === 'fa' ? 'استخراج' : 'Extraction mode'}</button><button className="mode-tab" aria-pressed={mode === 'evidence'} onClick={() => setMode('evidence')}>{lang === 'fa' ? 'بررسی شواهد آزمایشی' : 'Experimental evidence review'}</button></div></div>}
+      {pages.length > 0 && <div className="mode-bar" id="workspace"><div><span className="micro-label">{lang === 'fa' ? 'فضای کاری' : 'WORKSPACE'}</span><p>{lang === 'fa' ? 'حالت بررسی را انتخاب کنید' : 'Choose how to inspect'}</p></div><div className="mode-tabs"><button className="mode-tab" aria-pressed={mode === 'extraction'} onClick={() => setMode('extraction')}>{lang === 'fa' ? 'استخراج' : 'Extraction mode'}</button><button className="mode-tab" aria-pressed={mode === 'evidence'} onClick={() => setMode('evidence')}>{lang === 'fa' ? 'بررسی شواهد آزمایشی' : 'Experimental evidence review'}</button></div></div>}
       {file && pdf && <div hidden={mode !== 'evidence'}><EvidenceWorkspace key={documentId} documentId={documentId} isActive={mode === 'evidence'} onDirty={setEvidenceDirty} file={file} pdf={pdf} pages={pages} current={current} move={move} lang={lang} /></div>}
       <div hidden={mode !== 'extraction' || state === 'empty'} className="extraction-workspace">
       {state === 'error' && <div role="alert" className="mb-5 rounded-lg border border-red-300 bg-red-50 p-4 text-red-800">{t.error}: {error}</div>}
@@ -121,6 +154,6 @@ export default function Home() {
         <section className="rounded-xl border border-slate-200 bg-white" aria-label={t.results}><div className="flex items-center justify-between p-5 pb-2"><h2 className="font-bold">{t.results}</h2><span className="rounded-full bg-teal-50 px-3 py-1 text-sm font-bold text-teal-800">{page?.cells.length || 0}</span></div><p className="px-5 pb-4 text-sm text-slate-500">{t.hint}</p><div className="max-h-[720px] overflow-auto px-3 pb-4">{!page ? <p className="px-2 text-sm text-slate-500">{t.empty}</p> : !page.cells.length ? <p className="px-2 text-sm text-slate-500">{t.noValues}</p> : page.cells.map((cell, i) => <button key={i} aria-pressed={selected === i} onClick={() => setSelected(i)} className={`mb-2 flex w-full items-center justify-between gap-3 rounded-lg border p-3 text-start ${selected === i ? 'border-teal-700 bg-teal-50' : 'border-slate-200 hover:bg-slate-50'}`}><span className="min-w-0"><span className="block text-sm text-slate-500" dir="auto">{cell.header || t.unassigned}</span><span className="block break-all font-bold" dir="auto">{cell.value}</span></span><span className="shrink-0 rounded-full bg-amber-50 px-2 py-1 text-xs text-amber-900">{t[cell.status]}</span></button>)}</div>{selectedCell && selectedReview && <div className="border-t border-slate-200 p-5" aria-label={t.reviewPanel} role="region"><h3 className="mb-3 font-bold">{t.reviewPanel}</h3><dl className="mb-3 text-sm"><dt className="text-slate-500">{t.originalHeader}</dt><dd dir="auto" className="mb-2 break-all">{selectedCell.header ?? t.unassigned}</dd><dt className="text-slate-500">{t.originalValue}</dt><dd dir="auto" className="break-all">{selectedCell.value}</dd></dl><label className="mb-3 block text-sm">{t.proposedHeader}<input dir="auto" className="mt-1 block w-full rounded border border-slate-400 p-2" value={selectedReview.proposedHeader} onChange={e => updateReview({ proposedHeader: e.target.value, decision: 'unreviewed' })} /></label><label className="mb-3 block text-sm">{t.proposedValue}<input dir="auto" className="mt-1 block w-full rounded border border-slate-400 p-2" value={selectedReview.proposedValue} onChange={e => updateReview({ proposedValue: e.target.value, decision: 'unreviewed' })} /></label><p className="mb-2 text-sm">{t.decision}: <strong>{t[selectedReview.decision]}</strong></p><div className="flex flex-wrap gap-2">{([['approved', t.approve], ['rejected', t.reject], ['unreviewed', t.reset]] as [Decision, string][]).map(([decision, label]) => <button key={decision} aria-pressed={selectedReview.decision === decision} className="rounded border border-teal-700 px-3 py-2 text-sm aria-pressed:bg-teal-100" onClick={() => updateReview({ decision })}>{label}</button>)}</div></div>}</section>
       </div>
       </div>
-    </div>
+    </div></div>
   </main>;
 }

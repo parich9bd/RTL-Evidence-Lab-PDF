@@ -35,6 +35,12 @@ Choose [the synthetic demo PDF](fixtures/phase093/demo.pdf), switch to **Experim
 
 [Persian RTL screenshot](docs/phase093-demo-fa.png) · [Release checklist](docs/phase093-release.md) · [Case study](docs/phase093-case-study.md) · [Session format](docs/phase092-review-sessions.md)
 
+### Interface and deployment status
+
+Phase 10.4 adds a sticky charcoal header, collapsible desktop navigation and an accessible mobile drawer, bilingual English/Persian layout, an FAQ and a resource footer. The red document mark and the Phase 10.3 workflow animation remain. The demo button opens the bundled synthetic PDF; sessions require the same PDF and imported approvals must be reviewed again.
+
+The current browser sends PDF bytes to a loopback API for processing. This is a local demonstration, not a browser-only or production-hosted service. A future hosted version would send documents to its server. See the [outstanding deployment hardening work](docs/phase104-deployment-hardening.md); no deployment has been performed in this phase.
+
 ### Architecture and scope
 
 ```mermaid
