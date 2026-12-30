@@ -1,0 +1,2568 @@
+[
+  {
+    "id": "stress01",
+    "width": 600,
+    "height": 800,
+    "renderer": "ReportLab",
+    "language": "Persian",
+    "header_cells": {
+      "value": [
+        240,
+        635,
+        390,
+        660
+      ],
+      "rate": [
+        400,
+        635,
+        560,
+        660
+      ]
+    },
+    "spans": [
+      {
+        "id": "s01-n1",
+        "classification": "table_cell",
+        "text": "۰۰۷",
+        "x": 275,
+        "baseline": 600,
+        "row_id": "r1",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "۰",
+            "region": [
+              275,
+              596,
+              280.0625,
+              614
+            ]
+          },
+          {
+            "text": "۰",
+            "region": [
+              280.0625,
+              596,
+              285.125,
+              614
+            ]
+          },
+          {
+            "text": "۷",
+            "region": [
+              285.125,
+              596,
+              292.1914,
+              614
+            ]
+          }
+        ],
+        "region": [
+          275,
+          596,
+          292.1914,
+          614
+        ]
+      },
+      {
+        "id": "s01-n2",
+        "classification": "table_cell",
+        "text": "۱۲٫۵",
+        "x": 445,
+        "baseline": 600,
+        "row_id": "r1",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "۱",
+            "region": [
+              445,
+              596,
+              448.4629,
+              614
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              448.4629,
+              596,
+              454.7441,
+              614
+            ]
+          },
+          {
+            "text": "٫",
+            "region": [
+              454.7441,
+              596,
+              459.8125,
+              614
+            ]
+          },
+          {
+            "text": "۵",
+            "region": [
+              459.8125,
+              596,
+              466.8906,
+              614
+            ]
+          }
+        ],
+        "region": [
+          445,
+          596,
+          466.8906,
+          614
+        ]
+      },
+      {
+        "id": "s01-n3",
+        "classification": "table_cell",
+        "text": "١٬٢٣٤",
+        "x": 275,
+        "baseline": 560,
+        "row_id": "r2",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "١",
+            "region": [
+              275,
+              556,
+              278.4629,
+              574
+            ]
+          },
+          {
+            "text": "٬",
+            "region": [
+              278.4629,
+              556,
+              281.5859,
+              574
+            ]
+          },
+          {
+            "text": "٢",
+            "region": [
+              281.5859,
+              556,
+              287.8672,
+              574
+            ]
+          },
+          {
+            "text": "٣",
+            "region": [
+              287.8672,
+              556,
+              295.7715,
+              574
+            ]
+          },
+          {
+            "text": "٤",
+            "region": [
+              295.7715,
+              556,
+              301.332,
+              574
+            ]
+          }
+        ],
+        "region": [
+          275,
+          556,
+          301.332,
+          574
+        ]
+      },
+      {
+        "id": "s01-n4",
+        "classification": "table_cell",
+        "text": "۰/۴",
+        "x": 445,
+        "baseline": 560,
+        "row_id": "r2",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "۰",
+            "region": [
+              445,
+              556,
+              450.0625,
+              574
+            ]
+          },
+          {
+            "text": "/",
+            "region": [
+              450.0625,
+              556,
+              455.0078,
+              574
+            ]
+          },
+          {
+            "text": "۴",
+            "region": [
+              455.0078,
+              556,
+              461.8633,
+              574
+            ]
+          }
+        ],
+        "region": [
+          445,
+          556,
+          461.8633,
+          574
+        ]
+      },
+      {
+        "id": "s01-n5",
+        "classification": "non_table",
+        "text": "۲۰۲۶",
+        "x": 45,
+        "baseline": 735,
+        "row_id": null,
+        "column_id": null,
+        "characters": [
+          {
+            "text": "۲",
+            "region": [
+              45,
+              731,
+              51.2812,
+              749
+            ]
+          },
+          {
+            "text": "۰",
+            "region": [
+              51.2812,
+              731,
+              56.3438,
+              749
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              56.3438,
+              731,
+              62.625,
+              749
+            ]
+          },
+          {
+            "text": "۶",
+            "region": [
+              62.625,
+              731,
+              68.4668,
+              749
+            ]
+          }
+        ],
+        "region": [
+          45,
+          731,
+          68.4668,
+          749
+        ]
+      },
+      {
+        "id": "s01-n6",
+        "classification": "label_fragment",
+        "text": "۱۹",
+        "x": 96,
+        "baseline": 600,
+        "row_id": "r1",
+        "column_id": null,
+        "characters": [
+          {
+            "text": "۱",
+            "region": [
+              96,
+              596,
+              99.4629,
+              614
+            ]
+          },
+          {
+            "text": "۹",
+            "region": [
+              99.4629,
+              596,
+              105.2461,
+              614
+            ]
+          }
+        ],
+        "region": [
+          96,
+          596,
+          105.2461,
+          614
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stress02",
+    "width": 600,
+    "height": 800,
+    "renderer": "ReportLab",
+    "language": "English",
+    "header_cells": {
+      "value": [
+        253,
+        606,
+        403,
+        631
+      ],
+      "rate": [
+        413,
+        606,
+        573,
+        631
+      ]
+    },
+    "spans": [
+      {
+        "id": "s02-n1",
+        "classification": "table_cell",
+        "text": "007",
+        "x": 288,
+        "baseline": 571,
+        "row_id": "r1",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "0",
+            "region": [
+              288,
+              567,
+              294.7441,
+              585
+            ]
+          },
+          {
+            "text": "0",
+            "region": [
+              294.7441,
+              567,
+              301.4883,
+              585
+            ]
+          },
+          {
+            "text": "7",
+            "region": [
+              301.4883,
+              567,
+              308.2324,
+              585
+            ]
+          }
+        ],
+        "region": [
+          288,
+          567,
+          308.2324,
+          585
+        ]
+      },
+      {
+        "id": "s02-n2",
+        "classification": "table_cell",
+        "text": "12.5",
+        "x": 458,
+        "baseline": 571,
+        "row_id": "r1",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              458,
+              567,
+              464.7441,
+              585
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              464.7441,
+              567,
+              471.4883,
+              585
+            ]
+          },
+          {
+            "text": ".",
+            "region": [
+              471.4883,
+              567,
+              474.7461,
+              585
+            ]
+          },
+          {
+            "text": "5",
+            "region": [
+              474.7461,
+              567,
+              481.4902,
+              585
+            ]
+          }
+        ],
+        "region": [
+          458,
+          567,
+          481.4902,
+          585
+        ]
+      },
+      {
+        "id": "s02-n3",
+        "classification": "table_cell",
+        "text": "1,234",
+        "x": 288,
+        "baseline": 531,
+        "row_id": "r2",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              288,
+              527,
+              294.7441,
+              545
+            ]
+          },
+          {
+            "text": ",",
+            "region": [
+              294.7441,
+              527,
+              297.1055,
+              545
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              297.1055,
+              527,
+              303.8496,
+              545
+            ]
+          },
+          {
+            "text": "3",
+            "region": [
+              303.8496,
+              527,
+              310.5938,
+              545
+            ]
+          },
+          {
+            "text": "4",
+            "region": [
+              310.5938,
+              527,
+              317.3379,
+              545
+            ]
+          }
+        ],
+        "region": [
+          288,
+          527,
+          317.3379,
+          545
+        ]
+      },
+      {
+        "id": "s02-n4",
+        "classification": "table_cell",
+        "text": "09/4",
+        "x": 458,
+        "baseline": 531,
+        "row_id": "r2",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "0",
+            "region": [
+              458,
+              527,
+              464.7441,
+              545
+            ]
+          },
+          {
+            "text": "9",
+            "region": [
+              464.7441,
+              527,
+              471.4883,
+              545
+            ]
+          },
+          {
+            "text": "/",
+            "region": [
+              471.4883,
+              527,
+              476.4336,
+              545
+            ]
+          },
+          {
+            "text": "4",
+            "region": [
+              476.4336,
+              527,
+              483.1777,
+              545
+            ]
+          }
+        ],
+        "region": [
+          458,
+          527,
+          483.1777,
+          545
+        ]
+      },
+      {
+        "id": "s02-n5",
+        "classification": "non_table",
+        "text": "2026",
+        "x": 58,
+        "baseline": 735,
+        "row_id": null,
+        "column_id": null,
+        "characters": [
+          {
+            "text": "2",
+            "region": [
+              58,
+              731,
+              64.7441,
+              749
+            ]
+          },
+          {
+            "text": "0",
+            "region": [
+              64.7441,
+              731,
+              71.4883,
+              749
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              71.4883,
+              731,
+              78.2324,
+              749
+            ]
+          },
+          {
+            "text": "6",
+            "region": [
+              78.2324,
+              731,
+              84.9766,
+              749
+            ]
+          }
+        ],
+        "region": [
+          58,
+          731,
+          84.9766,
+          749
+        ]
+      },
+      {
+        "id": "s02-n6",
+        "classification": "label_fragment",
+        "text": "19",
+        "x": 109,
+        "baseline": 571,
+        "row_id": "r1",
+        "column_id": null,
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              109,
+              567,
+              115.7441,
+              585
+            ]
+          },
+          {
+            "text": "9",
+            "region": [
+              115.7441,
+              567,
+              122.4883,
+              585
+            ]
+          }
+        ],
+        "region": [
+          109,
+          567,
+          122.4883,
+          585
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stress03",
+    "width": 600,
+    "height": 800,
+    "renderer": "ReportLab",
+    "language": "Persian",
+    "header_cells": {
+      "value": [
+        266,
+        577,
+        416,
+        602
+      ],
+      "rate": [
+        426,
+        577,
+        586,
+        602
+      ]
+    },
+    "spans": [
+      {
+        "id": "s03-n1",
+        "classification": "table_cell",
+        "text": "۰۰۷",
+        "x": 301,
+        "baseline": 542,
+        "row_id": "r1",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "۰",
+            "region": [
+              301,
+              538,
+              306.0625,
+              556
+            ]
+          },
+          {
+            "text": "۰",
+            "region": [
+              306.0625,
+              538,
+              311.125,
+              556
+            ]
+          },
+          {
+            "text": "۷",
+            "region": [
+              311.125,
+              538,
+              318.1914,
+              556
+            ]
+          }
+        ],
+        "region": [
+          301,
+          538,
+          318.1914,
+          556
+        ]
+      },
+      {
+        "id": "s03-n2",
+        "classification": "table_cell",
+        "text": "۱۲٫۵",
+        "x": 471,
+        "baseline": 542,
+        "row_id": "r1",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "۱",
+            "region": [
+              471,
+              538,
+              474.4629,
+              556
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              474.4629,
+              538,
+              480.7441,
+              556
+            ]
+          },
+          {
+            "text": "٫",
+            "region": [
+              480.7441,
+              538,
+              485.8125,
+              556
+            ]
+          },
+          {
+            "text": "۵",
+            "region": [
+              485.8125,
+              538,
+              492.8906,
+              556
+            ]
+          }
+        ],
+        "region": [
+          471,
+          538,
+          492.8906,
+          556
+        ]
+      },
+      {
+        "id": "s03-n3",
+        "classification": "table_cell",
+        "text": "١٬٢٣٤",
+        "x": 301,
+        "baseline": 502,
+        "row_id": "r2",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "١",
+            "region": [
+              301,
+              498,
+              304.4629,
+              516
+            ]
+          },
+          {
+            "text": "٬",
+            "region": [
+              304.4629,
+              498,
+              307.5859,
+              516
+            ]
+          },
+          {
+            "text": "٢",
+            "region": [
+              307.5859,
+              498,
+              313.8672,
+              516
+            ]
+          },
+          {
+            "text": "٣",
+            "region": [
+              313.8672,
+              498,
+              321.7715,
+              516
+            ]
+          },
+          {
+            "text": "٤",
+            "region": [
+              321.7715,
+              498,
+              327.332,
+              516
+            ]
+          }
+        ],
+        "region": [
+          301,
+          498,
+          327.332,
+          516
+        ]
+      },
+      {
+        "id": "s03-n4",
+        "classification": "table_cell",
+        "text": "۰/۴",
+        "x": 471,
+        "baseline": 502,
+        "row_id": "r2",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "۰",
+            "region": [
+              471,
+              498,
+              476.0625,
+              516
+            ]
+          },
+          {
+            "text": "/",
+            "region": [
+              476.0625,
+              498,
+              481.0078,
+              516
+            ]
+          },
+          {
+            "text": "۴",
+            "region": [
+              481.0078,
+              498,
+              487.8633,
+              516
+            ]
+          }
+        ],
+        "region": [
+          471,
+          498,
+          487.8633,
+          516
+        ]
+      },
+      {
+        "id": "s03-n5",
+        "classification": "non_table",
+        "text": "۲۰۲۶",
+        "x": 71,
+        "baseline": 735,
+        "row_id": null,
+        "column_id": null,
+        "characters": [
+          {
+            "text": "۲",
+            "region": [
+              71,
+              731,
+              77.2812,
+              749
+            ]
+          },
+          {
+            "text": "۰",
+            "region": [
+              77.2812,
+              731,
+              82.3438,
+              749
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              82.3438,
+              731,
+              88.625,
+              749
+            ]
+          },
+          {
+            "text": "۶",
+            "region": [
+              88.625,
+              731,
+              94.4668,
+              749
+            ]
+          }
+        ],
+        "region": [
+          71,
+          731,
+          94.4668,
+          749
+        ]
+      },
+      {
+        "id": "s03-n6",
+        "classification": "label_fragment",
+        "text": "۱۹",
+        "x": 122,
+        "baseline": 542,
+        "row_id": "r1",
+        "column_id": null,
+        "characters": [
+          {
+            "text": "۱",
+            "region": [
+              122,
+              538,
+              125.4629,
+              556
+            ]
+          },
+          {
+            "text": "۹",
+            "region": [
+              125.4629,
+              538,
+              131.2461,
+              556
+            ]
+          }
+        ],
+        "region": [
+          122,
+          538,
+          131.2461,
+          556
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stress04",
+    "width": 600,
+    "height": 800,
+    "renderer": "ReportLab",
+    "language": "English",
+    "header_cells": {
+      "value": [
+        240,
+        548,
+        390,
+        573
+      ],
+      "rate": [
+        400,
+        548,
+        560,
+        573
+      ]
+    },
+    "spans": [
+      {
+        "id": "s04-n1",
+        "classification": "table_cell",
+        "text": "007",
+        "x": 275,
+        "baseline": 513,
+        "row_id": "r1",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "0",
+            "region": [
+              275,
+              509,
+              281.7441,
+              527
+            ]
+          },
+          {
+            "text": "0",
+            "region": [
+              281.7441,
+              509,
+              288.4883,
+              527
+            ]
+          },
+          {
+            "text": "7",
+            "region": [
+              288.4883,
+              509,
+              295.2324,
+              527
+            ]
+          }
+        ],
+        "region": [
+          275,
+          509,
+          295.2324,
+          527
+        ]
+      },
+      {
+        "id": "s04-n2",
+        "classification": "table_cell",
+        "text": "12.5",
+        "x": 445,
+        "baseline": 513,
+        "row_id": "r1",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              445,
+              509,
+              451.7441,
+              527
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              451.7441,
+              509,
+              458.4883,
+              527
+            ]
+          },
+          {
+            "text": ".",
+            "region": [
+              458.4883,
+              509,
+              461.7461,
+              527
+            ]
+          },
+          {
+            "text": "5",
+            "region": [
+              461.7461,
+              509,
+              468.4902,
+              527
+            ]
+          }
+        ],
+        "region": [
+          445,
+          509,
+          468.4902,
+          527
+        ]
+      },
+      {
+        "id": "s04-n3",
+        "classification": "table_cell",
+        "text": "1,234",
+        "x": 275,
+        "baseline": 473,
+        "row_id": "r2",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              275,
+              469,
+              281.7441,
+              487
+            ]
+          },
+          {
+            "text": ",",
+            "region": [
+              281.7441,
+              469,
+              284.1055,
+              487
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              284.1055,
+              469,
+              290.8496,
+              487
+            ]
+          },
+          {
+            "text": "3",
+            "region": [
+              290.8496,
+              469,
+              297.5938,
+              487
+            ]
+          },
+          {
+            "text": "4",
+            "region": [
+              297.5938,
+              469,
+              304.3379,
+              487
+            ]
+          }
+        ],
+        "region": [
+          275,
+          469,
+          304.3379,
+          487
+        ]
+      },
+      {
+        "id": "s04-n4",
+        "classification": "table_cell",
+        "text": "09/4",
+        "x": 445,
+        "baseline": 473,
+        "row_id": "r2",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "0",
+            "region": [
+              445,
+              469,
+              451.7441,
+              487
+            ]
+          },
+          {
+            "text": "9",
+            "region": [
+              451.7441,
+              469,
+              458.4883,
+              487
+            ]
+          },
+          {
+            "text": "/",
+            "region": [
+              458.4883,
+              469,
+              463.4336,
+              487
+            ]
+          },
+          {
+            "text": "4",
+            "region": [
+              463.4336,
+              469,
+              470.1777,
+              487
+            ]
+          }
+        ],
+        "region": [
+          445,
+          469,
+          470.1777,
+          487
+        ]
+      },
+      {
+        "id": "s04-n5",
+        "classification": "non_table",
+        "text": "2026",
+        "x": 45,
+        "baseline": 735,
+        "row_id": null,
+        "column_id": null,
+        "characters": [
+          {
+            "text": "2",
+            "region": [
+              45,
+              731,
+              51.7441,
+              749
+            ]
+          },
+          {
+            "text": "0",
+            "region": [
+              51.7441,
+              731,
+              58.4883,
+              749
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              58.4883,
+              731,
+              65.2324,
+              749
+            ]
+          },
+          {
+            "text": "6",
+            "region": [
+              65.2324,
+              731,
+              71.9766,
+              749
+            ]
+          }
+        ],
+        "region": [
+          45,
+          731,
+          71.9766,
+          749
+        ]
+      },
+      {
+        "id": "s04-n6",
+        "classification": "label_fragment",
+        "text": "19",
+        "x": 96,
+        "baseline": 513,
+        "row_id": "r1",
+        "column_id": null,
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              96,
+              509,
+              102.7441,
+              527
+            ]
+          },
+          {
+            "text": "9",
+            "region": [
+              102.7441,
+              509,
+              109.4883,
+              527
+            ]
+          }
+        ],
+        "region": [
+          96,
+          509,
+          109.4883,
+          527
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stress05",
+    "width": 612,
+    "height": 792,
+    "renderer": "LibreOffice Draw",
+    "language": "Persian",
+    "header_cells": {
+      "value": [
+        253,
+        635,
+        403,
+        660
+      ],
+      "rate": [
+        413,
+        635,
+        573,
+        660
+      ]
+    },
+    "spans": [
+      {
+        "id": "s05-n1",
+        "classification": "table_cell",
+        "text": "۰۰۷",
+        "x": 288,
+        "baseline": 600,
+        "row_id": "r1",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "۰",
+            "region": [
+              288,
+              596,
+              312,
+              614
+            ]
+          },
+          {
+            "text": "۰",
+            "region": [
+              297.0,
+              596,
+              321.0,
+              614
+            ]
+          },
+          {
+            "text": "۷",
+            "region": [
+              306.0,
+              596,
+              330.0,
+              614
+            ]
+          }
+        ],
+        "region": [
+          288,
+          596,
+          330.0,
+          614
+        ]
+      },
+      {
+        "id": "s05-n2",
+        "classification": "table_cell",
+        "text": "۱۲٫۵",
+        "x": 458,
+        "baseline": 600,
+        "row_id": "r1",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "۱",
+            "region": [
+              458,
+              596,
+              482,
+              614
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              467.0,
+              596,
+              491.0,
+              614
+            ]
+          },
+          {
+            "text": "٫",
+            "region": [
+              476.0,
+              596,
+              500.0,
+              614
+            ]
+          },
+          {
+            "text": "۵",
+            "region": [
+              485.0,
+              596,
+              509.0,
+              614
+            ]
+          }
+        ],
+        "region": [
+          458,
+          596,
+          509.0,
+          614
+        ]
+      },
+      {
+        "id": "s05-n3",
+        "classification": "table_cell",
+        "text": "١٬٢٣٤",
+        "x": 288,
+        "baseline": 560,
+        "row_id": "r2",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "١",
+            "region": [
+              288,
+              556,
+              312,
+              574
+            ]
+          },
+          {
+            "text": "٬",
+            "region": [
+              297.0,
+              556,
+              321.0,
+              574
+            ]
+          },
+          {
+            "text": "٢",
+            "region": [
+              306.0,
+              556,
+              330.0,
+              574
+            ]
+          },
+          {
+            "text": "٣",
+            "region": [
+              315.0,
+              556,
+              339.0,
+              574
+            ]
+          },
+          {
+            "text": "٤",
+            "region": [
+              324.0,
+              556,
+              348.0,
+              574
+            ]
+          }
+        ],
+        "region": [
+          288,
+          556,
+          348.0,
+          574
+        ]
+      },
+      {
+        "id": "s05-n4",
+        "classification": "table_cell",
+        "text": "۰/۴",
+        "x": 458,
+        "baseline": 560,
+        "row_id": "r2",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "۰",
+            "region": [
+              458,
+              556,
+              482,
+              574
+            ]
+          },
+          {
+            "text": "/",
+            "region": [
+              467.0,
+              556,
+              491.0,
+              574
+            ]
+          },
+          {
+            "text": "۴",
+            "region": [
+              476.0,
+              556,
+              500.0,
+              574
+            ]
+          }
+        ],
+        "region": [
+          458,
+          556,
+          500.0,
+          574
+        ]
+      },
+      {
+        "id": "s05-n5",
+        "classification": "non_table",
+        "text": "۲۰۲۶",
+        "x": 58,
+        "baseline": 735,
+        "row_id": null,
+        "column_id": null,
+        "characters": [
+          {
+            "text": "۲",
+            "region": [
+              58,
+              731,
+              82,
+              749
+            ]
+          },
+          {
+            "text": "۰",
+            "region": [
+              67.0,
+              731,
+              91.0,
+              749
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              76.0,
+              731,
+              100.0,
+              749
+            ]
+          },
+          {
+            "text": "۶",
+            "region": [
+              85.0,
+              731,
+              109.0,
+              749
+            ]
+          }
+        ],
+        "region": [
+          58,
+          731,
+          109.0,
+          749
+        ]
+      },
+      {
+        "id": "s05-n6",
+        "classification": "label_fragment",
+        "text": "۱۹",
+        "x": 109,
+        "baseline": 600,
+        "row_id": "r1",
+        "column_id": null,
+        "characters": [
+          {
+            "text": "۱",
+            "region": [
+              109,
+              596,
+              133,
+              614
+            ]
+          },
+          {
+            "text": "۹",
+            "region": [
+              118.0,
+              596,
+              142.0,
+              614
+            ]
+          }
+        ],
+        "region": [
+          109,
+          596,
+          142.0,
+          614
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stress06",
+    "width": 612,
+    "height": 792,
+    "renderer": "LibreOffice Draw",
+    "language": "English",
+    "header_cells": {
+      "value": [
+        266,
+        606,
+        416,
+        631
+      ],
+      "rate": [
+        426,
+        606,
+        586,
+        631
+      ]
+    },
+    "spans": [
+      {
+        "id": "s06-n1",
+        "classification": "table_cell",
+        "text": "007",
+        "x": 301,
+        "baseline": 571,
+        "row_id": "r1",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "0",
+            "region": [
+              301,
+              567,
+              325,
+              585
+            ]
+          },
+          {
+            "text": "0",
+            "region": [
+              310.0,
+              567,
+              334.0,
+              585
+            ]
+          },
+          {
+            "text": "7",
+            "region": [
+              319.0,
+              567,
+              343.0,
+              585
+            ]
+          }
+        ],
+        "region": [
+          301,
+          567,
+          343.0,
+          585
+        ]
+      },
+      {
+        "id": "s06-n2",
+        "classification": "table_cell",
+        "text": "12.5",
+        "x": 471,
+        "baseline": 571,
+        "row_id": "r1",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              471,
+              567,
+              495,
+              585
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              480.0,
+              567,
+              504.0,
+              585
+            ]
+          },
+          {
+            "text": ".",
+            "region": [
+              489.0,
+              567,
+              513.0,
+              585
+            ]
+          },
+          {
+            "text": "5",
+            "region": [
+              498.0,
+              567,
+              522.0,
+              585
+            ]
+          }
+        ],
+        "region": [
+          471,
+          567,
+          522.0,
+          585
+        ]
+      },
+      {
+        "id": "s06-n3",
+        "classification": "table_cell",
+        "text": "1,234",
+        "x": 301,
+        "baseline": 531,
+        "row_id": "r2",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              301,
+              527,
+              325,
+              545
+            ]
+          },
+          {
+            "text": ",",
+            "region": [
+              310.0,
+              527,
+              334.0,
+              545
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              319.0,
+              527,
+              343.0,
+              545
+            ]
+          },
+          {
+            "text": "3",
+            "region": [
+              328.0,
+              527,
+              352.0,
+              545
+            ]
+          },
+          {
+            "text": "4",
+            "region": [
+              337.0,
+              527,
+              361.0,
+              545
+            ]
+          }
+        ],
+        "region": [
+          301,
+          527,
+          361.0,
+          545
+        ]
+      },
+      {
+        "id": "s06-n4",
+        "classification": "table_cell",
+        "text": "09/4",
+        "x": 471,
+        "baseline": 531,
+        "row_id": "r2",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "0",
+            "region": [
+              471,
+              527,
+              495,
+              545
+            ]
+          },
+          {
+            "text": "9",
+            "region": [
+              480.0,
+              527,
+              504.0,
+              545
+            ]
+          },
+          {
+            "text": "/",
+            "region": [
+              489.0,
+              527,
+              513.0,
+              545
+            ]
+          },
+          {
+            "text": "4",
+            "region": [
+              498.0,
+              527,
+              522.0,
+              545
+            ]
+          }
+        ],
+        "region": [
+          471,
+          527,
+          522.0,
+          545
+        ]
+      },
+      {
+        "id": "s06-n5",
+        "classification": "non_table",
+        "text": "2026",
+        "x": 71,
+        "baseline": 735,
+        "row_id": null,
+        "column_id": null,
+        "characters": [
+          {
+            "text": "2",
+            "region": [
+              71,
+              731,
+              95,
+              749
+            ]
+          },
+          {
+            "text": "0",
+            "region": [
+              80.0,
+              731,
+              104.0,
+              749
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              89.0,
+              731,
+              113.0,
+              749
+            ]
+          },
+          {
+            "text": "6",
+            "region": [
+              98.0,
+              731,
+              122.0,
+              749
+            ]
+          }
+        ],
+        "region": [
+          71,
+          731,
+          122.0,
+          749
+        ]
+      },
+      {
+        "id": "s06-n6",
+        "classification": "label_fragment",
+        "text": "19",
+        "x": 122,
+        "baseline": 571,
+        "row_id": "r1",
+        "column_id": null,
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              122,
+              567,
+              146,
+              585
+            ]
+          },
+          {
+            "text": "9",
+            "region": [
+              131.0,
+              567,
+              155.0,
+              585
+            ]
+          }
+        ],
+        "region": [
+          122,
+          567,
+          155.0,
+          585
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stress07",
+    "width": 612,
+    "height": 792,
+    "renderer": "LibreOffice Draw",
+    "language": "Persian",
+    "header_cells": {
+      "value": [
+        240,
+        577,
+        390,
+        602
+      ],
+      "rate": [
+        400,
+        577,
+        560,
+        602
+      ]
+    },
+    "spans": [
+      {
+        "id": "s07-n1",
+        "classification": "table_cell",
+        "text": "۰۰۷۲",
+        "x": 275,
+        "baseline": 542,
+        "row_id": "r1",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "۰",
+            "region": [
+              275,
+              538,
+              299,
+              556
+            ]
+          },
+          {
+            "text": "۰",
+            "region": [
+              284.0,
+              538,
+              308.0,
+              556
+            ]
+          },
+          {
+            "text": "۷",
+            "region": [
+              293.0,
+              538,
+              317.0,
+              556
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              302.0,
+              538,
+              326.0,
+              556
+            ]
+          }
+        ],
+        "region": [
+          275,
+          538,
+          326.0,
+          556
+        ]
+      },
+      {
+        "id": "s07-n2",
+        "classification": "table_cell",
+        "text": "۱۲٫۵",
+        "x": 445,
+        "baseline": 542,
+        "row_id": "r1",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "۱",
+            "region": [
+              445,
+              538,
+              469,
+              556
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              454.0,
+              538,
+              478.0,
+              556
+            ]
+          },
+          {
+            "text": "٫",
+            "region": [
+              463.0,
+              538,
+              487.0,
+              556
+            ]
+          },
+          {
+            "text": "۵",
+            "region": [
+              472.0,
+              538,
+              496.0,
+              556
+            ]
+          }
+        ],
+        "region": [
+          445,
+          538,
+          496.0,
+          556
+        ]
+      },
+      {
+        "id": "s07-n3",
+        "classification": "table_cell",
+        "text": "١٬٢٣٤",
+        "x": 275,
+        "baseline": 502,
+        "row_id": "r2",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "١",
+            "region": [
+              275,
+              498,
+              299,
+              516
+            ]
+          },
+          {
+            "text": "٬",
+            "region": [
+              284.0,
+              498,
+              308.0,
+              516
+            ]
+          },
+          {
+            "text": "٢",
+            "region": [
+              293.0,
+              498,
+              317.0,
+              516
+            ]
+          },
+          {
+            "text": "٣",
+            "region": [
+              302.0,
+              498,
+              326.0,
+              516
+            ]
+          },
+          {
+            "text": "٤",
+            "region": [
+              311.0,
+              498,
+              335.0,
+              516
+            ]
+          }
+        ],
+        "region": [
+          275,
+          498,
+          335.0,
+          516
+        ]
+      },
+      {
+        "id": "s07-n4",
+        "classification": "table_cell",
+        "text": "۰/۴",
+        "x": 445,
+        "baseline": 502,
+        "row_id": "r2",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "۰",
+            "region": [
+              445,
+              498,
+              469,
+              516
+            ]
+          },
+          {
+            "text": "/",
+            "region": [
+              454.0,
+              498,
+              478.0,
+              516
+            ]
+          },
+          {
+            "text": "۴",
+            "region": [
+              463.0,
+              498,
+              487.0,
+              516
+            ]
+          }
+        ],
+        "region": [
+          445,
+          498,
+          487.0,
+          516
+        ]
+      },
+      {
+        "id": "s07-n5",
+        "classification": "non_table",
+        "text": "۲۰۲۶",
+        "x": 45,
+        "baseline": 735,
+        "row_id": null,
+        "column_id": null,
+        "characters": [
+          {
+            "text": "۲",
+            "region": [
+              45,
+              731,
+              69,
+              749
+            ]
+          },
+          {
+            "text": "۰",
+            "region": [
+              54.0,
+              731,
+              78.0,
+              749
+            ]
+          },
+          {
+            "text": "۲",
+            "region": [
+              63.0,
+              731,
+              87.0,
+              749
+            ]
+          },
+          {
+            "text": "۶",
+            "region": [
+              72.0,
+              731,
+              96.0,
+              749
+            ]
+          }
+        ],
+        "region": [
+          45,
+          731,
+          96.0,
+          749
+        ]
+      },
+      {
+        "id": "s07-n6",
+        "classification": "label_fragment",
+        "text": "۱۹",
+        "x": 96,
+        "baseline": 542,
+        "row_id": "r1",
+        "column_id": null,
+        "characters": [
+          {
+            "text": "۱",
+            "region": [
+              96,
+              538,
+              120,
+              556
+            ]
+          },
+          {
+            "text": "۹",
+            "region": [
+              105.0,
+              538,
+              129.0,
+              556
+            ]
+          }
+        ],
+        "region": [
+          96,
+          538,
+          129.0,
+          556
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stress08",
+    "width": 612,
+    "height": 792,
+    "renderer": "LibreOffice Draw",
+    "language": "English",
+    "header_cells": {
+      "value": [
+        253,
+        548,
+        403,
+        573
+      ],
+      "rate": [
+        413,
+        548,
+        573,
+        573
+      ]
+    },
+    "spans": [
+      {
+        "id": "s08-n1",
+        "classification": "table_cell",
+        "text": "0073",
+        "x": 288,
+        "baseline": 513,
+        "row_id": "r1",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "0",
+            "region": [
+              288,
+              509,
+              312,
+              527
+            ]
+          },
+          {
+            "text": "0",
+            "region": [
+              297.0,
+              509,
+              321.0,
+              527
+            ]
+          },
+          {
+            "text": "7",
+            "region": [
+              306.0,
+              509,
+              330.0,
+              527
+            ]
+          },
+          {
+            "text": "3",
+            "region": [
+              315.0,
+              509,
+              339.0,
+              527
+            ]
+          }
+        ],
+        "region": [
+          288,
+          509,
+          339.0,
+          527
+        ]
+      },
+      {
+        "id": "s08-n2",
+        "classification": "table_cell",
+        "text": "12.5",
+        "x": 458,
+        "baseline": 513,
+        "row_id": "r1",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              458,
+              509,
+              482,
+              527
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              467.0,
+              509,
+              491.0,
+              527
+            ]
+          },
+          {
+            "text": ".",
+            "region": [
+              476.0,
+              509,
+              500.0,
+              527
+            ]
+          },
+          {
+            "text": "5",
+            "region": [
+              485.0,
+              509,
+              509.0,
+              527
+            ]
+          }
+        ],
+        "region": [
+          458,
+          509,
+          509.0,
+          527
+        ]
+      },
+      {
+        "id": "s08-n3",
+        "classification": "table_cell",
+        "text": "1,234",
+        "x": 288,
+        "baseline": 473,
+        "row_id": "r2",
+        "column_id": "value",
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              288,
+              469,
+              312,
+              487
+            ]
+          },
+          {
+            "text": ",",
+            "region": [
+              297.0,
+              469,
+              321.0,
+              487
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              306.0,
+              469,
+              330.0,
+              487
+            ]
+          },
+          {
+            "text": "3",
+            "region": [
+              315.0,
+              469,
+              339.0,
+              487
+            ]
+          },
+          {
+            "text": "4",
+            "region": [
+              324.0,
+              469,
+              348.0,
+              487
+            ]
+          }
+        ],
+        "region": [
+          288,
+          469,
+          348.0,
+          487
+        ]
+      },
+      {
+        "id": "s08-n4",
+        "classification": "table_cell",
+        "text": "09/4",
+        "x": 458,
+        "baseline": 473,
+        "row_id": "r2",
+        "column_id": "rate",
+        "characters": [
+          {
+            "text": "0",
+            "region": [
+              458,
+              469,
+              482,
+              487
+            ]
+          },
+          {
+            "text": "9",
+            "region": [
+              467.0,
+              469,
+              491.0,
+              487
+            ]
+          },
+          {
+            "text": "/",
+            "region": [
+              476.0,
+              469,
+              500.0,
+              487
+            ]
+          },
+          {
+            "text": "4",
+            "region": [
+              485.0,
+              469,
+              509.0,
+              487
+            ]
+          }
+        ],
+        "region": [
+          458,
+          469,
+          509.0,
+          487
+        ]
+      },
+      {
+        "id": "s08-n5",
+        "classification": "non_table",
+        "text": "2026",
+        "x": 58,
+        "baseline": 735,
+        "row_id": null,
+        "column_id": null,
+        "characters": [
+          {
+            "text": "2",
+            "region": [
+              58,
+              731,
+              82,
+              749
+            ]
+          },
+          {
+            "text": "0",
+            "region": [
+              67.0,
+              731,
+              91.0,
+              749
+            ]
+          },
+          {
+            "text": "2",
+            "region": [
+              76.0,
+              731,
+              100.0,
+              749
+            ]
+          },
+          {
+            "text": "6",
+            "region": [
+              85.0,
+              731,
+              109.0,
+              749
+            ]
+          }
+        ],
+        "region": [
+          58,
+          731,
+          109.0,
+          749
+        ]
+      },
+      {
+        "id": "s08-n6",
+        "classification": "label_fragment",
+        "text": "19",
+        "x": 109,
+        "baseline": 513,
+        "row_id": "r1",
+        "column_id": null,
+        "characters": [
+          {
+            "text": "1",
+            "region": [
+              109,
+              509,
+              133,
+              527
+            ]
+          },
+          {
+            "text": "9",
+            "region": [
+              118.0,
+              509,
+              142.0,
+              527
+            ]
+          }
+        ],
+        "region": [
+          109,
+          509,
+          142.0,
+          527
+        ]
+      }
+    ]
+  }
+]
