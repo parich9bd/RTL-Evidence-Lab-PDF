@@ -2,6 +2,7 @@
 import io
 import hashlib
 import json
+import math
 
 import pdfplumber
 import pypdfium2 as pdfium
@@ -57,6 +58,57 @@ async def inspect(request: Request):
                                           'header': cell.header, 'status': cell.status, 'bbox': cell.bbox})
                     pages.append({'index': i, 'width': page.width, 'height': page.height, 'source': page_source, 'cells': cells})
             return {'document_id': document_id, 'pages': pages}
+        finally:
+            pdf.close()
+    except Exception as exc:
+        return JSONResponse({'error': str(exc) if isinstance(exc, ValueError) else 'Unable to open this PDF'}, status_code=400)
+
+
+@app.post('/api/evidence/{page_number}')
+async def evidence(page_number: int, request: Request):
+    """Return bounded, ungrouped PDF text objects for one supported page (1-based)."""
+    if request.headers.get('origin') not in (None, *ORIGINS):
+        return JSONResponse({'error': 'Invalid origin'}, status_code=403)
+    data = bytearray()
+    async for chunk in request.stream():
+        data.extend(chunk)
+        if len(data) > MAX_FILE:
+            return JSONResponse({'error': 'PDF must be at most 10 MiB'}, status_code=413)
+    if not data.startswith(b'%PDF-'):
+        return JSONResponse({'error': 'Choose a PDF file'}, status_code=400)
+    try:
+        document_id = hashlib.sha256(data).hexdigest()
+        pdf = pdfium.PdfDocument(bytes(data))
+        try:
+            if not 0 < len(pdf) <= MAX_PAGES:
+                raise ValueError(f'PDF must have 1–{MAX_PAGES} pages')
+            if not 1 <= page_number <= len(pdf):
+                raise ValueError('Page number out of range')
+            rendered = pdf[page_number - 1]
+            if rendered.get_rotation() != 0 or rendered.get_cropbox() != (0, 0, *rendered.get_size()):
+                raise ValueError('Rotated or cropped pages are not yet supported')
+            with pdfplumber.open(io.BytesIO(data)) as source:
+                page = source.pages[page_number - 1]
+                if page.width * page.height > 2_000_000:
+                    raise ValueError('Page dimensions exceed the viewer limit')
+                if not page.chars or page.images:
+                    raise ValueError('Evidence review supports digital text-only pages')
+                if len(page.chars) > 10000:
+                    raise ValueError('Page exceeds the 10,000 glyph evidence limit')
+                glyphs = []
+                for index, char in enumerate(page.chars):
+                    box = [char['x0'], char['top'], char['x1'], char['bottom']]
+                    matrix = char.get('matrix')
+                    if (not matrix or len(matrix) != 6 or not all(math.isfinite(v) for v in matrix)
+                            or abs(matrix[1]) > 1e-8 or abs(matrix[2]) > 1e-8
+                            or matrix[0] <= 0 or matrix[3] <= 0 or not char.get('upright') or not all(math.isfinite(v) for v in box)
+                            or box[0] < 0 or box[1] < 0 or box[2] > page.width or box[3] > page.height
+                            or box[0] >= box[2] or box[1] >= box[3]):
+                        raise ValueError('Unsupported glyph coordinates or orientation on this page')
+                    glyphs.append({'id': f'{document_id}:{page_number}:glyph:{index}', 'text': char['text'],
+                                   'bbox': box, 'provenance': {'engine': 'pdfplumber', 'object_index': index}})
+                return {'document_id': document_id, 'page': page_number, 'width': page.width,
+                        'height': page.height, 'page_id': f'{document_id}:{page_number}', 'coordinate_system': 'points from top-left', 'glyphs': glyphs}
         finally:
             pdf.close()
     except Exception as exc:

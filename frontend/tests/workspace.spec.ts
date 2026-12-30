@@ -12,7 +12,7 @@ test('loads real extraction, highlights a source and switches language', async (
   await expect(page.getByRole('status')).toHaveText('Document ready');
   const values = page.getByRole('region', { name: 'Extracted values' }).getByRole('button');
   await expect(values.first()).toBeVisible();
-  const canvas = page.locator('canvas');
+  const canvas = page.getByRole('region', { name: 'Source document' }).locator('canvas');
   await expect.poll(async () => canvas.evaluate((el: HTMLCanvasElement) => {
     const ctx = el.getContext('2d');
     if (!ctx || el.width < 10 || el.height < 10) return 0;

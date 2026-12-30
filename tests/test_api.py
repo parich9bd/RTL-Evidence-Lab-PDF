@@ -55,3 +55,25 @@ def test_mixed_page_is_never_extracted_as_digital():
     assert response.status_code == 200
     assert response.json()['pages'][0]['source'] == 'mixed'
     assert response.json()['pages'][0]['cells'] == []
+
+
+def test_page_scoped_glyph_evidence_is_stable_and_bounded():
+    data = (ROOT / 'frontend/tests/fixtures/review-multipage.pdf').read_bytes()
+    first = client.post('/api/evidence/1', content=data)
+    assert first.status_code == 200
+    result = first.json()
+    assert result == client.post('/api/evidence/1', content=data).json()
+    assert result['page_id'] == f"{result['document_id']}:1"
+    assert result['coordinate_system'] == 'points from top-left'
+    assert result['glyphs'] and len({g['id'] for g in result['glyphs']}) == len(result['glyphs'])
+    assert all(g['text'] and len(g['bbox']) == 4 and g['provenance']['engine'] == 'pdfplumber' for g in result['glyphs'])
+    second = client.post('/api/evidence/2', content=data).json()
+    assert second['page'] == 2 and second['glyphs'][0]['id'] != result['glyphs'][0]['id']
+    assert client.post('/api/evidence/3', content=data).status_code == 400
+    assert client.post('/api/evidence/1', content=data, headers={'origin': 'https://example.com'}).status_code == 403
+    assert client.post('/api/evidence/1', content=b'%PDF-' + b'x' * (10 * 1024 * 1024)).status_code == 413
+
+
+def test_glyph_evidence_rejects_unsupported_pages():
+    for path in ('fixtures/phase03/pdf/orchard-1.pdf', 'fixtures/phase06/pdf/mixed-scan.pdf', 'frontend/tests/fixtures/rotated.pdf'):
+        assert client.post('/api/evidence/1', content=(ROOT / path).read_bytes()).status_code == 400

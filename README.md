@@ -204,3 +204,7 @@ The frozen experimental `geometry_v3` candidate and its development and fresh-co
 ## Phase 07 · Python environment
 
 The Phase 07 dependency lock extends the existing web lock with scikit-learn and its resolved dependencies. It was checked with Python 3.13.9 on macOS ARM64. Install it into a Python 3.13 virtual environment with `python -m pip install -r requirements-phase07-lock.txt`, then check the environment with `python -m pip check`.
+
+### Experimental glyph evidence review (Phase 09.1)
+
+With the local API and frontend running, open a digital PDF and choose **Experimental evidence review**. Select glyphs on the rendered page, propose a group, and explicitly link selected physical header glyphs. Verify the source and unresolved relationships yourself before accepting; edits revoke approval. Approved evidence has a separate JSON download and does not alter the existing extraction exports. For a safe demonstration use `frontend/tests/fixtures/review-multipage.pdf`. See [the workflow and limitations](docs/phase091-evidence-workspace.md).
