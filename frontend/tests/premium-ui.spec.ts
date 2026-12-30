@@ -14,8 +14,8 @@ for (const language of ['en', 'fa'] as const) test(`synthetic demo and portable 
   await page.goto('/');
   if (fa) await page.getByRole('button', { name: 'Switch to Persian' }).click();
   await expect(page.locator('html')).toHaveAttribute('dir', fa ? 'rtl' : 'ltr');
-  await page.screenshot({ path: `../docs/phase10-welcome-${language}.png`, fullPage: true, animations: 'disabled' });
-  await page.getByRole('button', { name: fa ? 'آزمایش با نمونه ساختگی' : 'Try synthetic demo' }).click();
+  await page.screenshot({ path: `../docs/phase101-home-desktop-${language}.png`, fullPage: true, animations: 'disabled' });
+  await page.getByRole('button', { name: fa ? 'آزمایش PDF نمونه' : 'Try sample PDF' }).click();
   const area = page.getByRole('region', { name: fa ? 'بررسی شواهد' : 'Evidence review' });
   const raw = await request.post('http://127.0.0.1:18000/api/evidence/1', { data: await readFile(fixture), headers: { 'Content-Type': 'application/pdf' } });
   const data = await raw.json();
@@ -37,7 +37,10 @@ for (const language of ['en', 'fa'] as const) test(`synthetic demo and portable 
   for (const g of headers) await glyph(g).click();
   await area.getByRole('button', { name: fa ? 'پیوند نویسه‌های انتخاب‌شده به عنوان' : 'Link selected glyphs as physical header' }).click();
   for (const g of values) await glyph(g).click();
-  await page.screenshot({ path: `../docs/phase10-workspace-${language}.png`, fullPage: true, animations: 'disabled' });
+  await page.screenshot({ path: `../docs/phase101-workspace-desktop-${language}.png`, fullPage: true, animations: 'disabled' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.screenshot({ path: `../docs/phase101-workspace-mobile-${language}.png`, fullPage: true, animations: 'disabled' });
+  await page.setViewportSize({ width: 1440, height: 1000 });
   // Simulated test clicks check the review gates; this is not human verification.
   const accept = area.getByRole('button', { name: fa ? 'پذیرش' : 'Accept', exact: true });
   await expect(accept).toBeDisabled();
@@ -47,11 +50,14 @@ for (const language of ['en', 'fa'] as const) test(`synthetic demo and portable 
   const reviewed = await exported(page, fa ? 'دریافت شواهد تأییدشده' : 'Download approved evidence');
   expect(reviewed.groups[0].original).toBe('0012'); expect(reviewed.groups[0].value).toBe('0013');
   expect(reviewed.groups[0].header.map((g: Glyph) => g.text).join('')).toBe('Count A');
-  await page.screenshot({ path: `../docs/phase10-export-${language}.png`, fullPage: true, animations: 'disabled' });
+  await page.screenshot({ path: `../docs/phase101-export-desktop-${language}.png`, fullPage: true, animations: 'disabled' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.screenshot({ path: `../docs/phase101-export-mobile-${language}.png`, fullPage: true, animations: 'disabled' });
+  await page.setViewportSize({ width: 1440, height: 1000 });
   const session = await exported(page, fa ? 'دریافت نشست بررسی' : 'Download Review Session');
   await page.reload();
   if (fa) await page.getByRole('button', { name: 'Switch to Persian' }).click();
-  await page.getByRole('button', { name: fa ? 'آزمایش با نمونه ساختگی' : 'Try synthetic demo' }).click();
+  await page.getByRole('button', { name: fa ? 'آزمایش PDF نمونه' : 'Try sample PDF' }).click();
   page.once('dialog', d => d.accept());
   await area.getByLabel(fa ? 'بازیابی نشست بررسی (JSON)' : 'Resume Review Session (JSON)').setInputFiles({ name: 'session.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(session)) });
   await expect(area.getByText(fa ? 'نشست بازیابی شد.' : 'Session restored.', { exact: false })).toBeVisible();
@@ -69,10 +75,10 @@ test('responsive layouts and reduced motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   for (const width of [390, 768, 1440]) {
     await page.setViewportSize({ width, height: 900 }); await page.goto('/');
-    const duration = await page.locator('.art-glyph').evaluate(el => getComputedStyle(el).animationDuration);
+    const duration = await page.locator('.button-primary').first().evaluate(el => getComputedStyle(el).animationDuration);
     expect(parseFloat(duration)).toBeLessThanOrEqual(0.01);
     await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
-    await page.getByRole('button', { name: 'Try synthetic demo' }).click();
+    await page.getByRole('button', { name: 'Try sample PDF' }).click();
     const area = page.getByRole('region', { name: 'Evidence review' });
     await expect(area).toBeVisible();
     await area.getByRole('button', { name: /^Glyph / }).first().click();
@@ -82,4 +88,13 @@ test('responsive layouts and reduced motion', async ({ page }) => {
     await page.getByRole('button', { name: 'Switch to Persian' }).click();
     await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
   }
+});
+
+for (const language of ['en', 'fa'] as const) test(`mobile home ${language}`, async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  if (language === 'fa') await page.getByRole('button', { name: 'Switch to Persian' }).click();
+  await expect(page.locator('.upload-control')).toBeInViewport();
+  await expect(page.locator('h1')).toBeVisible();
+  await page.screenshot({ path: `../docs/phase101-home-mobile-${language}.png`, fullPage: true, animations: 'disabled' });
 });

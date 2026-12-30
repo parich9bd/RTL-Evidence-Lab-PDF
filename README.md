@@ -268,3 +268,7 @@ With the local API and frontend running, open a digital PDF and choose **Experim
 ### Portable evidence-review sessions (Phase 09.2)
 
 In Evidence Review, **Download Review Session** saves the current groups and review history as local JSON. Reopen the exact same PDF and choose **Resume Review Session (JSON)** to validate and restore it. Imported reviews are unauthenticated; previously approved groups require a fresh human check and acceptance before approved export. Session files can contain document text and decisions, so store them carefully. See [the session workflow and format](docs/phase092-review-sessions.md).
+
+### Phase 10.1 interface
+
+The landing page puts the local PDF upload and synthetic sample first. Evidence review remains a manual workflow: group source glyphs, link the physical header, review and explicitly approve before exporting JSON. Extraction mode has separate JSON and CSV exports. Scanned pages and OCR remain unsupported. The sample and screenshots use synthetic data; automated test approvals are not human verification. The frontend and API must remain on loopback as described above.
