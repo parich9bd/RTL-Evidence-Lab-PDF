@@ -1,5 +1,8 @@
 """Run as root inside the disposable Linux container; broker and clients drop privileges."""
 import os
+import json
+import threading
+import time
 from pathlib import Path
 import shutil
 import socket
@@ -57,6 +60,24 @@ try:
     sys.exit(0 if result == {'page_count': 1} else 3)
 except Exception:
     sys.exit(2)
+'''
+
+
+FAKE_DOCKER = r'''#!__PYTHON__
+import json, os, socket, sys
+args = sys.argv[1:]
+data = sys.stdin.buffer.read().decode() if args[0] == 'run' else ''
+s = socket.socket(socket.AF_UNIX)
+s.connect(os.environ['DOCKER_HOST'][len('unix://'):])
+s.sendall(json.dumps([args, data]).encode() + b'\n')
+if not s.recv(16): sys.exit(1)
+if args[0] == 'info': print('mock-daemon')
+elif args[:2] == ['image', 'inspect']:
+    from api.pdf_container import IMAGE
+    print(IMAGE)
+elif args[0] == 'run': print(json.dumps({'ok': True, 'result': {'page_count': 1}}))
+elif args[:2] == ['container', 'inspect']:
+    print('No such container', file=sys.stderr); sys.exit(1)
 '''
 
 
@@ -126,6 +147,175 @@ sys.exit(1)
             proc.wait(timeout=5)
             proc.stdout.close()
             proc.stderr.close()
+
+
+    def test_launcher_mock_socket_cancellation_and_recovery(self):
+        # The fake CLI speaks only to this fixture socket; no Docker daemon is used.
+        private = self.base / 'worker'
+        private.mkdir(mode=0o700)
+        os.chown(private, BROKER, BROKER)
+        cli = private / 'docker'
+        cli.write_text(FAKE_DOCKER.replace('__PYTHON__', sys.executable))
+        cli.chmod(0o700)
+        os.chown(cli, BROKER, BROKER)
+        mock_path = self.base / 'mock-docker.sock'
+        mock = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+        mock.bind(str(mock_path))
+        os.chown(mock_path, BROKER, BROKER)
+        mock_path.chmod(0o600)
+        mock.listen()
+        mock.settimeout(.1)
+        calls = []
+        waiting = threading.Event()
+        release = threading.Event()
+        stop = threading.Event()
+        threads = []
+
+        def serve_connection(conn):
+            with conn:
+                request = b''
+                while not request.endswith(b'\n'):
+                    chunk = conn.recv(65536)
+                    if not chunk:
+                        return
+                    request += chunk
+                args, data = json.loads(request)
+                calls.append(args)
+                if args[0] == 'run' and 'WAIT' in data:
+                    waiting.set()
+                    release.wait(5)
+                try:
+                    conn.sendall(b'ok\n')
+                except BrokenPipeError:
+                    pass
+
+        def accept():
+            while not stop.is_set():
+                try:
+                    conn, _ = mock.accept()
+                except socket.timeout:
+                    continue
+                thread = threading.Thread(target=serve_connection, args=(conn,))
+                threads.append(thread)
+                thread.start()
+
+        listener = threading.Thread(target=accept)
+        listener.start()
+        env = os.environ.copy()
+        env.update(PATH=str(private) + os.pathsep + env.get('PATH', ''),
+                   DOCKER_HOST='unix://' + str(mock_path), PYTHONPATH=os.getcwd())
+        server = SERVER.replace('pdf_container.run_container_pdf = worker', '')
+        proc = subprocess.Popen([sys.executable, '-c', server, str(self.sockdir), str(self.journal)],
+                                preexec_fn=drop(BROKER, BROKER, (SHARED,)), env=env,
+                                stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        try:
+            import select
+            self.assertTrue(select.select([proc.stdout], [], [], 5)[0])
+            self.assertEqual(proc.stdout.readline().strip(), 'READY')
+            endpoint = str(self.sockdir / 'broker.sock')
+            access = r"""
+import os, socket, sys
+for path, flags in ((sys.argv[1], os.O_RDONLY), (sys.argv[1], os.O_WRONLY),
+                    (sys.argv[2], os.O_RDONLY), (sys.argv[2], os.O_WRONLY)):
+    try: fd = os.open(path, flags)
+    except PermissionError: continue
+    else: os.close(fd); sys.exit(1)
+for path in (sys.argv[3], sys.argv[4]):
+    try: open(path, 'w').close()
+    except PermissionError: continue
+    else: sys.exit(2)
+s = socket.socket(socket.AF_UNIX)
+try: s.connect(sys.argv[5])
+except PermissionError: sys.exit(0)
+sys.exit(3)
+"""
+            # A real pending record also proves the client cannot read or alter it.
+            pending = self.journal / 'pending.json'
+            pending.write_text('private')
+            os.chown(pending, BROKER, BROKER)
+            pending.chmod(0o600)
+            result = self.command(access, CLIENT, CLIENT, (SHARED,),
+                                  [str(pending), str(cli), str(self.journal / 'new'),
+                                   str(private / 'new'), str(mock_path)])
+            self.assertEqual(result.returncode, 0, result.stderr)
+            pending.unlink()
+            self.assertEqual(self.command(CLIENT_SCRIPT, CLIENT, CLIENT, (SHARED,), [endpoint]).returncode, 0)
+            count = len(calls)
+            self.assertEqual(self.command(CLIENT_SCRIPT, OTHER, OTHER, (SHARED,), [endpoint]).returncode, 2)
+            self.assertEqual(len(calls), count)
+            self.assertTrue(any(args[0] == 'run' for args in calls))
+            self.assertFalse(pending.exists())
+
+            disconnect = r"""
+import json, socket, struct, sys, time
+s = socket.socket(socket.AF_UNIX); s.connect(sys.argv[1])
+data = b'%PDF-WAIT'
+def frame(x): return struct.pack('!I', len(x)) + x
+s.sendall(frame(json.dumps({'operation':'count','page':0,'size':len(data)}).encode()) + frame(data))
+time.sleep(.5); s.close()
+"""
+            client = subprocess.Popen([sys.executable, '-c', disconnect, endpoint],
+                                      preexec_fn=drop(CLIENT, CLIENT, (SHARED,)))
+            self.assertTrue(waiting.wait(5), 'worker did not start')
+            self.assertEqual(client.wait(timeout=5), 0)
+            deadline = time.monotonic() + 5
+            while time.monotonic() < deadline and not any(a[0] == 'rm' for a in calls[count:]):
+                time.sleep(.02)
+            self.assertTrue(any(a[0] == 'rm' for a in calls[count:]), 'cleanup did not run')
+            release.set()
+            deadline = time.monotonic() + 5
+            while time.monotonic() < deadline and not any(a[:2] == ['container', 'inspect'] for a in calls[count:]):
+                time.sleep(.02)
+            self.assertTrue(any(a[:2] == ['container', 'inspect'] for a in calls[count:]))
+            record = json.loads(pending.read_text())
+            self.assertEqual(record['state'], 'pending-create')
+            before = sum(a[0] == 'run' for a in calls)
+            pending_client = '''
+import asyncio, sys
+from api.pdf_broker_client import run
+try: asyncio.run(run(sys.argv[1], b'%PDF-test', 'count'))
+except Exception as exc: print(str(exc)); sys.exit(2)
+sys.exit(1)
+'''
+            deadline = time.monotonic() + 5
+            while True:
+                result = self.command(pending_client, CLIENT, CLIENT, (SHARED,), [endpoint])
+                if 'manual recovery required' in result.stdout or time.monotonic() >= deadline:
+                    break
+                time.sleep(.02)
+            self.assertEqual(result.returncode, 2, result.stderr)
+            self.assertIn(record['job_id'], result.stdout)
+            self.assertIn('manual recovery required', result.stdout)
+            self.assertEqual(sum(a[0] == 'run' for a in calls), before)
+            self.assertEqual(json.loads(pending.read_text()), record)
+
+            # Simulate an operator restart after inspecting the stale endpoint.
+            proc.terminate()
+            proc.wait(timeout=5)
+            proc.stdout.close()
+            proc.stderr.close()
+            Path(endpoint).unlink(missing_ok=True)
+            proc = subprocess.Popen([sys.executable, '-c', server, str(self.sockdir), str(self.journal)],
+                                    preexec_fn=drop(BROKER, BROKER, (SHARED,)), env=env,
+                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+            self.assertTrue(select.select([proc.stdout], [], [], 5)[0])
+            self.assertEqual(proc.stdout.readline().strip(), 'READY')
+            result = self.command(pending_client, CLIENT, CLIENT, (SHARED,), [endpoint])
+            self.assertIn(record['job_id'], result.stdout)
+            self.assertIn('manual recovery required', result.stdout)
+            self.assertEqual(json.loads(pending.read_text()), record)
+            self.assertEqual(sum(a[0] == 'run' for a in calls), before)
+        finally:
+            release.set()
+            proc.terminate()
+            proc.wait(timeout=5)
+            proc.stdout.close()
+            proc.stderr.close()
+            stop.set()
+            listener.join(timeout=5)
+            mock.close()
+            for thread in threads:
+                thread.join(timeout=5)
 
     def test_unsafe_modes_and_ownership(self):
         for path, mode in ((self.base, 0o777), (self.sockdir, 0o770), (self.journal, 0o750)):
