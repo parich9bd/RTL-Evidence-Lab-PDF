@@ -34,11 +34,11 @@ test('synthetic truth drives review, resume, revocation and confirmed removal', 
   await glyph(value[0]).focus(); await expect(glyph(value[0])).toBeFocused(); await page.keyboard.press('Enter');
   for (const g of value.slice(1)) await glyph(g).click();
   await area.getByRole('button', { name: 'Propose group' }).click();
-  await expect(area.getByText('Original:', { exact: false })).toContainText(truth.pages[0].value);
+  await expect(area.locator('.original-field')).toContainText(truth.pages[0].value);
   await area.getByLabel('Reviewed value').fill(truth.pages[0].example_corrected_value);
   for (const g of header) await glyph(g).click();
   await area.getByRole('button', { name: 'Link selected glyphs as physical header' }).click();
-  await expect(area.getByText('Physical header:', { exact: false })).toContainText(truth.pages[0].header);
+  await expect(area.locator('.header-field')).toContainText(truth.pages[0].header);
   await expect(area.getByRole('button', { name: 'Accept', exact: true })).toBeDisabled();
   await expect(area.getByText('Unresolved · review required')).toBeVisible();
   expect((await save(page, 'Download approved evidence')).groups).toHaveLength(0);

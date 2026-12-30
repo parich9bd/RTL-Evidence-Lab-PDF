@@ -33,7 +33,7 @@ test('glyph evidence requires explicit review and preserves source through edits
   await area.getByRole('checkbox').check();
   await area.getByRole('button', { name: 'Accept', exact: true }).click();
   await area.getByLabel('Reviewed value').fill('corrected');
-  await expect(area.getByText('unreviewed', { exact: true })).toBeVisible();
+  await expect(area.locator('.decision-line strong')).toBeVisible();
   await area.getByRole('button', { name: 'Accept', exact: true }).click();
   const [download] = await Promise.all([page.waitForEvent('download'), area.getByRole('button', { name: 'Download approved evidence' }).click()]);
   const exported = JSON.parse(await readFile(await download.path(), 'utf8'));

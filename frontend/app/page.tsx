@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { PDFDocumentProxy, RenderTask } from 'pdfjs-dist';
 
 import EvidenceWorkspace from './evidence';
+import { HeroArt, Icon, Mark } from './visuals';
 import { auditRecords, exportData, initialReview, reviewedCsv, type Decision, type Page, type Reviews } from './review';
 
 const copy = {
@@ -12,6 +13,7 @@ const copy = {
 };
 
 export default function Home() {
+  const [dragging, setDragging] = useState(false);
   const [mode, setMode] = useState<'extraction' | 'evidence'>('extraction');
   const [evidenceDirty, setEvidenceDirty] = useState(false);
   const [file, setFile] = useState<File | null>(null);
@@ -48,9 +50,9 @@ export default function Home() {
     })();
     return () => { cancelled = true; task?.cancel(); };
   }, [pdf, page, current, t.renderError, mode]);
-  async function open(file: File) {
+  async function open(file: File, nextMode: 'extraction' | 'evidence' = 'extraction') {
     const id = ++sequence.current;
-    setFile(file); setMode('extraction'); setEvidenceDirty(false);
+    setFile(file); setMode(nextMode); setEvidenceDirty(false);
     setState('loading'); setError(''); setName(file.name); setPages([]); setReviews({}); setDocumentId(''); setPdf(null); setSelected(null); setCurrent(0);
     try {
       const [response, bytes, pdfjs] = await Promise.all([
@@ -81,13 +83,24 @@ export default function Home() {
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
   const move = (offset: number) => { setCurrent(current + offset); setSelected(null); };
+  const canReplace = () => !Object.keys(reviews).length && !evidenceDirty || window.confirm(t.confirmChange);
+  async function tryDemo() {
+    if (!canReplace()) return;
+    try {
+      const response = await fetch('/demo/evidence-demo.pdf');
+      if (!response.ok) throw new Error(t.error);
+      await open(new File([await response.blob()], 'evidence-demo.pdf', { type: 'application/pdf' }), 'evidence');
+    } catch (e) { setError(e instanceof Error ? e.message : t.error); setState('error'); }
+  }
+  const upload = <label className="button button-primary upload-control"><Icon name="upload" />{t.choose}<input className="sr-only" type="file" accept="application/pdf,.pdf" onChange={e => { const f = e.target.files?.[0]; if (f && canReplace()) void open(f); e.target.value = ''; }} /></label>;
   return <main className="min-h-screen" dir={lang === 'fa' ? 'rtl' : 'ltr'}>
-    <header className="bg-[#123b3b] text-white px-5 py-6 sm:px-10"><div className="mx-auto max-w-[1500px] flex flex-wrap items-center justify-between gap-4"><div><p className="text-xs font-bold tracking-widest text-teal-200">{t.local}</p><h1 className="mt-2 text-2xl font-bold">{t.title}</h1><p className="mt-1 text-sm text-teal-100">{t.subtitle}</p></div><button className="rounded-full border border-teal-300 px-4 py-2 text-sm" onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} aria-label={lang === 'en' ? 'Switch to Persian' : 'Switch to English'}>{lang === 'en' ? 'فارسی' : 'English'}</button></div></header>
-    <div className="mx-auto max-w-[1500px] px-4 py-6 sm:px-8">
-      <div className="mb-5 flex flex-wrap items-center gap-4 rounded-xl border border-slate-200 bg-white p-4"><label className="cursor-pointer rounded-lg bg-[#176b60] px-4 py-2.5 text-sm font-bold text-white focus-within:outline-3 focus-within:outline-orange-400">{t.choose}<input className="sr-only" type="file" accept="application/pdf,.pdf" onChange={e => { const f = e.target.files?.[0]; if (f && (!Object.keys(reviews).length && !evidenceDirty || window.confirm(t.confirmChange))) void open(f); e.target.value = ''; }} /></label><span className="text-sm text-slate-600" dir="auto">{name || t.none}</span><span className="text-sm text-slate-600" role="status" aria-live="polite">{state === 'loading' ? t.opening : state === 'ready' ? t.ready : ''}</span></div>
-      {pages.length > 0 && <div className="mb-4 flex gap-2"><button className="rounded border bg-white p-2" aria-pressed={mode === 'extraction'} onClick={() => setMode('extraction')}>{lang === 'fa' ? 'استخراج' : 'Extraction mode'}</button><button className="rounded border bg-white p-2" aria-pressed={mode === 'evidence'} onClick={() => setMode('evidence')}>{lang === 'fa' ? 'بررسی شواهد آزمایشی' : 'Experimental evidence review'}</button></div>}
+    <header className="topbar"><div className="topbar-inner"><div className="identity"><Mark /><div><h1>{t.title}</h1><p>{lang === 'fa' ? 'فضای بررسی اسناد' : 'DOCUMENT REVIEW WORKSPACE'}</p></div></div><div className="top-actions"><span className="local-indicator"><span />{lang === 'fa' ? 'محلی و خصوصی' : 'LOCAL & PRIVATE'}</span><button className="language-switch" onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} aria-label={lang === 'en' ? 'Switch to Persian' : 'Switch to English'}>{lang === 'en' ? 'فارسی' : 'English'} <span aria-hidden="true">↗</span></button></div></div></header>
+    <div className="app-shell">
+      {state === 'empty' ? <section className={`welcome ${dragging ? 'is-dragging' : ''}`} onDragOver={e => { e.preventDefault(); setDragging(true); }} onDragLeave={e => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setDragging(false); }} onDrop={e => { e.preventDefault(); setDragging(false); const f = e.dataTransfer.files[0]; if (f && canReplace()) void open(f); }} aria-label={lang === 'fa' ? 'خوش آمدید' : 'Welcome'}><div className="welcome-copy"><div className="eyebrow"><span className="eyebrow-dot" /> {lang === 'fa' ? 'فضایی برای بررسی دقیق' : 'A MORE THOUGHTFUL WAY TO REVIEW'}</div><h2>{lang === 'fa' ? <>هر عددی،<br/><em>یک سرنخ.</em></> : <>Every number<br/><em>has a story.</em></>}</h2><p className="hero-description">{lang === 'fa' ? 'از متن سند تا شواهد قابل بررسی. نویسه‌ها را ببینید، ارتباط عنوان را مشخص کنید و با اطمینان انسانی تصمیم بگیرید.' : 'Follow evidence from the original page to a considered decision. See the glyphs, link the header, and keep the human in the loop.'}</p><div className="hero-actions">{upload}<button className="button button-secondary" onClick={() => void tryDemo()}><Icon name="spark" />{lang === 'fa' ? 'آزمایش با نمونه ساختگی' : 'Try synthetic demo'}</button></div><p className="privacy-note"><span aria-hidden="true">✳</span> {lang === 'fa' ? 'PDF شما در همین دستگاه می‌ماند.' : 'Your PDF stays on this device.'}</p><p className="sr-only">{t.empty}</p></div><div className="welcome-visual"><div className="visual-topline"><span>{lang === 'fa' ? 'از سند تا شواهد' : 'FROM PAGE TO EVIDENCE'}</span><span>01 — 04</span></div><HeroArt /><div className="visual-caption"><span className="caption-icon"><Icon name="eye" /></span><span>{lang === 'fa' ? 'تصویر مفهومی · استخراج خودکار نیست' : 'Illustrative concept · not automatic extraction'}</span></div></div><div className="welcome-footer"><span>{lang === 'fa' ? 'انتخاب' : '01 / SELECT'}</span><span aria-hidden="true">→</span><span>{lang === 'fa' ? 'پیوند' : '02 / LINK'}</span><span aria-hidden="true">→</span><span>{lang === 'fa' ? 'بررسی' : '03 / REVIEW'}</span><span aria-hidden="true">→</span><span>{lang === 'fa' ? 'دریافت' : '04 / EXPORT'}</span></div></section> : <div className="document-bar"><div className="document-name"><span className="document-icon"><Icon name="file" /></span><div><span className="micro-label">{lang === 'fa' ? 'سند محلی' : 'LOCAL DOCUMENT'}</span><strong dir="auto">{name || t.none}</strong></div></div><div className="document-controls"><span className="document-status" role="status" aria-live="polite">{state === 'loading' ? t.opening : state === 'ready' ? t.ready : ''}</span>{upload}</div></div>}
+      {state === 'empty' && <span className="sr-only" role="status" aria-live="polite" />}
+      {pages.length > 0 && <div className="mode-bar"><div><span className="micro-label">{lang === 'fa' ? 'فضای کاری' : 'WORKSPACE'}</span><p>{lang === 'fa' ? 'حالت بررسی را انتخاب کنید' : 'Choose how to inspect'}</p></div><div className="mode-tabs"><button className="mode-tab" aria-pressed={mode === 'extraction'} onClick={() => setMode('extraction')}>{lang === 'fa' ? 'استخراج' : 'Extraction mode'}</button><button className="mode-tab" aria-pressed={mode === 'evidence'} onClick={() => setMode('evidence')}>{lang === 'fa' ? 'بررسی شواهد آزمایشی' : 'Experimental evidence review'}</button></div></div>}
       {file && pdf && <div hidden={mode !== 'evidence'}><EvidenceWorkspace key={documentId} documentId={documentId} isActive={mode === 'evidence'} onDirty={setEvidenceDirty} file={file} pdf={pdf} pages={pages} current={current} move={move} lang={lang} /></div>}
-      <div hidden={mode !== 'extraction'}>
+      <div hidden={mode !== 'extraction' || state === 'empty'} className="extraction-workspace">
       {state === 'error' && <div role="alert" className="mb-5 rounded-lg border border-red-300 bg-red-50 p-4 text-red-800">{t.error}: {error}</div>}
       {page && page.source !== 'digital' && <div role="note" className="mb-5 rounded-lg border border-amber-400 bg-amber-50 p-4 text-amber-950"><strong>{page.source === 'mixed' ? t.mixed : t.scanned}</strong><p className="mt-1 text-sm">{page.source === 'mixed' ? t.mixedDetail : t.scannedDetail}</p></div>}
       {pages.length > 0 && <div className="mb-5 rounded-xl border border-slate-200 bg-white p-4"><strong>{t.progress}</strong><p className="my-2 text-sm" data-testid="progress">{t.approved}: {records.filter(r => r.decision === 'approved').length} · {t.rejected}: {records.filter(r => r.decision === 'rejected').length} · {t.unreviewed}: {records.filter(r => r.decision === 'unreviewed').length}</p><div className="flex flex-wrap gap-2">{(['audit', 'reviewed', 'csv'] as const).map(kind => <button key={kind} onClick={() => download(kind)} className="rounded border border-teal-700 px-3 py-2 text-sm text-teal-900">{kind === 'audit' ? t.audit : kind === 'reviewed' ? t.reviewedJson : t.reviewedCsv}</button>)}</div><p className="mt-2 text-xs text-slate-600">{t.csvNote}</p></div>}
