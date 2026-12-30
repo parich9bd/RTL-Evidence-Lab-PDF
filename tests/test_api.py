@@ -77,3 +77,14 @@ def test_page_scoped_glyph_evidence_is_stable_and_bounded():
 def test_glyph_evidence_rejects_unsupported_pages():
     for path in ('fixtures/phase03/pdf/orchard-1.pdf', 'fixtures/phase06/pdf/mixed-scan.pdf', 'frontend/tests/fixtures/rotated.pdf'):
         assert client.post('/api/evidence/1', content=(ROOT / path).read_bytes()).status_code == 400
+
+
+def test_fresh_evidence_is_tied_to_exact_pdf_bytes():
+    data = (ROOT / 'frontend/tests/fixtures/review-multipage.pdf').read_bytes()
+    original = client.post('/api/evidence/1', content=data).json()
+    # A trailing PDF comment changes the source identity without changing visible content.
+    modified = client.post('/api/evidence/1', content=data + b'\n% synthetic revision\n').json()
+    assert original['document_id'] != modified['document_id']
+    assert original['glyphs'][0]['text'] == modified['glyphs'][0]['text']
+    assert original['glyphs'][0]['id'] != modified['glyphs'][0]['id']
+    assert original['page_id'] != modified['page_id']

@@ -208,3 +208,7 @@ The Phase 07 dependency lock extends the existing web lock with scikit-learn and
 ### Experimental glyph evidence review (Phase 09.1)
 
 With the local API and frontend running, open a digital PDF and choose **Experimental evidence review**. Select glyphs on the rendered page, propose a group, and explicitly link selected physical header glyphs. Verify the source and unresolved relationships yourself before accepting; edits revoke approval. Approved evidence has a separate JSON download and does not alter the existing extraction exports. For a safe demonstration use `frontend/tests/fixtures/review-multipage.pdf`. See [the workflow and limitations](docs/phase091-evidence-workspace.md).
+
+### Portable evidence-review sessions (Phase 09.2)
+
+In Evidence Review, **Download Review Session** saves the current groups and review history as local JSON. Reopen the exact same PDF and choose **Resume Review Session (JSON)** to validate and restore it. Imported reviews are unauthenticated; previously approved groups require a fresh human check and acceptance before approved export. Session files can contain document text and decisions, so store them carefully. See [the session workflow and format](docs/phase092-review-sessions.md).
