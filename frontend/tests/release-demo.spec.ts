@@ -90,7 +90,7 @@ test('synthetic truth drives review, resume, revocation and confirmed removal', 
 test('responsive layout and keyboard controls remain usable', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: 'Review PDF tables. Export verified data.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Review PDF tables. Export approved evidence.' })).toBeVisible();
   await page.locator('input[accept^="application/pdf"]').setInputFiles(fixture);
   await page.getByRole('button', { name: 'Experimental evidence review' }).click();
   await expect(page.getByText('Session size:', { exact: false })).toBeVisible();

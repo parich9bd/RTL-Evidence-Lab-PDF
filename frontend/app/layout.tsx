@@ -1,7 +1,7 @@
 import './globals.css';
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
-  title: 'RTL Evidence Lab | Review PDF Tables & Export Verified JSON',
+  title: 'RTL Evidence Lab | Review PDF Tables & Export Approved Evidence',
   description: 'Review numbers and their source headers in Persian and English digital PDFs, then export manually approved evidence as JSON.',
   openGraph: { title: 'RTL Evidence Lab | PDF evidence review', description: 'Inspect digital PDF tables, link source headers and export manually reviewed evidence.', images: [{ url: '/preview-workspace.png', alt: 'Synthetic PDF evidence review workspace' }] },
   twitter: { card: 'summary_large_image', title: 'RTL Evidence Lab | PDF evidence review', description: 'Inspect digital PDF tables and export manually reviewed evidence.', images: ['/preview-workspace.png'] },

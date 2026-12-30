@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { PDFDocumentProxy, RenderTask } from 'pdfjs-dist';
 
 import EvidenceWorkspace from './evidence';
+import ProductExplanation, { WorkflowAnimation } from './product-explanation';
 import { Icon, Mark } from './visuals';
 import { auditRecords, exportData, initialReview, reviewedCsv, type Decision, type Page, type Reviews } from './review';
 
@@ -99,15 +100,14 @@ export default function Home() {
       {state === 'empty' ? <>
         <section className={`welcome ${dragging ? 'is-dragging' : ''}`} onDragOver={e => { e.preventDefault(); setDragging(true); }} onDragLeave={e => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setDragging(false); }} onDrop={e => { e.preventDefault(); setDragging(false); const f = e.dataTransfer.files[0]; if (f && canReplace()) void open(f); }}>
           <div className="welcome-copy">
-            <h1>{lang === 'fa' ? 'جدول‌های PDF را بررسی کنید و خروجی تأییدشده بگیرید.' : 'Review PDF tables. Export verified data.'}</h1>
+            <h1>{lang === 'fa' ? 'جدول‌های PDF را بررسی کنید و خروجی تأییدشده بگیرید.' : 'Review PDF tables. Export approved evidence.'}</h1>
             <p className="hero-description">{lang === 'fa' ? 'اعداد فایل‌های PDF دیجیتال فارسی و انگلیسی را بررسی کنید، به عنوان ستون اصلی پیوند دهید، اصلاح کنید و خروجی JSON بازبینی‌شده توسط انسان بگیرید.' : 'Inspect numbers in Persian and English digital PDFs, link them to their original column headers, correct them and export human-reviewed JSON.'}</p>
             <div className="drop-zone"><Icon name="upload" /><div><strong>{lang === 'fa' ? 'PDF را اینجا رها کنید' : 'Drop a PDF here'}</strong><p>{lang === 'fa' ? 'فقط PDF دیجیتال؛ بررسی و تأیید دستی لازم است.' : 'Digital PDFs only. Manual review and approval required.'}</p><div className="hero-actions">{upload}<button className="button button-secondary" onClick={() => void tryDemo()}><Icon name="file" />{lang === 'fa' ? 'آزمایش PDF نمونه' : 'Try sample PDF'}</button></div></div></div>
             <p className="privacy-note">{lang === 'fa' ? 'پردازش به‌صورت محلی روی دستگاه شما انجام می‌شود.' : 'Processed locally on your device.'}</p>
           </div>
-          <figure className="product-preview"><figcaption>{lang === 'fa' ? 'نمای واقعی فضای کار با داده‌های ساختگی' : 'Actual workspace with synthetic sample data'}</figcaption><img src="/preview-workspace.png" alt={lang === 'fa' ? 'نمونه سند PDF و بخش بررسی شواهد' : 'Sample PDF and evidence review workspace'} /></figure>
+          <WorkflowAnimation fa={lang === 'fa'} />
         </section>
-        <section className="how-it-works" aria-labelledby="how-title"><h2 id="how-title">{lang === 'fa' ? 'روش کار' : 'How it works'}</h2><div className="steps"><article><Icon name="file"/><h3>{lang === 'fa' ? '۱. بارگذاری PDF' : '1. Upload PDF'}</h3><p>{lang === 'fa' ? 'یک PDF دیجیتال فارسی یا انگلیسی انتخاب کنید.' : 'Choose a digital PDF in Persian or English.'}</p></article><article><Icon name="eye"/><h3>{lang === 'fa' ? '۲. بررسی و بازبینی' : '2. Inspect and review'}</h3><p>{lang === 'fa' ? 'متن دقیق را بررسی و مقدار را به عنوان فیزیکی ستون پیوند دهید؛ سپس دستی تأیید کنید.' : 'Inspect exact source text, associate values with physical column headers and approve manually.'}</p></article><article><Icon name="download"/><h3>{lang === 'fa' ? '۳. دریافت شواهد' : '3. Export verified evidence'}</h3><p>{lang === 'fa' ? 'شواهد دستی را در JSON دریافت کنید؛ حالت استخراج JSON و CSV نیز دارد.' : 'Export approved evidence as JSON. Extraction mode also offers JSON and CSV.'}</p></article></div></section>
-        <footer className="site-footer">{lang === 'fa' ? 'PDF دیجیتال · اسکن و OCR پشتیبانی نمی‌شوند · ' : 'Digital PDF · Scans and OCR are not supported · '}<a href="https://github.com/parich9bd/RTL-Evidence-Lab-PDF">{lang === 'fa' ? 'مخزن و مستندات پروژه' : 'Project repository and documentation'}</a></footer>
+        <ProductExplanation fa={lang === 'fa'} />
       </> : <div className="document-bar"><div className="document-name"><span className="document-icon"><Icon name="file" /></span><div><span className="micro-label">{lang === 'fa' ? 'سند محلی' : 'LOCAL DOCUMENT'}</span><strong dir="auto">{name || t.none}</strong></div></div><div className="document-controls"><span className="document-status" role="status" aria-live="polite">{state === 'loading' ? t.opening : state === 'ready' ? t.ready : ''}</span>{upload}</div></div>}
       {state === 'empty' && <span className="sr-only" role="status" aria-live="polite" />}
       {pages.length > 0 && <div className="mode-bar"><div><span className="micro-label">{lang === 'fa' ? 'فضای کاری' : 'WORKSPACE'}</span><p>{lang === 'fa' ? 'حالت بررسی را انتخاب کنید' : 'Choose how to inspect'}</p></div><div className="mode-tabs"><button className="mode-tab" aria-pressed={mode === 'extraction'} onClick={() => setMode('extraction')}>{lang === 'fa' ? 'استخراج' : 'Extraction mode'}</button><button className="mode-tab" aria-pressed={mode === 'evidence'} onClick={() => setMode('evidence')}>{lang === 'fa' ? 'بررسی شواهد آزمایشی' : 'Experimental evidence review'}</button></div></div>}

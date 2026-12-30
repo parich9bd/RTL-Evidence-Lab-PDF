@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import path from 'node:path';
 import { readFile } from 'node:fs/promises';
+import sample from '../public/demo/approved-evidence.json';
 
 type Glyph = { text: string; bbox: number[]; provenance: { object_index: number } };
 const fixture = path.resolve('../fixtures/phase093/demo.pdf');
@@ -48,6 +49,7 @@ for (const language of ['en', 'fa'] as const) test(`synthetic demo and portable 
   expect((await exported(page, fa ? 'دریافت شواهد تأییدشده' : 'Download approved evidence')).groups).toHaveLength(0);
   await area.getByRole('checkbox').check(); await accept.click();
   const reviewed = await exported(page, fa ? 'دریافت شواهد تأییدشده' : 'Download approved evidence');
+  expect({ ...reviewed.groups[0], id: sample.groups[0].id }).toEqual(sample.groups[0]); expect(reviewed.document_id).toBe(sample.document_id);
   expect(reviewed.groups[0].original).toBe('0012'); expect(reviewed.groups[0].value).toBe('0013');
   expect(reviewed.groups[0].header.map((g: Glyph) => g.text).join('')).toBe('Count A');
   await page.screenshot({ path: `../docs/phase101-export-desktop-${language}.png`, fullPage: true, animations: 'disabled' });
