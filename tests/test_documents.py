@@ -137,3 +137,104 @@ def test_unicode_filename_header_and_invalid_encoding(client):
     for invalid in ('%ff', '%zz', '..%2Fsecret.pdf'):
         response = client.post('/api/documents', headers={**ORIGIN, 'Content-Type': 'application/pdf', 'X-Filename-Encoded': invalid}, content=PDF)
         assert response.status_code == 400
+
+
+def test_integrity_required_for_document_operations(client):
+    signup(client, 'integrity@example.com')
+    doc = upload(client).json()['id']
+    path = next((accounts.DB.parent / 'documents').iterdir())
+    path.write_bytes(b'tampered')
+    base = f'/api/documents/{doc}'
+    assert client.get('/api/documents', headers=ORIGIN).status_code == 500
+    assert client.get(base, headers=ORIGIN).status_code == 500
+    assert client.get(base + '/download', headers=ORIGIN).status_code == 500
+    assert client.put(base + '/session', headers=ORIGIN, json={}).status_code == 500
+    assert client.patch(base, headers=ORIGIN, json={'filename': 'new.pdf'}).status_code == 500
+    assert client.delete(base, headers=ORIGIN).status_code == 500
+    assert path.read_bytes() == b'tampered'
+
+
+def test_storage_name_and_symlink_are_rejected(client, tmp_path):
+    signup(client, 'paths@example.com')
+    doc = upload(client).json()['id']
+    path = next((accounts.DB.parent / 'documents').iterdir())
+    outside = tmp_path / 'outside.pdf'
+    outside.write_bytes(PDF)
+    path.unlink()
+    path.symlink_to(outside)
+    assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).status_code == 500
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    assert outside.read_bytes() == PDF
+    with accounts.connect() as db:
+        db.execute('UPDATE documents SET storage_name=? WHERE id=?', ('../outside.pdf', doc))
+    assert client.get(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    assert outside.read_bytes() == PDF
+
+
+def test_replacement_during_read_is_rejected(client, monkeypatch, tmp_path):
+    signup(client, 'replace-read@example.com')
+    doc = upload(client).json()['id']
+    path = next((accounts.DB.parent / 'documents').iterdir())
+    replacement = tmp_path / 'replacement.pdf'
+    replacement.write_bytes(b'replacement')
+    original_check = documents.current_file
+    def replace_before_check(directory, name, info):
+        replacement.replace(path)
+        return original_check(directory, name, info)
+    monkeypatch.setattr(documents, 'current_file', replace_before_check)
+    assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).status_code == 500
+    assert path.read_bytes() == b'replacement'
+
+
+def test_replacement_before_delete_is_not_removed(client, monkeypatch, tmp_path):
+    signup(client, 'replace-delete@example.com')
+    doc = upload(client).json()['id']
+    path = next((accounts.DB.parent / 'documents').iterdir())
+    replacement = tmp_path / 'replacement.pdf'
+    replacement.write_bytes(b'replacement')
+    original_read = documents.read_verified
+    def replace_after_read(directory, record):
+        result = original_read(directory, record)
+        replacement.replace(path)
+        return result
+    monkeypatch.setattr(documents, 'read_verified', replace_after_read)
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    assert path.read_bytes() == b'replacement'
+    with accounts.connect() as db:
+        assert db.execute('SELECT COUNT(*) FROM documents WHERE id=?', (doc,)).fetchone()[0] == 1
+
+
+def test_missing_file_and_invalid_id(client):
+    signup(client, 'missing@example.com')
+    doc = upload(client).json()['id']
+    path = next((accounts.DB.parent / 'documents').iterdir())
+    path.unlink()
+    assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).status_code == 500
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    assert client.get('/api/documents/invalid', headers=ORIGIN).status_code == 404
+    with accounts.connect() as db:
+        assert db.execute('SELECT COUNT(*) FROM documents WHERE id=?', (doc,)).fetchone()[0] == 1
+
+
+def test_symlinked_storage_ancestor_rejected(client, monkeypatch, tmp_path):
+    signup(client, 'ancestor@example.com')
+    real = tmp_path / 'real'
+    real.mkdir()
+    link = tmp_path / 'link'
+    link.symlink_to(real, target_is_directory=True)
+    monkeypatch.setenv('RTL_DOCUMENT_DIR', str(link / 'documents'))
+    assert upload(client).status_code == 500
+    assert list(real.iterdir()) == []
+
+
+def test_delete_tombstone_collision_preserves_existing_file(client, monkeypatch):
+    signup(client, 'collision@example.com')
+    doc = upload(client).json()['id']
+    directory = accounts.DB.parent / 'documents'
+    collision = directory / ('a' * 64 + '.deleting')
+    collision.write_bytes(b'leave this alone')
+    monkeypatch.setattr(documents.secrets, 'token_hex', lambda _: 'a' * 64)
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    assert collision.read_bytes() == b'leave this alone'
+    assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).content == PDF

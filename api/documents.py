@@ -5,6 +5,8 @@ import os
 import re
 import secrets
 import sqlite3
+import stat
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote_to_bytes
@@ -25,12 +27,42 @@ def error(message, status):
     return JSONResponse({'error': message}, status_code=status)
 
 
-def storage():
-    # The database and files share a private, configurable local data directory.
+@contextmanager
+def storage_directory():
+    """Walk the configured path without following symlinks and pin the directory."""
+    if not all(hasattr(os, flag) for flag in ('O_DIRECTORY', 'O_NOFOLLOW')):
+        raise OSError('Secure directory access is unavailable')
     path = Path(os.environ.get('RTL_DOCUMENT_DIR', str(accounts.DB.parent / 'documents')))
-    path.mkdir(mode=0o700, parents=True, exist_ok=True)
-    os.chmod(path, 0o700)
-    return path
+    if '..' in path.parts or not path.parts or os.path.abspath(path) == '/':
+        raise ValueError('Invalid storage directory')
+    path = Path(os.path.abspath(path))
+    flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
+    fd = os.open('/', flags)
+    try:
+        for part in path.parts[1:]:
+            try:
+                child = os.open(part, flags, dir_fd=fd)
+            except FileNotFoundError:
+                try:
+                    os.mkdir(part, 0o700, dir_fd=fd)
+                except FileExistsError:
+                    pass
+                child = os.open(part, flags, dir_fd=fd)
+            os.close(fd)
+            fd = child
+        os.fchmod(fd, 0o700)
+        yield fd
+    finally:
+        os.close(fd)
+
+
+def same_file(a, b):
+    return (a.st_dev, a.st_ino) == (b.st_dev, b.st_ino)
+
+
+def current_file(directory, name, opened):
+    current = os.stat(name, dir_fd=directory, follow_symlinks=False)
+    return stat.S_ISREG(current.st_mode) and same_file(current, opened)
 
 
 def owner(request, db):
@@ -50,8 +82,45 @@ def check(request, db):
 
 
 def row(db, user, document_id):
+    if not re.fullmatch(r'[0-9a-f]{32}', document_id):
+        return None
     return db.execute('SELECT id, filename, storage_name, source_sha256, page_count, created_at, updated_at, session_json FROM documents WHERE id=? AND owner_id=?', (document_id, user)).fetchone()
 
+
+def read_verified(directory, record):
+    name, expected = record[2], record[3]
+    if not isinstance(name, str) or not re.fullmatch(r'[0-9a-f]{64}\.pdf', name):
+        raise ValueError('Invalid storage name')
+    if not isinstance(expected, str) or not re.fullmatch(r'[0-9a-f]{64}', expected):
+        raise ValueError('Invalid digest')
+    fd = os.open(name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=directory)
+    try:
+        info = os.fstat(fd)
+        if not stat.S_ISREG(info.st_mode):
+            raise ValueError('Invalid storage file')
+        with os.fdopen(fd, 'rb') as file:
+            fd = -1
+            data = file.read(10 * 1024 * 1024 + 1)
+        if (len(data) > 10 * 1024 * 1024 or hashlib.sha256(data).hexdigest() != expected
+                or not current_file(directory, name, info)):
+            raise ValueError('Document integrity check failed')
+        return data, info
+    finally:
+        if fd != -1:
+            os.close(fd)
+
+
+def verified_bytes(record):
+    with storage_directory() as directory:
+        return read_verified(directory, record)[0]
+
+
+def integrity_error(record):
+    try:
+        verified_bytes(record)
+    except (OSError, ValueError):
+        return error('Document unavailable or integrity check failed', 500)
+    return None
 
 def metadata(record):
     return dict(zip(('id', 'filename', 'storage_name', 'source_sha256', 'page_count', 'created_at', 'updated_at', 'session_json'), record))
@@ -127,6 +196,9 @@ def list_documents(request: Request):
         user = check(request, db)
         if not isinstance(user, int): return user
         records = db.execute('SELECT id, filename, storage_name, source_sha256, page_count, created_at, updated_at, session_json FROM documents WHERE owner_id=? ORDER BY updated_at DESC', (user,)).fetchall()
+        for record in records:
+            failure = integrity_error(record)
+            if failure: return failure
         return {'documents': [public(record) for record in records]}
 
 
@@ -159,23 +231,30 @@ async def upload(request: Request):
         document_id, storage_name = secrets.token_hex(16), secrets.token_hex(32) + '.pdf'
         now = datetime.now(timezone.utc).isoformat()
         session = json.dumps({'schema': 'rtl-evidence-review-session', 'version': 1, 'source_sha256': source, 'page_count': pages, 'groups': []}, separators=(',', ':'))
-        path = storage() / storage_name
-        created = False
         try:
-            fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
-            created = True
-            with os.fdopen(fd, 'wb') as file:
-                file.write(data)
-                file.flush()
-                os.fsync(file.fileno())
-            db.execute('INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', (document_id, user, name, storage_name, source, pages, now, now, session))
-            db.commit()
+            with storage_directory() as directory:
+                fd = os.open(storage_name, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600, dir_fd=directory)
+                info = os.fstat(fd)
+                try:
+                    with os.fdopen(fd, 'wb') as file:
+                        file.write(data)
+                        file.flush()
+                        os.fsync(file.fileno())
+                    if not current_file(directory, storage_name, info):
+                        raise ValueError('Document file replaced')
+                    db.execute('INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', (document_id, user, name, storage_name, source, pages, now, now, session))
+                    db.commit()
+                except Exception:
+                    try:
+                        if current_file(directory, storage_name, info):
+                            os.unlink(storage_name, dir_fd=directory)
+                    except OSError:
+                        pass
+                    raise
         except sqlite3.IntegrityError:
-            if created: path.unlink(missing_ok=True)
             return error('Document already saved', 409)
-        except Exception:
-            if created: path.unlink(missing_ok=True)
-            raise
+        except (OSError, ValueError):
+            return error('Unable to save document', 500)
         return JSONResponse(public(row(db, user, document_id)), status_code=201)
 
 
@@ -186,6 +265,8 @@ def get_document(document_id: str, request: Request):
         if not isinstance(user, int): return user
         record = row(db, user, document_id)
         if not record: return error('Not found', 404)
+        failure = integrity_error(record)
+        if failure: return failure
         data = public(record)
         session = json.loads(record[7])
         for group in session['groups']:
@@ -207,10 +288,9 @@ def download(document_id: str, request: Request):
         record = row(db, user, document_id)
         if not record: return error('Not found', 404)
         try:
-            data = (storage() / record[2]).read_bytes()
-        except OSError:
-            return error('Document unavailable', 500)
-        if hashlib.sha256(data).hexdigest() != record[3]: return error('Document integrity check failed', 500)
+            data = verified_bytes(record)
+        except (OSError, ValueError):
+            return error('Document unavailable or integrity check failed', 500)
         return Response(data, media_type='application/pdf', headers={'Cache-Control': 'no-store', 'Content-Disposition': 'attachment; filename="document.pdf"'})
 
 
@@ -221,6 +301,8 @@ async def save_session(document_id: str, request: Request):
         if not isinstance(user, int): return user
         record = row(db, user, document_id)
         if not record: return error('Not found', 404)
+        failure = integrity_error(record)
+        if failure: return failure
         if request.headers.get('content-type', '').split(';')[0] != 'application/json': return error('Invalid content type', 400)
         try:
             raw = await body(request, MAX_SESSION)
@@ -236,7 +318,10 @@ async def rename(document_id: str, request: Request):
     with accounts.connect() as db:
         user = check(request, db)
         if not isinstance(user, int): return user
-        if not row(db, user, document_id): return error('Not found', 404)
+        record = row(db, user, document_id)
+        if not record: return error('Not found', 404)
+        failure = integrity_error(record)
+        if failure: return failure
         if request.headers.get('content-type', '').split(';')[0] != 'application/json': return error('Invalid content type', 400)
         try:
             data = json.loads(await body(request, 4096))
@@ -254,24 +339,35 @@ def delete(document_id: str, request: Request):
         db.execute('BEGIN IMMEDIATE')
         record = row(db, user, document_id)
         if not record: return error('Not found', 404)
-        path = storage() / record[2]
-        tombstone = path.with_suffix('.deleting')
-        moved = False
         try:
-            if path.exists():
-                path.rename(tombstone)
-                moved = True
-            db.execute('DELETE FROM documents WHERE id=? AND owner_id=?', (document_id, user))
-            db.commit()
-        except (OSError, sqlite3.Error):
-            db.rollback()
-            if moved:
-                tombstone.rename(path)
+            with storage_directory() as directory:
+                _, info = read_verified(directory, record)
+                name = record[2]
+                tombstone = secrets.token_hex(32) + '.deleting'
+                # The directory must be private to the service identity. Identity checks
+                # also detect replacement by cooperating callers and accidental changes.
+                if not current_file(directory, name, info):
+                    raise ValueError('Document file replaced')
+                # link() fails if the destination exists, unlike portable rename().
+                os.link(name, tombstone, src_dir_fd=directory, dst_dir_fd=directory, follow_symlinks=False)
+                if not current_file(directory, tombstone, info) or not current_file(directory, name, info):
+                    raise ValueError('Document file replaced during deletion')
+                os.unlink(name, dir_fd=directory)
+                try:
+                    db.execute('DELETE FROM documents WHERE id=? AND owner_id=?', (document_id, user))
+                    db.commit()
+                except sqlite3.Error:
+                    db.rollback()
+                    # Do not overwrite another entry during rollback.
+                    try:
+                        os.link(tombstone, name, src_dir_fd=directory, dst_dir_fd=directory, follow_symlinks=False)
+                        os.unlink(tombstone, dir_fd=directory)
+                    except OSError:
+                        pass
+                    raise
+                if not current_file(directory, tombstone, info):
+                    raise ValueError('Document file replaced during cleanup')
+                os.unlink(tombstone, dir_fd=directory)
+        except (OSError, ValueError, sqlite3.Error):
             return error('Unable to delete document', 500)
-        if moved:
-            try:
-                tombstone.unlink()
-            except OSError:
-                # The account no longer references the file; an operator must remove it.
-                return error('Document removed; file cleanup failed', 500)
         return {'ok': True}
