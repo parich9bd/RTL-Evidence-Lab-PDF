@@ -1,0 +1,4824 @@
+{
+  "pages": {
+    "persian_rezaeian_2012_p7": {
+      "logistic": {
+        "counts": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 20,
+          "predictions_unmatched": 11,
+          "predictions_matched": 13
+        },
+        "denominators": {
+          "annotations": 43,
+          "table_cells": 20,
+          "non_table": 23,
+          "label_fragments": 0,
+          "predictions": 24,
+          "matched_annotations": 13,
+          "assignments": 15
+        },
+        "metrics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "annotation_coverage": 0.3023255813953488,
+          "f1": 0.0
+        },
+        "matching": {
+          "pairs": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              21,
+              25
+            ],
+            [
+              23,
+              41
+            ]
+          ],
+          "prediction_status": {
+            "0": "unmatched",
+            "1": "unmatched",
+            "2": "matched",
+            "3": "unmatched",
+            "4": "matched",
+            "5": "unmatched",
+            "6": "matched",
+            "7": "unmatched",
+            "8": "matched",
+            "9": "unmatched",
+            "10": "matched",
+            "11": "unmatched",
+            "12": "matched",
+            "13": "unmatched",
+            "14": "matched",
+            "15": "unmatched",
+            "16": "matched",
+            "17": "unmatched",
+            "18": "matched",
+            "19": "matched",
+            "20": "matched",
+            "21": "matched",
+            "22": "unmatched",
+            "23": "matched"
+          },
+          "annotation_status": {
+            "0": "unmatched",
+            "1": "unmatched",
+            "2": "unmatched",
+            "3": "matched",
+            "4": "unmatched",
+            "5": "matched",
+            "6": "unmatched",
+            "7": "matched",
+            "8": "unmatched",
+            "9": "matched",
+            "10": "unmatched",
+            "11": "matched",
+            "12": "unmatched",
+            "13": "matched",
+            "14": "unmatched",
+            "15": "matched",
+            "16": "unmatched",
+            "17": "matched",
+            "18": "unmatched",
+            "19": "matched",
+            "20": "matched",
+            "21": "matched",
+            "22": "unmatched",
+            "23": "unmatched",
+            "24": "unmatched",
+            "25": "matched",
+            "26": "unmatched",
+            "27": "unmatched",
+            "28": "unmatched",
+            "29": "unmatched",
+            "30": "unmatched",
+            "31": "unmatched",
+            "32": "unmatched",
+            "33": "unmatched",
+            "34": "unmatched",
+            "35": "unmatched",
+            "36": "unmatched",
+            "37": "unmatched",
+            "38": "unmatched",
+            "39": "unmatched",
+            "40": "unmatched",
+            "41": "matched",
+            "42": "unmatched"
+          }
+        },
+        "details": [
+          {
+            "prediction_index": 0,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 1,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 2,
+            "annotation_index": 3,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 3,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 4,
+            "annotation_index": 5,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 5,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 6,
+            "annotation_index": 7,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 7,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 8,
+            "annotation_index": 9,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 9,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 10,
+            "annotation_index": 11,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 11,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 12,
+            "annotation_index": 13,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 13,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 14,
+            "annotation_index": 15,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 15,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 16,
+            "annotation_index": 17,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 17,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 18,
+            "annotation_index": 19,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 19,
+            "annotation_index": 20,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 20,
+            "annotation_index": 21,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 21,
+            "annotation_index": 25,
+            "outcome": "non_table_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 22,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 23,
+            "annotation_index": 41,
+            "outcome": "non_table_assignment",
+            "header_status": "unmatched"
+          }
+        ],
+        "non_table_fp": 2,
+        "candidate_recall": {
+          "counts": {
+            "missing_observation": 9,
+            "missing_correct_candidate": 11
+          },
+          "denominator": 20,
+          "available": 0,
+          "evidence": [
+            {
+              "annotation_index": 2,
+              "annotation_id": "persian_rezaeian_2012_p7:n003",
+              "row_id": "r01",
+              "column_id": "row",
+              "token": "١",
+              "region": [
+                213.666672,
+                709.0,
+                221.333344,
+                722.666687
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 3,
+              "annotation_id": "persian_rezaeian_2012_p7:n004",
+              "row_id": "r01",
+              "column_id": "count",
+              "token": "٤٤٩",
+              "region": [
+                361.333344,
+                709.0,
+                378.333344,
+                722.666687
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 2,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 4,
+              "annotation_id": "persian_rezaeian_2012_p7:n005",
+              "row_id": "r02",
+              "column_id": "row",
+              "token": "٢",
+              "region": [
+                213.666672,
+                690.0,
+                221.333344,
+                703.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 5,
+              "annotation_id": "persian_rezaeian_2012_p7:n006",
+              "row_id": "r02",
+              "column_id": "count",
+              "token": "١٨٩",
+              "region": [
+                361.333344,
+                690.0,
+                378.333344,
+                703.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 4,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 6,
+              "annotation_id": "persian_rezaeian_2012_p7:n007",
+              "row_id": "r03",
+              "column_id": "row",
+              "token": "٣",
+              "region": [
+                213.666672,
+                671.0,
+                221.333344,
+                684.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 7,
+              "annotation_id": "persian_rezaeian_2012_p7:n008",
+              "row_id": "r03",
+              "column_id": "count",
+              "token": "١٨٧",
+              "region": [
+                361.333344,
+                671.0,
+                378.333344,
+                684.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 6,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 8,
+              "annotation_id": "persian_rezaeian_2012_p7:n009",
+              "row_id": "r04",
+              "column_id": "row",
+              "token": "٤",
+              "region": [
+                213.666672,
+                652.0,
+                221.333344,
+                665.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 9,
+              "annotation_id": "persian_rezaeian_2012_p7:n010",
+              "row_id": "r04",
+              "column_id": "count",
+              "token": "١٨٣",
+              "region": [
+                361.333344,
+                652.0,
+                378.333344,
+                665.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 8,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 10,
+              "annotation_id": "persian_rezaeian_2012_p7:n011",
+              "row_id": "r05",
+              "column_id": "row",
+              "token": "٥",
+              "region": [
+                213.666672,
+                633.0,
+                221.333344,
+                646.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 11,
+              "annotation_id": "persian_rezaeian_2012_p7:n012",
+              "row_id": "r05",
+              "column_id": "count",
+              "token": "١٨٢",
+              "region": [
+                361.333344,
+                633.0,
+                378.333344,
+                646.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 10,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 12,
+              "annotation_id": "persian_rezaeian_2012_p7:n013",
+              "row_id": "r06",
+              "column_id": "row",
+              "token": "٦",
+              "region": [
+                213.666672,
+                614.333313,
+                221.333344,
+                627.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 13,
+              "annotation_id": "persian_rezaeian_2012_p7:n014",
+              "row_id": "r06",
+              "column_id": "count",
+              "token": "١٨٢",
+              "region": [
+                361.333344,
+                614.333313,
+                378.333344,
+                627.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 12,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 14,
+              "annotation_id": "persian_rezaeian_2012_p7:n015",
+              "row_id": "r07",
+              "column_id": "row",
+              "token": "٧",
+              "region": [
+                213.666672,
+                595.333313,
+                221.333344,
+                609.0
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 15,
+              "annotation_id": "persian_rezaeian_2012_p7:n016",
+              "row_id": "r07",
+              "column_id": "count",
+              "token": "١٤٢",
+              "region": [
+                361.333344,
+                595.333313,
+                378.333344,
+                609.0
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 14,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 16,
+              "annotation_id": "persian_rezaeian_2012_p7:n017",
+              "row_id": "r08",
+              "column_id": "row",
+              "token": "٨",
+              "region": [
+                213.666672,
+                576.333313,
+                221.333344,
+                590.0
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 17,
+              "annotation_id": "persian_rezaeian_2012_p7:n018",
+              "row_id": "r08",
+              "column_id": "count",
+              "token": "١٣٩",
+              "region": [
+                361.333344,
+                576.333313,
+                378.333344,
+                590.0
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 16,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 18,
+              "annotation_id": "persian_rezaeian_2012_p7:n019",
+              "row_id": "r09",
+              "column_id": "row",
+              "token": "٩",
+              "region": [
+                213.666672,
+                557.333313,
+                221.333344,
+                571.0
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 19,
+              "annotation_id": "persian_rezaeian_2012_p7:n020",
+              "row_id": "r09",
+              "column_id": "count",
+              "token": "١١٣",
+              "region": [
+                361.333344,
+                557.333313,
+                378.333344,
+                571.0
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 18,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 20,
+              "annotation_id": "persian_rezaeian_2012_p7:n021",
+              "row_id": "r10",
+              "column_id": "row",
+              "token": "١٠",
+              "region": [
+                211.333344,
+                538.333313,
+                223.0,
+                552.0
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": 19,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 21,
+              "annotation_id": "persian_rezaeian_2012_p7:n022",
+              "row_id": "r10",
+              "column_id": "count",
+              "token": "١٠٤",
+              "region": [
+                361.333344,
+                538.333313,
+                378.333344,
+                552.0
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 20,
+              "candidate_outcome": "missing_correct_candidate"
+            }
+          ]
+        }
+      },
+      "baseline": {
+        "counts": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 20,
+          "predictions_unmatched": 11,
+          "predictions_matched": 13
+        },
+        "denominators": {
+          "annotations": 43,
+          "table_cells": 20,
+          "non_table": 23,
+          "label_fragments": 0,
+          "predictions": 24,
+          "matched_annotations": 13,
+          "assignments": 7
+        },
+        "metrics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "annotation_coverage": 0.3023255813953488,
+          "f1": 0.0
+        },
+        "matching": {
+          "pairs": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              21,
+              25
+            ],
+            [
+              23,
+              41
+            ]
+          ],
+          "prediction_status": {
+            "0": "unmatched",
+            "1": "unmatched",
+            "2": "matched",
+            "3": "unmatched",
+            "4": "matched",
+            "5": "unmatched",
+            "6": "matched",
+            "7": "unmatched",
+            "8": "matched",
+            "9": "unmatched",
+            "10": "matched",
+            "11": "unmatched",
+            "12": "matched",
+            "13": "unmatched",
+            "14": "matched",
+            "15": "unmatched",
+            "16": "matched",
+            "17": "unmatched",
+            "18": "matched",
+            "19": "matched",
+            "20": "matched",
+            "21": "matched",
+            "22": "unmatched",
+            "23": "matched"
+          },
+          "annotation_status": {
+            "0": "unmatched",
+            "1": "unmatched",
+            "2": "unmatched",
+            "3": "matched",
+            "4": "unmatched",
+            "5": "matched",
+            "6": "unmatched",
+            "7": "matched",
+            "8": "unmatched",
+            "9": "matched",
+            "10": "unmatched",
+            "11": "matched",
+            "12": "unmatched",
+            "13": "matched",
+            "14": "unmatched",
+            "15": "matched",
+            "16": "unmatched",
+            "17": "matched",
+            "18": "unmatched",
+            "19": "matched",
+            "20": "matched",
+            "21": "matched",
+            "22": "unmatched",
+            "23": "unmatched",
+            "24": "unmatched",
+            "25": "matched",
+            "26": "unmatched",
+            "27": "unmatched",
+            "28": "unmatched",
+            "29": "unmatched",
+            "30": "unmatched",
+            "31": "unmatched",
+            "32": "unmatched",
+            "33": "unmatched",
+            "34": "unmatched",
+            "35": "unmatched",
+            "36": "unmatched",
+            "37": "unmatched",
+            "38": "unmatched",
+            "39": "unmatched",
+            "40": "unmatched",
+            "41": "matched",
+            "42": "unmatched"
+          }
+        },
+        "details": [
+          {
+            "prediction_index": 0,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 1,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 2,
+            "annotation_index": 3,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 3,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 4,
+            "annotation_index": 5,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 5,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 6,
+            "annotation_index": 7,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 7,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 8,
+            "annotation_index": 9,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 9,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 10,
+            "annotation_index": 11,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 11,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 12,
+            "annotation_index": 13,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 13,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 14,
+            "annotation_index": 15,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 15,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 16,
+            "annotation_index": 17,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 17,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 18,
+            "annotation_index": 19,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 19,
+            "annotation_index": 20,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 20,
+            "annotation_index": 21,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 21,
+            "annotation_index": 25,
+            "outcome": "non_table_abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 22,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 23,
+            "annotation_index": 41,
+            "outcome": "non_table_abstention",
+            "header_status": "abstained"
+          }
+        ],
+        "non_table_fp": 0,
+        "candidate_recall": {
+          "counts": {
+            "missing_observation": 9,
+            "missing_correct_candidate": 11
+          },
+          "denominator": 20,
+          "available": 0,
+          "evidence": [
+            {
+              "annotation_index": 2,
+              "annotation_id": "persian_rezaeian_2012_p7:n003",
+              "row_id": "r01",
+              "column_id": "row",
+              "token": "١",
+              "region": [
+                213.666672,
+                709.0,
+                221.333344,
+                722.666687
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 3,
+              "annotation_id": "persian_rezaeian_2012_p7:n004",
+              "row_id": "r01",
+              "column_id": "count",
+              "token": "٤٤٩",
+              "region": [
+                361.333344,
+                709.0,
+                378.333344,
+                722.666687
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 2,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 4,
+              "annotation_id": "persian_rezaeian_2012_p7:n005",
+              "row_id": "r02",
+              "column_id": "row",
+              "token": "٢",
+              "region": [
+                213.666672,
+                690.0,
+                221.333344,
+                703.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 5,
+              "annotation_id": "persian_rezaeian_2012_p7:n006",
+              "row_id": "r02",
+              "column_id": "count",
+              "token": "١٨٩",
+              "region": [
+                361.333344,
+                690.0,
+                378.333344,
+                703.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 4,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 6,
+              "annotation_id": "persian_rezaeian_2012_p7:n007",
+              "row_id": "r03",
+              "column_id": "row",
+              "token": "٣",
+              "region": [
+                213.666672,
+                671.0,
+                221.333344,
+                684.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 7,
+              "annotation_id": "persian_rezaeian_2012_p7:n008",
+              "row_id": "r03",
+              "column_id": "count",
+              "token": "١٨٧",
+              "region": [
+                361.333344,
+                671.0,
+                378.333344,
+                684.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 6,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 8,
+              "annotation_id": "persian_rezaeian_2012_p7:n009",
+              "row_id": "r04",
+              "column_id": "row",
+              "token": "٤",
+              "region": [
+                213.666672,
+                652.0,
+                221.333344,
+                665.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 9,
+              "annotation_id": "persian_rezaeian_2012_p7:n010",
+              "row_id": "r04",
+              "column_id": "count",
+              "token": "١٨٣",
+              "region": [
+                361.333344,
+                652.0,
+                378.333344,
+                665.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 8,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 10,
+              "annotation_id": "persian_rezaeian_2012_p7:n011",
+              "row_id": "r05",
+              "column_id": "row",
+              "token": "٥",
+              "region": [
+                213.666672,
+                633.0,
+                221.333344,
+                646.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 11,
+              "annotation_id": "persian_rezaeian_2012_p7:n012",
+              "row_id": "r05",
+              "column_id": "count",
+              "token": "١٨٢",
+              "region": [
+                361.333344,
+                633.0,
+                378.333344,
+                646.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 10,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 12,
+              "annotation_id": "persian_rezaeian_2012_p7:n013",
+              "row_id": "r06",
+              "column_id": "row",
+              "token": "٦",
+              "region": [
+                213.666672,
+                614.333313,
+                221.333344,
+                627.666626
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 13,
+              "annotation_id": "persian_rezaeian_2012_p7:n014",
+              "row_id": "r06",
+              "column_id": "count",
+              "token": "١٨٢",
+              "region": [
+                361.333344,
+                614.333313,
+                378.333344,
+                627.666626
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 12,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 14,
+              "annotation_id": "persian_rezaeian_2012_p7:n015",
+              "row_id": "r07",
+              "column_id": "row",
+              "token": "٧",
+              "region": [
+                213.666672,
+                595.333313,
+                221.333344,
+                609.0
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 15,
+              "annotation_id": "persian_rezaeian_2012_p7:n016",
+              "row_id": "r07",
+              "column_id": "count",
+              "token": "١٤٢",
+              "region": [
+                361.333344,
+                595.333313,
+                378.333344,
+                609.0
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 14,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 16,
+              "annotation_id": "persian_rezaeian_2012_p7:n017",
+              "row_id": "r08",
+              "column_id": "row",
+              "token": "٨",
+              "region": [
+                213.666672,
+                576.333313,
+                221.333344,
+                590.0
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 17,
+              "annotation_id": "persian_rezaeian_2012_p7:n018",
+              "row_id": "r08",
+              "column_id": "count",
+              "token": "١٣٩",
+              "region": [
+                361.333344,
+                576.333313,
+                378.333344,
+                590.0
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 16,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 18,
+              "annotation_id": "persian_rezaeian_2012_p7:n019",
+              "row_id": "r09",
+              "column_id": "row",
+              "token": "٩",
+              "region": [
+                213.666672,
+                557.333313,
+                221.333344,
+                571.0
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 19,
+              "annotation_id": "persian_rezaeian_2012_p7:n020",
+              "row_id": "r09",
+              "column_id": "count",
+              "token": "١١٣",
+              "region": [
+                361.333344,
+                557.333313,
+                378.333344,
+                571.0
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 18,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 20,
+              "annotation_id": "persian_rezaeian_2012_p7:n021",
+              "row_id": "r10",
+              "column_id": "row",
+              "token": "١٠",
+              "region": [
+                211.333344,
+                538.333313,
+                223.0,
+                552.0
+              ],
+              "expected_header_region": [
+                198,
+                725.5,
+                234.5,
+                752.5
+              ],
+              "prediction_index": 19,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 21,
+              "annotation_id": "persian_rezaeian_2012_p7:n022",
+              "row_id": "r10",
+              "column_id": "count",
+              "token": "١٠٤",
+              "region": [
+                361.333344,
+                538.333313,
+                378.333344,
+                552.0
+              ],
+              "expected_header_region": [
+                341.5,
+                725.5,
+                397,
+                752.5
+              ],
+              "prediction_index": 20,
+              "candidate_outcome": "missing_correct_candidate"
+            }
+          ]
+        }
+      }
+    },
+    "english_cdc_nndss_2023_p1": {
+      "logistic": {
+        "counts": {
+          "tp": 0,
+          "fp": 13,
+          "fn": 62,
+          "predictions_matched": 17,
+          "predictions_unmatched": 6,
+          "fragment_matched": 1,
+          "fragment_assigned": 1,
+          "fragment_missing": 1
+        },
+        "denominators": {
+          "annotations": 68,
+          "table_cells": 62,
+          "non_table": 4,
+          "label_fragments": 2,
+          "predictions": 23,
+          "matched_annotations": 17,
+          "assignments": 14
+        },
+        "metrics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "annotation_coverage": 0.25,
+          "f1": 0.0
+        },
+        "matching": {
+          "pairs": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              7,
+              15
+            ],
+            [
+              9,
+              19
+            ],
+            [
+              11,
+              25
+            ],
+            [
+              12,
+              29
+            ],
+            [
+              13,
+              33
+            ],
+            [
+              14,
+              35
+            ],
+            [
+              15,
+              37
+            ],
+            [
+              16,
+              39
+            ],
+            [
+              17,
+              41
+            ],
+            [
+              19,
+              55
+            ],
+            [
+              20,
+              59
+            ],
+            [
+              21,
+              63
+            ],
+            [
+              22,
+              67
+            ]
+          ],
+          "prediction_status": {
+            "0": "matched",
+            "1": "matched",
+            "2": "unmatched",
+            "3": "matched",
+            "4": "unmatched",
+            "5": "matched",
+            "6": "unmatched",
+            "7": "matched",
+            "8": "unmatched",
+            "9": "matched",
+            "10": "unmatched",
+            "11": "matched",
+            "12": "matched",
+            "13": "matched",
+            "14": "matched",
+            "15": "matched",
+            "16": "matched",
+            "17": "matched",
+            "18": "unmatched",
+            "19": "matched",
+            "20": "matched",
+            "21": "matched",
+            "22": "matched"
+          },
+          "annotation_status": {
+            "0": "unmatched",
+            "1": "unmatched",
+            "2": "matched",
+            "3": "matched",
+            "4": "unmatched",
+            "5": "unmatched",
+            "6": "unmatched",
+            "7": "matched",
+            "8": "unmatched",
+            "9": "unmatched",
+            "10": "unmatched",
+            "11": "matched",
+            "12": "unmatched",
+            "13": "unmatched",
+            "14": "unmatched",
+            "15": "matched",
+            "16": "unmatched",
+            "17": "unmatched",
+            "18": "unmatched",
+            "19": "matched",
+            "20": "unmatched",
+            "21": "unmatched",
+            "22": "unmatched",
+            "23": "unmatched",
+            "24": "unmatched",
+            "25": "matched",
+            "26": "unmatched",
+            "27": "unmatched",
+            "28": "unmatched",
+            "29": "matched",
+            "30": "unmatched",
+            "31": "unmatched",
+            "32": "unmatched",
+            "33": "matched",
+            "34": "unmatched",
+            "35": "matched",
+            "36": "unmatched",
+            "37": "matched",
+            "38": "unmatched",
+            "39": "matched",
+            "40": "unmatched",
+            "41": "matched",
+            "42": "unmatched",
+            "43": "unmatched",
+            "44": "unmatched",
+            "45": "unmatched",
+            "46": "unmatched",
+            "47": "unmatched",
+            "48": "unmatched",
+            "49": "unmatched",
+            "50": "unmatched",
+            "51": "unmatched",
+            "52": "unmatched",
+            "53": "unmatched",
+            "54": "unmatched",
+            "55": "matched",
+            "56": "unmatched",
+            "57": "unmatched",
+            "58": "unmatched",
+            "59": "matched",
+            "60": "unmatched",
+            "61": "unmatched",
+            "62": "unmatched",
+            "63": "matched",
+            "64": "unmatched",
+            "65": "unmatched",
+            "66": "unmatched",
+            "67": "matched"
+          }
+        },
+        "details": [
+          {
+            "prediction_index": 0,
+            "annotation_index": 2,
+            "outcome": "non_table_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 1,
+            "annotation_index": 3,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 2,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 3,
+            "annotation_index": 7,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 4,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 5,
+            "annotation_index": 11,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 6,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 7,
+            "annotation_index": 15,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 8,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 9,
+            "annotation_index": 19,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 10,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 11,
+            "annotation_index": 25,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 12,
+            "annotation_index": 29,
+            "outcome": "wrong_assignment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 13,
+            "annotation_index": 33,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 14,
+            "annotation_index": 35,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 15,
+            "annotation_index": 37,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 16,
+            "annotation_index": 39,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 17,
+            "annotation_index": 41,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 18,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 19,
+            "annotation_index": 55,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 20,
+            "annotation_index": 59,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 21,
+            "annotation_index": 63,
+            "outcome": "label_fragment",
+            "header_status": "unmatched"
+          },
+          {
+            "prediction_index": 22,
+            "annotation_index": 67,
+            "outcome": "non_table_abstention",
+            "header_status": "abstained"
+          }
+        ],
+        "non_table_fp": 1,
+        "candidate_recall": {
+          "counts": {
+            "missing_correct_candidate": 14,
+            "missing_observation": 48
+          },
+          "denominator": 62,
+          "available": 0,
+          "evidence": [
+            {
+              "annotation_index": 3,
+              "annotation_id": "english_cdc_nndss_2023_p1:n004",
+              "row_id": "r03",
+              "column_id": "count",
+              "token": "150",
+              "region": [
+                458.25,
+                659.119,
+                470.76,
+                667.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 1,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 4,
+              "annotation_id": "english_cdc_nndss_2023_p1:n005",
+              "row_id": "r03",
+              "column_id": "rate",
+              "token": "0.04",
+              "region": [
+                567.9,
+                659.119,
+                581.821,
+                667.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 5,
+              "annotation_id": "english_cdc_nndss_2023_p1:n006",
+              "row_id": "r05",
+              "column_id": "count",
+              "token": "7",
+              "region": [
+                465.25,
+                633.119,
+                470.753,
+                641.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 6,
+              "annotation_id": "english_cdc_nndss_2023_p1:n007",
+              "row_id": "r05",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                633.119,
+                581.821,
+                641.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 7,
+              "annotation_id": "english_cdc_nndss_2023_p1:n008",
+              "row_id": "r08",
+              "column_id": "count",
+              "token": "20",
+              "region": [
+                461.75,
+                594.119,
+                470.757,
+                602.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 3,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 8,
+              "annotation_id": "english_cdc_nndss_2023_p1:n009",
+              "row_id": "r08",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                594.119,
+                581.821,
+                602.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 9,
+              "annotation_id": "english_cdc_nndss_2023_p1:n010",
+              "row_id": "r09",
+              "column_id": "count",
+              "token": "7",
+              "region": [
+                465.25,
+                581.119,
+                470.753,
+                589.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 10,
+              "annotation_id": "english_cdc_nndss_2023_p1:n011",
+              "row_id": "r09",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                581.119,
+                581.821,
+                589.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 11,
+              "annotation_id": "english_cdc_nndss_2023_p1:n012",
+              "row_id": "r11",
+              "column_id": "count",
+              "token": "34",
+              "region": [
+                461.75,
+                555.119,
+                470.757,
+                563.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 5,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 12,
+              "annotation_id": "english_cdc_nndss_2023_p1:n013",
+              "row_id": "r11",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                555.119,
+                581.821,
+                563.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 13,
+              "annotation_id": "english_cdc_nndss_2023_p1:n014",
+              "row_id": "r12",
+              "column_id": "count",
+              "token": "1",
+              "region": [
+                465.25,
+                542.119,
+                470.753,
+                550.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 14,
+              "annotation_id": "english_cdc_nndss_2023_p1:n015",
+              "row_id": "r12",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                542.119,
+                581.821,
+                550.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 15,
+              "annotation_id": "english_cdc_nndss_2023_p1:n016",
+              "row_id": "r14",
+              "column_id": "count",
+              "token": "47",
+              "region": [
+                461.75,
+                516.119,
+                470.757,
+                524.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 7,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 16,
+              "annotation_id": "english_cdc_nndss_2023_p1:n017",
+              "row_id": "r14",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                516.119,
+                581.821,
+                524.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 17,
+              "annotation_id": "english_cdc_nndss_2023_p1:n018",
+              "row_id": "r15",
+              "column_id": "count",
+              "token": "2",
+              "region": [
+                465.25,
+                503.118,
+                470.753,
+                511.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 18,
+              "annotation_id": "english_cdc_nndss_2023_p1:n019",
+              "row_id": "r15",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                503.118,
+                581.821,
+                511.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 19,
+              "annotation_id": "english_cdc_nndss_2023_p1:n020",
+              "row_id": "r17",
+              "column_id": "count",
+              "token": "14",
+              "region": [
+                461.75,
+                477.118,
+                470.757,
+                485.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 9,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 20,
+              "annotation_id": "english_cdc_nndss_2023_p1:n021",
+              "row_id": "r17",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                477.118,
+                581.821,
+                485.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 21,
+              "annotation_id": "english_cdc_nndss_2023_p1:n022",
+              "row_id": "r18",
+              "column_id": "count",
+              "token": "7",
+              "region": [
+                465.25,
+                464.118,
+                470.753,
+                472.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 22,
+              "annotation_id": "english_cdc_nndss_2023_p1:n023",
+              "row_id": "r18",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                464.118,
+                581.821,
+                472.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 23,
+              "annotation_id": "english_cdc_nndss_2023_p1:n024",
+              "row_id": "r20",
+              "column_id": "count",
+              "token": "1,791",
+              "region": [
+                453.33,
+                438.118,
+                470.755,
+                446.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 24,
+              "annotation_id": "english_cdc_nndss_2023_p1:n025",
+              "row_id": "r20",
+              "column_id": "rate",
+              "token": "0.53",
+              "region": [
+                567.9,
+                438.118,
+                581.821,
+                446.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 25,
+              "annotation_id": "english_cdc_nndss_2023_p1:n026",
+              "row_id": "r21",
+              "column_id": "count",
+              "token": "839",
+              "region": [
+                458.25,
+                425.118,
+                470.76,
+                433.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 11,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 26,
+              "annotation_id": "english_cdc_nndss_2023_p1:n027",
+              "row_id": "r21",
+              "column_id": "rate",
+              "token": "0.25",
+              "region": [
+                567.9,
+                425.118,
+                581.821,
+                433.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 27,
+              "annotation_id": "english_cdc_nndss_2023_p1:n028",
+              "row_id": "r26",
+              "column_id": "count",
+              "token": "3,116",
+              "region": [
+                453.33,
+                360.118,
+                470.755,
+                368.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 28,
+              "annotation_id": "english_cdc_nndss_2023_p1:n029",
+              "row_id": "r26",
+              "column_id": "rate",
+              "token": "1.08",
+              "region": [
+                567.9,
+                360.118,
+                581.821,
+                368.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 29,
+              "annotation_id": "english_cdc_nndss_2023_p1:n030",
+              "row_id": "r27",
+              "column_id": "count",
+              "token": "470",
+              "region": [
+                458.25,
+                347.118,
+                470.76,
+                355.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 12,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 30,
+              "annotation_id": "english_cdc_nndss_2023_p1:n031",
+              "row_id": "r27",
+              "column_id": "rate",
+              "token": "0.16",
+              "region": [
+                567.9,
+                347.118,
+                581.821,
+                355.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 31,
+              "annotation_id": "english_cdc_nndss_2023_p1:n032",
+              "row_id": "r28",
+              "column_id": "count",
+              "token": "3,586",
+              "region": [
+                453.33,
+                334.118,
+                470.755,
+                342.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 32,
+              "annotation_id": "english_cdc_nndss_2023_p1:n033",
+              "row_id": "r28",
+              "column_id": "rate",
+              "token": "1.24",
+              "region": [
+                567.9,
+                334.118,
+                581.821,
+                342.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 33,
+              "annotation_id": "english_cdc_nndss_2023_p1:n034",
+              "row_id": "r30",
+              "column_id": "count",
+              "token": "17",
+              "region": [
+                461.75,
+                308.118,
+                470.757,
+                316.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 13,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 34,
+              "annotation_id": "english_cdc_nndss_2023_p1:n035",
+              "row_id": "r30",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                308.118,
+                581.821,
+                316.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 35,
+              "annotation_id": "english_cdc_nndss_2023_p1:n036",
+              "row_id": "r31",
+              "column_id": "count",
+              "token": "174",
+              "region": [
+                458.25,
+                295.118,
+                470.76,
+                303.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 14,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 36,
+              "annotation_id": "english_cdc_nndss_2023_p1:n037",
+              "row_id": "r31",
+              "column_id": "rate",
+              "token": "4.77",
+              "region": [
+                567.9,
+                295.118,
+                581.821,
+                303.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 37,
+              "annotation_id": "english_cdc_nndss_2023_p1:n038",
+              "row_id": "r32",
+              "column_id": "count",
+              "token": "14",
+              "region": [
+                461.75,
+                282.118,
+                470.757,
+                290.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 15,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 38,
+              "annotation_id": "english_cdc_nndss_2023_p1:n039",
+              "row_id": "r32",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                282.118,
+                581.821,
+                290.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 39,
+              "annotation_id": "english_cdc_nndss_2023_p1:n040",
+              "row_id": "r33",
+              "column_id": "count",
+              "token": "205",
+              "region": [
+                458.25,
+                269.118,
+                470.76,
+                277.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 16,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 40,
+              "annotation_id": "english_cdc_nndss_2023_p1:n041",
+              "row_id": "r33",
+              "column_id": "rate",
+              "token": "0.06",
+              "region": [
+                567.9,
+                269.118,
+                581.821,
+                277.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 41,
+              "annotation_id": "english_cdc_nndss_2023_p1:n042",
+              "row_id": "r34",
+              "column_id": "count",
+              "token": "145",
+              "region": [
+                458.25,
+                256.118,
+                470.76,
+                264.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 17,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 42,
+              "annotation_id": "english_cdc_nndss_2023_p1:n043",
+              "row_id": "r34",
+              "column_id": "rate",
+              "token": "0.04",
+              "region": [
+                567.9,
+                256.118,
+                581.821,
+                264.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 43,
+              "annotation_id": "english_cdc_nndss_2023_p1:n044",
+              "row_id": "r35",
+              "column_id": "count",
+              "token": "81,547",
+              "region": [
+                449.83,
+                243.119,
+                470.758,
+                251.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 44,
+              "annotation_id": "english_cdc_nndss_2023_p1:n045",
+              "row_id": "r35",
+              "column_id": "rate",
+              "token": "24.35",
+              "region": [
+                564.39,
+                243.119,
+                581.814,
+                251.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 45,
+              "annotation_id": "english_cdc_nndss_2023_p1:n046",
+              "row_id": "r37",
+              "column_id": "count",
+              "token": "3,200",
+              "region": [
+                453.33,
+                217.119,
+                470.755,
+                225.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 46,
+              "annotation_id": "english_cdc_nndss_2023_p1:n047",
+              "row_id": "r37",
+              "column_id": "rate",
+              "token": "1.04",
+              "region": [
+                567.9,
+                217.119,
+                581.821,
+                225.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 47,
+              "annotation_id": "english_cdc_nndss_2023_p1:n048",
+              "row_id": "r38",
+              "column_id": "count",
+              "token": "4,366",
+              "region": [
+                453.33,
+                204.119,
+                470.755,
+                212.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 48,
+              "annotation_id": "english_cdc_nndss_2023_p1:n049",
+              "row_id": "r38",
+              "column_id": "rate",
+              "token": "1.30",
+              "region": [
+                567.9,
+                204.119,
+                581.821,
+                212.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 49,
+              "annotation_id": "english_cdc_nndss_2023_p1:n050",
+              "row_id": "r39",
+              "column_id": "count",
+              "token": "6,910",
+              "region": [
+                453.33,
+                191.119,
+                470.755,
+                199.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 50,
+              "annotation_id": "english_cdc_nndss_2023_p1:n051",
+              "row_id": "r39",
+              "column_id": "rate",
+              "token": "2.50",
+              "region": [
+                567.9,
+                191.119,
+                581.821,
+                199.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 51,
+              "annotation_id": "english_cdc_nndss_2023_p1:n052",
+              "row_id": "r40",
+              "column_id": "count",
+              "token": "4",
+              "region": [
+                465.25,
+                178.119,
+                470.753,
+                186.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 52,
+              "annotation_id": "english_cdc_nndss_2023_p1:n053",
+              "row_id": "r40",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                178.119,
+                581.821,
+                186.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 53,
+              "annotation_id": "english_cdc_nndss_2023_p1:n054",
+              "row_id": "r41",
+              "column_id": "count",
+              "token": "1,648,444",
+              "region": [
+                441.41,
+                165.119,
+                470.755,
+                173.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 54,
+              "annotation_id": "english_cdc_nndss_2023_p1:n055",
+              "row_id": "r41",
+              "column_id": "rate",
+              "token": "492.20",
+              "region": [
+                560.89,
+                165.119,
+                581.818,
+                173.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 55,
+              "annotation_id": "english_cdc_nndss_2023_p1:n056",
+              "row_id": "r42",
+              "column_id": "count",
+              "token": "19",
+              "region": [
+                461.75,
+                152.119,
+                470.757,
+                160.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 19,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 56,
+              "annotation_id": "english_cdc_nndss_2023_p1:n057",
+              "row_id": "r42",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                152.119,
+                581.821,
+                160.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 57,
+              "annotation_id": "english_cdc_nndss_2023_p1:n058",
+              "row_id": "r44",
+              "column_id": "count",
+              "token": "20,685",
+              "region": [
+                449.83,
+                126.118,
+                470.758,
+                134.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 58,
+              "annotation_id": "english_cdc_nndss_2023_p1:n059",
+              "row_id": "r44",
+              "column_id": "rate",
+              "token": "14.65",
+              "region": [
+                564.39,
+                126.118,
+                581.814,
+                134.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 59,
+              "annotation_id": "english_cdc_nndss_2023_p1:n060",
+              "row_id": "r45",
+              "column_id": "count",
+              "token": "327",
+              "region": [
+                458.25,
+                113.118,
+                470.76,
+                121.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 20,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 60,
+              "annotation_id": "english_cdc_nndss_2023_p1:n061",
+              "row_id": "r45",
+              "column_id": "rate",
+              "token": "0.23",
+              "region": [
+                567.9,
+                113.118,
+                581.821,
+                121.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 61,
+              "annotation_id": "english_cdc_nndss_2023_p1:n062",
+              "row_id": "r46",
+              "column_id": "count",
+              "token": "21,012",
+              "region": [
+                449.83,
+                100.118,
+                470.758,
+                108.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 62,
+              "annotation_id": "english_cdc_nndss_2023_p1:n063",
+              "row_id": "r46",
+              "column_id": "rate",
+              "token": "14.88",
+              "region": [
+                564.39,
+                100.118,
+                581.814,
+                108.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 65,
+              "annotation_id": "english_cdc_nndss_2023_p1:n066",
+              "row_id": "r48",
+              "column_id": "count",
+              "token": "4,896,251",
+              "region": [
+                441.41,
+                74.118,
+                470.755,
+                82.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 66,
+              "annotation_id": "english_cdc_nndss_2023_p1:n067",
+              "row_id": "r48",
+              "column_id": "rate",
+              "token": "1706.69",
+              "region": [
+                557.39,
+                74.118,
+                581.822,
+                82.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            }
+          ]
+        }
+      },
+      "baseline": {
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 62,
+          "predictions_matched": 17,
+          "predictions_unmatched": 6,
+          "fragment_matched": 1,
+          "fragment_abstained": 1,
+          "fragment_missing": 1
+        },
+        "denominators": {
+          "annotations": 68,
+          "table_cells": 62,
+          "non_table": 4,
+          "label_fragments": 2,
+          "predictions": 23,
+          "matched_annotations": 17,
+          "assignments": 0
+        },
+        "metrics": {
+          "precision": null,
+          "recall": 0.0,
+          "annotation_coverage": 0.25,
+          "f1": 0.0
+        },
+        "matching": {
+          "pairs": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              7,
+              15
+            ],
+            [
+              9,
+              19
+            ],
+            [
+              11,
+              25
+            ],
+            [
+              12,
+              29
+            ],
+            [
+              13,
+              33
+            ],
+            [
+              14,
+              35
+            ],
+            [
+              15,
+              37
+            ],
+            [
+              16,
+              39
+            ],
+            [
+              17,
+              41
+            ],
+            [
+              19,
+              55
+            ],
+            [
+              20,
+              59
+            ],
+            [
+              21,
+              63
+            ],
+            [
+              22,
+              67
+            ]
+          ],
+          "prediction_status": {
+            "0": "matched",
+            "1": "matched",
+            "2": "unmatched",
+            "3": "matched",
+            "4": "unmatched",
+            "5": "matched",
+            "6": "unmatched",
+            "7": "matched",
+            "8": "unmatched",
+            "9": "matched",
+            "10": "unmatched",
+            "11": "matched",
+            "12": "matched",
+            "13": "matched",
+            "14": "matched",
+            "15": "matched",
+            "16": "matched",
+            "17": "matched",
+            "18": "unmatched",
+            "19": "matched",
+            "20": "matched",
+            "21": "matched",
+            "22": "matched"
+          },
+          "annotation_status": {
+            "0": "unmatched",
+            "1": "unmatched",
+            "2": "matched",
+            "3": "matched",
+            "4": "unmatched",
+            "5": "unmatched",
+            "6": "unmatched",
+            "7": "matched",
+            "8": "unmatched",
+            "9": "unmatched",
+            "10": "unmatched",
+            "11": "matched",
+            "12": "unmatched",
+            "13": "unmatched",
+            "14": "unmatched",
+            "15": "matched",
+            "16": "unmatched",
+            "17": "unmatched",
+            "18": "unmatched",
+            "19": "matched",
+            "20": "unmatched",
+            "21": "unmatched",
+            "22": "unmatched",
+            "23": "unmatched",
+            "24": "unmatched",
+            "25": "matched",
+            "26": "unmatched",
+            "27": "unmatched",
+            "28": "unmatched",
+            "29": "matched",
+            "30": "unmatched",
+            "31": "unmatched",
+            "32": "unmatched",
+            "33": "matched",
+            "34": "unmatched",
+            "35": "matched",
+            "36": "unmatched",
+            "37": "matched",
+            "38": "unmatched",
+            "39": "matched",
+            "40": "unmatched",
+            "41": "matched",
+            "42": "unmatched",
+            "43": "unmatched",
+            "44": "unmatched",
+            "45": "unmatched",
+            "46": "unmatched",
+            "47": "unmatched",
+            "48": "unmatched",
+            "49": "unmatched",
+            "50": "unmatched",
+            "51": "unmatched",
+            "52": "unmatched",
+            "53": "unmatched",
+            "54": "unmatched",
+            "55": "matched",
+            "56": "unmatched",
+            "57": "unmatched",
+            "58": "unmatched",
+            "59": "matched",
+            "60": "unmatched",
+            "61": "unmatched",
+            "62": "unmatched",
+            "63": "matched",
+            "64": "unmatched",
+            "65": "unmatched",
+            "66": "unmatched",
+            "67": "matched"
+          }
+        },
+        "details": [
+          {
+            "prediction_index": 0,
+            "annotation_index": 2,
+            "outcome": "non_table_abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 1,
+            "annotation_index": 3,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 2,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 3,
+            "annotation_index": 7,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 4,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 5,
+            "annotation_index": 11,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 6,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 7,
+            "annotation_index": 15,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 8,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 9,
+            "annotation_index": 19,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 10,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 11,
+            "annotation_index": 25,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 12,
+            "annotation_index": 29,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 13,
+            "annotation_index": 33,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 14,
+            "annotation_index": 35,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 15,
+            "annotation_index": 37,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 16,
+            "annotation_index": 39,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 17,
+            "annotation_index": 41,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 18,
+            "annotation_index": null,
+            "outcome": "unmatched",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 19,
+            "annotation_index": 55,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 20,
+            "annotation_index": 59,
+            "outcome": "abstention",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 21,
+            "annotation_index": 63,
+            "outcome": "label_fragment",
+            "header_status": "abstained"
+          },
+          {
+            "prediction_index": 22,
+            "annotation_index": 67,
+            "outcome": "non_table_abstention",
+            "header_status": "abstained"
+          }
+        ],
+        "non_table_fp": 0,
+        "candidate_recall": {
+          "counts": {
+            "missing_correct_candidate": 14,
+            "missing_observation": 48
+          },
+          "denominator": 62,
+          "available": 0,
+          "evidence": [
+            {
+              "annotation_index": 3,
+              "annotation_id": "english_cdc_nndss_2023_p1:n004",
+              "row_id": "r03",
+              "column_id": "count",
+              "token": "150",
+              "region": [
+                458.25,
+                659.119,
+                470.76,
+                667.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 1,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 4,
+              "annotation_id": "english_cdc_nndss_2023_p1:n005",
+              "row_id": "r03",
+              "column_id": "rate",
+              "token": "0.04",
+              "region": [
+                567.9,
+                659.119,
+                581.821,
+                667.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 5,
+              "annotation_id": "english_cdc_nndss_2023_p1:n006",
+              "row_id": "r05",
+              "column_id": "count",
+              "token": "7",
+              "region": [
+                465.25,
+                633.119,
+                470.753,
+                641.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 6,
+              "annotation_id": "english_cdc_nndss_2023_p1:n007",
+              "row_id": "r05",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                633.119,
+                581.821,
+                641.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 7,
+              "annotation_id": "english_cdc_nndss_2023_p1:n008",
+              "row_id": "r08",
+              "column_id": "count",
+              "token": "20",
+              "region": [
+                461.75,
+                594.119,
+                470.757,
+                602.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 3,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 8,
+              "annotation_id": "english_cdc_nndss_2023_p1:n009",
+              "row_id": "r08",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                594.119,
+                581.821,
+                602.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 9,
+              "annotation_id": "english_cdc_nndss_2023_p1:n010",
+              "row_id": "r09",
+              "column_id": "count",
+              "token": "7",
+              "region": [
+                465.25,
+                581.119,
+                470.753,
+                589.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 10,
+              "annotation_id": "english_cdc_nndss_2023_p1:n011",
+              "row_id": "r09",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                581.119,
+                581.821,
+                589.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 11,
+              "annotation_id": "english_cdc_nndss_2023_p1:n012",
+              "row_id": "r11",
+              "column_id": "count",
+              "token": "34",
+              "region": [
+                461.75,
+                555.119,
+                470.757,
+                563.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 5,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 12,
+              "annotation_id": "english_cdc_nndss_2023_p1:n013",
+              "row_id": "r11",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                555.119,
+                581.821,
+                563.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 13,
+              "annotation_id": "english_cdc_nndss_2023_p1:n014",
+              "row_id": "r12",
+              "column_id": "count",
+              "token": "1",
+              "region": [
+                465.25,
+                542.119,
+                470.753,
+                550.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 14,
+              "annotation_id": "english_cdc_nndss_2023_p1:n015",
+              "row_id": "r12",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                542.119,
+                581.821,
+                550.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 15,
+              "annotation_id": "english_cdc_nndss_2023_p1:n016",
+              "row_id": "r14",
+              "column_id": "count",
+              "token": "47",
+              "region": [
+                461.75,
+                516.119,
+                470.757,
+                524.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 7,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 16,
+              "annotation_id": "english_cdc_nndss_2023_p1:n017",
+              "row_id": "r14",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                516.119,
+                581.821,
+                524.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 17,
+              "annotation_id": "english_cdc_nndss_2023_p1:n018",
+              "row_id": "r15",
+              "column_id": "count",
+              "token": "2",
+              "region": [
+                465.25,
+                503.118,
+                470.753,
+                511.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 18,
+              "annotation_id": "english_cdc_nndss_2023_p1:n019",
+              "row_id": "r15",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                503.118,
+                581.821,
+                511.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 19,
+              "annotation_id": "english_cdc_nndss_2023_p1:n020",
+              "row_id": "r17",
+              "column_id": "count",
+              "token": "14",
+              "region": [
+                461.75,
+                477.118,
+                470.757,
+                485.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 9,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 20,
+              "annotation_id": "english_cdc_nndss_2023_p1:n021",
+              "row_id": "r17",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                477.118,
+                581.821,
+                485.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 21,
+              "annotation_id": "english_cdc_nndss_2023_p1:n022",
+              "row_id": "r18",
+              "column_id": "count",
+              "token": "7",
+              "region": [
+                465.25,
+                464.118,
+                470.753,
+                472.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 22,
+              "annotation_id": "english_cdc_nndss_2023_p1:n023",
+              "row_id": "r18",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                464.118,
+                581.821,
+                472.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 23,
+              "annotation_id": "english_cdc_nndss_2023_p1:n024",
+              "row_id": "r20",
+              "column_id": "count",
+              "token": "1,791",
+              "region": [
+                453.33,
+                438.118,
+                470.755,
+                446.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 24,
+              "annotation_id": "english_cdc_nndss_2023_p1:n025",
+              "row_id": "r20",
+              "column_id": "rate",
+              "token": "0.53",
+              "region": [
+                567.9,
+                438.118,
+                581.821,
+                446.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 25,
+              "annotation_id": "english_cdc_nndss_2023_p1:n026",
+              "row_id": "r21",
+              "column_id": "count",
+              "token": "839",
+              "region": [
+                458.25,
+                425.118,
+                470.76,
+                433.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 11,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 26,
+              "annotation_id": "english_cdc_nndss_2023_p1:n027",
+              "row_id": "r21",
+              "column_id": "rate",
+              "token": "0.25",
+              "region": [
+                567.9,
+                425.118,
+                581.821,
+                433.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 27,
+              "annotation_id": "english_cdc_nndss_2023_p1:n028",
+              "row_id": "r26",
+              "column_id": "count",
+              "token": "3,116",
+              "region": [
+                453.33,
+                360.118,
+                470.755,
+                368.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 28,
+              "annotation_id": "english_cdc_nndss_2023_p1:n029",
+              "row_id": "r26",
+              "column_id": "rate",
+              "token": "1.08",
+              "region": [
+                567.9,
+                360.118,
+                581.821,
+                368.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 29,
+              "annotation_id": "english_cdc_nndss_2023_p1:n030",
+              "row_id": "r27",
+              "column_id": "count",
+              "token": "470",
+              "region": [
+                458.25,
+                347.118,
+                470.76,
+                355.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 12,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 30,
+              "annotation_id": "english_cdc_nndss_2023_p1:n031",
+              "row_id": "r27",
+              "column_id": "rate",
+              "token": "0.16",
+              "region": [
+                567.9,
+                347.118,
+                581.821,
+                355.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 31,
+              "annotation_id": "english_cdc_nndss_2023_p1:n032",
+              "row_id": "r28",
+              "column_id": "count",
+              "token": "3,586",
+              "region": [
+                453.33,
+                334.118,
+                470.755,
+                342.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 32,
+              "annotation_id": "english_cdc_nndss_2023_p1:n033",
+              "row_id": "r28",
+              "column_id": "rate",
+              "token": "1.24",
+              "region": [
+                567.9,
+                334.118,
+                581.821,
+                342.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 33,
+              "annotation_id": "english_cdc_nndss_2023_p1:n034",
+              "row_id": "r30",
+              "column_id": "count",
+              "token": "17",
+              "region": [
+                461.75,
+                308.118,
+                470.757,
+                316.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 13,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 34,
+              "annotation_id": "english_cdc_nndss_2023_p1:n035",
+              "row_id": "r30",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                308.118,
+                581.821,
+                316.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 35,
+              "annotation_id": "english_cdc_nndss_2023_p1:n036",
+              "row_id": "r31",
+              "column_id": "count",
+              "token": "174",
+              "region": [
+                458.25,
+                295.118,
+                470.76,
+                303.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 14,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 36,
+              "annotation_id": "english_cdc_nndss_2023_p1:n037",
+              "row_id": "r31",
+              "column_id": "rate",
+              "token": "4.77",
+              "region": [
+                567.9,
+                295.118,
+                581.821,
+                303.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 37,
+              "annotation_id": "english_cdc_nndss_2023_p1:n038",
+              "row_id": "r32",
+              "column_id": "count",
+              "token": "14",
+              "region": [
+                461.75,
+                282.118,
+                470.757,
+                290.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 15,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 38,
+              "annotation_id": "english_cdc_nndss_2023_p1:n039",
+              "row_id": "r32",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                282.118,
+                581.821,
+                290.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 39,
+              "annotation_id": "english_cdc_nndss_2023_p1:n040",
+              "row_id": "r33",
+              "column_id": "count",
+              "token": "205",
+              "region": [
+                458.25,
+                269.118,
+                470.76,
+                277.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 16,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 40,
+              "annotation_id": "english_cdc_nndss_2023_p1:n041",
+              "row_id": "r33",
+              "column_id": "rate",
+              "token": "0.06",
+              "region": [
+                567.9,
+                269.118,
+                581.821,
+                277.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 41,
+              "annotation_id": "english_cdc_nndss_2023_p1:n042",
+              "row_id": "r34",
+              "column_id": "count",
+              "token": "145",
+              "region": [
+                458.25,
+                256.118,
+                470.76,
+                264.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 17,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 42,
+              "annotation_id": "english_cdc_nndss_2023_p1:n043",
+              "row_id": "r34",
+              "column_id": "rate",
+              "token": "0.04",
+              "region": [
+                567.9,
+                256.118,
+                581.821,
+                264.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 43,
+              "annotation_id": "english_cdc_nndss_2023_p1:n044",
+              "row_id": "r35",
+              "column_id": "count",
+              "token": "81,547",
+              "region": [
+                449.83,
+                243.119,
+                470.758,
+                251.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 44,
+              "annotation_id": "english_cdc_nndss_2023_p1:n045",
+              "row_id": "r35",
+              "column_id": "rate",
+              "token": "24.35",
+              "region": [
+                564.39,
+                243.119,
+                581.814,
+                251.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 45,
+              "annotation_id": "english_cdc_nndss_2023_p1:n046",
+              "row_id": "r37",
+              "column_id": "count",
+              "token": "3,200",
+              "region": [
+                453.33,
+                217.119,
+                470.755,
+                225.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 46,
+              "annotation_id": "english_cdc_nndss_2023_p1:n047",
+              "row_id": "r37",
+              "column_id": "rate",
+              "token": "1.04",
+              "region": [
+                567.9,
+                217.119,
+                581.821,
+                225.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 47,
+              "annotation_id": "english_cdc_nndss_2023_p1:n048",
+              "row_id": "r38",
+              "column_id": "count",
+              "token": "4,366",
+              "region": [
+                453.33,
+                204.119,
+                470.755,
+                212.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 48,
+              "annotation_id": "english_cdc_nndss_2023_p1:n049",
+              "row_id": "r38",
+              "column_id": "rate",
+              "token": "1.30",
+              "region": [
+                567.9,
+                204.119,
+                581.821,
+                212.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 49,
+              "annotation_id": "english_cdc_nndss_2023_p1:n050",
+              "row_id": "r39",
+              "column_id": "count",
+              "token": "6,910",
+              "region": [
+                453.33,
+                191.119,
+                470.755,
+                199.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 50,
+              "annotation_id": "english_cdc_nndss_2023_p1:n051",
+              "row_id": "r39",
+              "column_id": "rate",
+              "token": "2.50",
+              "region": [
+                567.9,
+                191.119,
+                581.821,
+                199.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 51,
+              "annotation_id": "english_cdc_nndss_2023_p1:n052",
+              "row_id": "r40",
+              "column_id": "count",
+              "token": "4",
+              "region": [
+                465.25,
+                178.119,
+                470.753,
+                186.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 52,
+              "annotation_id": "english_cdc_nndss_2023_p1:n053",
+              "row_id": "r40",
+              "column_id": "rate",
+              "token": "0.00",
+              "region": [
+                567.9,
+                178.119,
+                581.821,
+                186.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 53,
+              "annotation_id": "english_cdc_nndss_2023_p1:n054",
+              "row_id": "r41",
+              "column_id": "count",
+              "token": "1,648,444",
+              "region": [
+                441.41,
+                165.119,
+                470.755,
+                173.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 54,
+              "annotation_id": "english_cdc_nndss_2023_p1:n055",
+              "row_id": "r41",
+              "column_id": "rate",
+              "token": "492.20",
+              "region": [
+                560.89,
+                165.119,
+                581.818,
+                173.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 55,
+              "annotation_id": "english_cdc_nndss_2023_p1:n056",
+              "row_id": "r42",
+              "column_id": "count",
+              "token": "19",
+              "region": [
+                461.75,
+                152.119,
+                470.757,
+                160.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 19,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 56,
+              "annotation_id": "english_cdc_nndss_2023_p1:n057",
+              "row_id": "r42",
+              "column_id": "rate",
+              "token": "0.01",
+              "region": [
+                567.9,
+                152.119,
+                581.821,
+                160.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 57,
+              "annotation_id": "english_cdc_nndss_2023_p1:n058",
+              "row_id": "r44",
+              "column_id": "count",
+              "token": "20,685",
+              "region": [
+                449.83,
+                126.118,
+                470.758,
+                134.619
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 58,
+              "annotation_id": "english_cdc_nndss_2023_p1:n059",
+              "row_id": "r44",
+              "column_id": "rate",
+              "token": "14.65",
+              "region": [
+                564.39,
+                126.118,
+                581.814,
+                134.619
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 59,
+              "annotation_id": "english_cdc_nndss_2023_p1:n060",
+              "row_id": "r45",
+              "column_id": "count",
+              "token": "327",
+              "region": [
+                458.25,
+                113.118,
+                470.76,
+                121.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": 20,
+              "candidate_outcome": "missing_correct_candidate"
+            },
+            {
+              "annotation_index": 60,
+              "annotation_id": "english_cdc_nndss_2023_p1:n061",
+              "row_id": "r45",
+              "column_id": "rate",
+              "token": "0.23",
+              "region": [
+                567.9,
+                113.118,
+                581.821,
+                121.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 61,
+              "annotation_id": "english_cdc_nndss_2023_p1:n062",
+              "row_id": "r46",
+              "column_id": "count",
+              "token": "21,012",
+              "region": [
+                449.83,
+                100.118,
+                470.758,
+                108.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 62,
+              "annotation_id": "english_cdc_nndss_2023_p1:n063",
+              "row_id": "r46",
+              "column_id": "rate",
+              "token": "14.88",
+              "region": [
+                564.39,
+                100.118,
+                581.814,
+                108.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 65,
+              "annotation_id": "english_cdc_nndss_2023_p1:n066",
+              "row_id": "r48",
+              "column_id": "count",
+              "token": "4,896,251",
+              "region": [
+                441.41,
+                74.118,
+                470.755,
+                82.618
+              ],
+              "expected_header_region": [
+                361.5,
+                696,
+                472.5,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            },
+            {
+              "annotation_index": 66,
+              "annotation_id": "english_cdc_nndss_2023_p1:n067",
+              "row_id": "r48",
+              "column_id": "rate",
+              "token": "1706.69",
+              "region": [
+                557.39,
+                74.118,
+                581.822,
+                82.618
+              ],
+              "expected_header_region": [
+                472.5,
+                696,
+                584,
+                708
+              ],
+              "prediction_index": null,
+              "candidate_outcome": "missing_observation"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "logistic": {
+      "counts": {
+        "tp": 0,
+        "fp": 28,
+        "fn": 82,
+        "predictions_unmatched": 17,
+        "predictions_matched": 30,
+        "fragment_matched": 1,
+        "fragment_assigned": 1,
+        "fragment_missing": 1
+      },
+      "denominators": {
+        "annotations": 111,
+        "table_cells": 82,
+        "non_table": 27,
+        "label_fragments": 2,
+        "predictions": 47,
+        "matched_annotations": 30,
+        "assignments": 29
+      },
+      "candidate_outcomes": {
+        "missing_observation": 57,
+        "missing_correct_candidate": 25
+      },
+      "non_table_fp": 3,
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "annotation_coverage": 0.2702702702702703
+      }
+    },
+    "baseline": {
+      "counts": {
+        "tp": 0,
+        "fp": 7,
+        "fn": 82,
+        "predictions_unmatched": 17,
+        "predictions_matched": 30,
+        "fragment_matched": 1,
+        "fragment_abstained": 1,
+        "fragment_missing": 1
+      },
+      "denominators": {
+        "annotations": 111,
+        "table_cells": 82,
+        "non_table": 27,
+        "label_fragments": 2,
+        "predictions": 47,
+        "matched_annotations": 30,
+        "assignments": 7
+      },
+      "candidate_outcomes": {
+        "missing_observation": 57,
+        "missing_correct_candidate": 25
+      },
+      "non_table_fp": 0,
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "annotation_coverage": 0.2702702702702703
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "TWO-PAGE AI-REVIEWED EXPLORATORY PILOT",
+  "base_commit": "574ea1b",
+  "files_sha256": {
+    "experiments/phase082/run.py": "8a6aa3c178c199e2fd3cff43b60a44b8d3df2085f44a324b655ad7fac7dcbdb6",
+    "experiments/phase082/observer.py": "27d3456ce140eab457fc5bb3f72d4b9f9fcd0caf9de8a204f651b63afafa8db4",
+    "experiments/phase082/scoring.py": "c3224a9d8c64703eabfeee6cc0a863c7a9f5cb985bf903dd8b70a3bc0a1fc10e",
+    "experiments/phase074/evaluate.py": "1bcc5652c384581e178cc292537e9532f08a9eb24d097ae509016f0a3ba37349",
+    "experiments/phase074/freeze.json": "bc37eb5f7e9e30ec66a92b7054584938a95188b3d102fff18d027cdf33ed03c3",
+    "docs/phase082-scoring.md": "952195d5be484865441a7239f3cdffe13a621a11f0d00522c002a1aee5461ecf",
+    "docs/phase081-freeze.md": "40b7176d865bf57a7fd9b6fef78d2b27aea49765a37bb67451860938e8379f5b",
+    "docs/phase081-region-protocol.md": "46354a617115e380afd03f9e91192902c5f94d2d89457e3b5bef9696d6b6937a",
+    "tests/test_phase082_runner.py": "84efac33b0011354827e93749a5f783794531535a5e906608ebeb5bb50e41de2",
+    "experiments/phase073/run.py": "6b98c3ea04506d7d9c89eed44340c783501a5139e4e55b022d0e1d9a73d2c9d4",
+    "experiments/phase073/config.json": "d32f23a7acdbc55fe4e1f9e9994401aba78f3a1e8429dfe74d66e6d71e680c61",
+    "experiments/phase073/feature-schema.json": "82a3828f46017ee6350bc57cd2398fee26123d0aeb9ee8b3ace0022094261ecb",
+    "experiments/phase073/report.json": "027774ff2a528323b74e5105b9409137b6c8eddfb56f1aa8def98da30be1e220",
+    "fixtures/phase072/aggregate.json": "7537afbb37ac89104329473079f8ee9ee86d8742caaf0b0786440658dcf8ab25",
+    "requirements-phase07-lock.txt": "89a7b777eef41e8748d66a2afa281c4f7dea575fba336b93613cb6acd845371f",
+    "fixtures/phase081/persian-proposed-regions.csv": "61491688c5fe4073803d49e1d0b968763788d0c3fc3ebea29edd9b2c4b4ce338",
+    "output/pdf/phase081-annotation-review-pack.pdf": "52013b0a0a8a0300b6b1e64fd283460c07c546f96c5db64847a6d4d777e7e799",
+    "tmp/phase081/sources/brieflands-76899.pdf": "12cf5219473f9cf1f7425fb1f620872a826b0d62c32b599e9f28e633a02424b1",
+    "fixtures/phase081/persian_rezaeian_2012_p7-candidate.json": "a53065bfa14815d10fd0f4a2e81e85b4b530b6b7fdbd143db246fc4d51223498",
+    "tmp/phase081/sources/cdc-251097.pdf": "12ea35fc4fe1b7c228d6b13c5ef9c9f2e689d44adf4c1f1056a072268f61dd16",
+    "fixtures/phase081/english_cdc_nndss_2023_p1-candidate.json": "88b1a84e0506a0525301688ca238d3301bdb836b6c02f7e0c3e77d93ddc9312f"
+  },
+  "pages": [
+    {
+      "id": "persian_rezaeian_2012_p7",
+      "pdf": "tmp/phase081/sources/brieflands-76899.pdf",
+      "page_index": 6,
+      "source_hash": "12cf5219473f9cf1f7425fb1f620872a826b0d62c32b599e9f28e633a02424b1",
+      "annotation": "fixtures/phase081/persian_rezaeian_2012_p7-candidate.json",
+      "annotation_hash": "a53065bfa14815d10fd0f4a2e81e85b4b530b6b7fdbd143db246fc4d51223498"
+    },
+    {
+      "id": "english_cdc_nndss_2023_p1",
+      "pdf": "tmp/phase081/sources/cdc-251097.pdf",
+      "page_index": 0,
+      "source_hash": "12ea35fc4fe1b7c228d6b13c5ef9c9f2e689d44adf4c1f1056a072268f61dd16",
+      "annotation": "fixtures/phase081/english_cdc_nndss_2023_p1-candidate.json",
+      "annotation_hash": "88b1a84e0506a0525301688ca238d3301bdb836b6c02f7e0c3e77d93ddc9312f"
+    }
+  ],
+  "python": "3.13.9",
+  "numpy": "2.6.0",
+  "pdfplumber": "0.11.11",
+  "sklearn": "1.7.2",
+  "thresholds": {
+    "logistic": 0.05,
+    "baseline": 0.75
+  }
+}
