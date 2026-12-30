@@ -1,0 +1,9 @@
+**
+!sandbox/
+!sandbox/pdf/
+!sandbox/pdf/Dockerfile
+!sandbox/pdf/requirements.txt
+!api/
+!api/pdf_worker.py
+!src/
+!src/extract.py
