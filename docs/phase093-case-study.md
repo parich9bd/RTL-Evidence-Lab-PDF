@@ -1,0 +1,11 @@
+# Case study: RTL Evidence Lab v0.1
+
+A correct-looking number can be assigned to the wrong column in a complex PDF, and numeric conversion can erase leading zeroes. This local MVP makes the evidence inspectable before a person accepts a proposed value and physical-header association. Its intended demonstration is a synthetic review workflow, not unattended document extraction.
+
+The browser renders a PDF locally with PDF.js. A loopback FastAPI service extracts bounded, page-scoped PDF character objects with source hashes, stable IDs and physical boxes. The reviewer selects source glyphs, proposes a group, optionally corrects the value and explicitly links a physical header. The UI leaves the relationship unresolved until a person checks and accepts it. The original Unicode and geometry remain separate from the proposal. A portable JSON session can be resumed only after matching the same PDF and fresh extraction; imported approval is historical and needs re-confirmation. The separate Phase 05 export contract is retained.
+
+The work progressed from synthetic baseline and geometry comparisons, through a local document workspace and manual exports, to frozen stress tests and a two-page exploratory pilot, followed by glyph evidence and portable sessions. The pilot made a useful limitation visible: both compared methods scored association F1 0 under the fixed rule. It was AI-reviewed, not a human-audited benchmark. The synthetic stress test and pilot have different inputs and purposes; neither establishes real-world accuracy. See [synthetic results](phase084b-stress-results.md) and [the exploratory pilot](phase082-exploratory.md).
+
+[English screenshot](phase093-demo-en.png) · [Persian screenshot](phase093-demo-fa.png) · [Quickstart](../README.md#quickstart) · [Release checklist](phase093-release.md)
+
+The screenshots show an unresolved synthetic proposal. Browser tests simulate decisions to verify gates; they do not represent a human review. The MVP has no automatic header assignment, integrated classifier or OCR review. Scanned/mixed and unsupported geometry are rejected; embedded text and boxes can still be misleading. Review files are unauthenticated and may contain sensitive text. A future human-reviewed benchmark and any model improvement belong in a separate research roadmap.

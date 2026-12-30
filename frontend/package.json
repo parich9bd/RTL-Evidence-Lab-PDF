@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "next": "15.5.9",
+    "next": "15.5.31",
     "pdfjs-dist": "4.10.38",
     "react": "19.1.0",
     "react-dom": "19.1.0"
@@ -24,7 +24,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^15.5.9",
+    "eslint-config-next": "15.5.31",
     "tailwindcss": "4.1.13",
     "typescript": "^5.0.0"
   }

@@ -1,6 +1,34 @@
 # RTL Evidence Lab
 
-A local Python experiment in extracting Persian and English PDF tables without losing the connection between a value and its column.
+A local, review-first workspace for inspecting digital PDF glyphs and their physical header associations. It keeps original evidence separate from proposed and explicitly reviewed values. This v0.1 MVP is suitable for a **local synthetic portfolio demonstration**, not production extraction or an accuracy claim.
+
+### Quickstart
+
+Requires Python 3.13, Node.js and npm. Dependency installation needs package access; the demo itself needs no cloud service, paid API or private PDF. From the repository root:
+
+```bash
+python3.13 -m venv .venv313
+source .venv313/bin/activate
+python -m pip install -r requirements-web-lock.txt
+cd frontend && npm ci && cd ..
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
+In another terminal, run `cd frontend && npm run dev -- --hostname 127.0.0.1`, then open `http://127.0.0.1:3000`. If `python3.13` is not on your path, substitute the path to your Python 3.13 executable.
+
+Choose [the synthetic demo PDF](fixtures/phase093/demo.pdf), switch to **Experimental evidence review**, select the four glyphs of `0012` and propose a group. Enter `0013` as a hypothetical correction, select the glyphs of `Count A`, and link them as the physical header. Verify the page and resolve the review statement yourself before accepting. Download a review session, reopen the exact same PDF, resume it and explicitly re-confirm any prior approval before downloading approved evidence. Tests simulate the reviewer clicks; they are not human verification. Use **Remove group** to discard a group and its history after confirmation.
+
+![Synthetic demo in English](docs/phase093-demo-en.png)
+
+[Persian RTL screenshot](docs/phase093-demo-fa.png) · [Release checklist](docs/phase093-release.md) · [Case study](docs/phase093-case-study.md) · [Session format](docs/phase092-review-sessions.md)
+
+### Architecture and scope
+
+A Next.js frontend renders the original PDF with PDF.js; a loopback-only FastAPI service uses pdfplumber for page-scoped glyph evidence. Review remains in browser memory; session JSON is written only when the user chooses a local download. The original Phase 05 extraction and export mode remains separate. Only supported, digital text-only pages are handled; page geometry, PDF text mappings and physical associations can be misleading. Review is a human decision, never machine certification. Run both services only on loopback and use trusted synthetic inputs for this demo.
+
+Development moved from synthetic extraction and geometry experiments (Phases 01–03), to the local workspace and review exports (04–05), frozen research and exploratory evaluation (06–08), and glyph evidence plus portable review sessions (09.1–09.2). Phase 09.3 completes the synthetic demo and release checks. No classifier or training is part of the MVP.
+
+**Research context:** On a frozen synthetic stress corpus, the character observer matched 24/48 authored spans under the specified matching rule; the legacy observer matched 12/48. Both matched 0/24 LibreOffice spans. These are synthetic extraction observations, not classifier accuracy. In the separate two-page AI-reviewed real-document exploratory pilot, both the logistic candidate and geometry baseline had association F1 **0**; this was not a human-audited benchmark. See [synthetic results](docs/phase084b-stress-results.md) and [exploratory pilot](docs/phase082-exploratory.md).
 
 A reviewer checking an inventory report can spot a garbled word. A perfectly transcribed quantity silently filed under the price column is harder to catch. Converting a code like `۰۰۱۰` into an integer can destroy evidence too. [Microsoft MarkItDown issue #2336](https://github.com/microsoft/markitdown/issues/2336) describes related reading-order and column-association problems in Arabic PDFs. This project tests its own methods on synthetic Persian and English tables.
 
@@ -9,7 +37,7 @@ Does using PDF geometry preserve header–value relationships more reliably than
 
 ## Phase 01 · Local research prototype
 
-The intended users are analysts, document reviewers and engineers evaluating extraction pipelines. The prototype generates fixtures, extracts cells, records uncertainty and measures failures. The proposed web application would let a reviewer select a value, see the source region, correct the association and approve an export. That interface and approval workflow are planned.
+The intended users are analysts, document reviewers and engineers evaluating extraction pipelines. The prototype generates fixtures, extracts cells, records uncertainty and measures failures. At this early phase, a review interface was planned; the later workspace implements a local version of that workflow.
 
 ## How it works
 
@@ -169,10 +197,11 @@ cd frontend
 npm run dev -- --hostname 127.0.0.1
 ```
 
-Open http://127.0.0.1:3000. To run the checks from the repository root:
+Open http://127.0.0.1:3000. To run the full checks from the repository root, install the additional research-test dependencies first (they are not needed to launch the demo):
 
 ```bash
-TESSDATA_PREFIX="$PWD/tmp/tessdata" .venv313/bin/python -m pytest -q
+.venv313/bin/python -m pip install -r requirements-phase07-lock.txt
+.venv313/bin/python -m pytest -q tests
 cd frontend
 npm run lint
 npm run typecheck

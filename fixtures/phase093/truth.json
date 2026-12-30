@@ -1,0 +1,7 @@
+{
+  "description": "Authored synthetic demo. Positions use top-left PDF points and identify broad, non-overlapping regions, not measured glyph bounds.",
+  "pages": [
+    {"page": 1, "value": "0012", "value_region": [50, 120, 110, 155], "header": "Count A", "header_region": [50, 80, 130, 110], "example_corrected_value": "0013"},
+    {"page": 2, "value": "0025", "value_region": [50, 120, 110, 155], "header": "Count A", "header_region": [50, 80, 130, 110], "example_corrected_value": "0026"}
+  ]
+}
