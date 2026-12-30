@@ -7,6 +7,7 @@ import stat
 from pathlib import Path
 import secrets
 import sys
+from urllib.parse import urlsplit
 
 from api.pdf_process import MAX_FILE, MAX_OUTPUT, PDFError, TIMEOUT, _validate
 
@@ -82,7 +83,7 @@ def _resolve(name):
 
 
 def _arguments(name):
-    return ['docker', 'run', '--rm', '-i', '--pull', 'never', '--name', name,
+    return ['docker', 'run', '-i', '--pull', 'never', '--name', name,
             '--network', 'none', '--read-only', '--tmpfs', '/tmp:rw,noexec,nosuid,nodev,size=16m',
             '--user', '65532:65532', '--cap-drop', 'ALL', '--security-opt', 'no-new-privileges',
             '--pids-limit', '32', '--memory', '512m', '--cpus', '1', '--log-driver', 'none', IMAGE]
@@ -100,43 +101,72 @@ async def _spawn(*args, **kwargs):
         raise
 
 
-async def _remove(name):
+async def _docker_output(args, env):
+    """Run a bounded Docker query against the captured environment."""
+    proc = await _spawn('docker', *args, env=env, stdin=asyncio.subprocess.DEVNULL,
+                        stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.PIPE)
     try:
-        proc = await asyncio.create_subprocess_exec('docker', 'rm', '-f', name,
-            stdin=asyncio.subprocess.DEVNULL, stdout=asyncio.subprocess.DEVNULL,
-            stderr=asyncio.subprocess.PIPE)
+        stdout, stderr = await asyncio.wait_for(proc.communicate(), 5)
+        return proc.returncode, stdout, stderr
+    except asyncio.TimeoutError as exc:
+        raise PDFError('Docker command timed out') from exc
+    finally:
+        if proc.returncode is None:
+            proc.kill()
+            await proc.wait()
+
+
+async def _daemon():
+    # Capture the endpoint rather than allowing later Docker context changes to
+    # redirect cleanup. This experimental launcher supports local Unix sockets.
+    env = os.environ.copy()
+    host = env.get('DOCKER_HOST')
+    if not host or env.get('DOCKER_CONTEXT'):
+        code, out, _ = await _docker_output(
+            ['context', 'inspect', '--format', '{{json .Endpoints.docker.Host}}'], env)
         try:
-            _, error = await asyncio.wait_for(proc.communicate(), 5)
-            if proc.returncode and b'No such container' not in error:
-                raise PDFError('Container cleanup failed')
-        finally:
-            if proc.returncode is None:
-                proc.kill()
-                await proc.wait()
-    except (OSError, asyncio.TimeoutError) as exc:
-        raise PDFError('Container cleanup unavailable') from exc
+            host = json.loads(out) if code == 0 else None
+        except (ValueError, UnicodeError):
+            host = None
+    if not isinstance(host, str):
+        raise PDFError('Docker endpoint unavailable')
+    endpoint = urlsplit(host)
+    if endpoint.scheme != 'unix' or endpoint.netloc or not endpoint.path.startswith('/') or endpoint.query or endpoint.fragment:
+        raise PDFError('Docker endpoint must be a local Unix socket')
+    env.pop('DOCKER_CONTEXT', None)
+    env['DOCKER_HOST'] = host
+    daemon_id = await _daemon_id(env)
+    return env, daemon_id
 
 
-async def _verify_removed(name):
-    try:
-        proc = await asyncio.create_subprocess_exec('docker', 'container', 'inspect', name,
-            stdin=asyncio.subprocess.DEVNULL, stdout=asyncio.subprocess.DEVNULL,
-            stderr=asyncio.subprocess.PIPE)
-        try:
-            _, error = await asyncio.wait_for(proc.communicate(), 5)
-            if proc.returncode == 0 or b'No such container' not in error:
-                raise PDFError(f'Cannot verify removal of pending job {name}')
-        finally:
-            if proc.returncode is None:
-                proc.kill()
-                await proc.wait()
-    except (OSError, asyncio.TimeoutError) as exc:
-        raise PDFError(f'Cannot verify removal of pending job {name}') from exc
+async def _daemon_id(env):
+    code, out, _ = await _docker_output(['info', '--format', '{{.ID}}'], env)
+    daemon_id = out.strip()
+    if code or not daemon_id or len(daemon_id) > 256:
+        raise PDFError('Docker daemon unavailable')
+    return daemon_id
 
 
-async def _job(data, operation, page, name, started):
+async def _remove(name, daemon):
+    env, daemon_id = daemon
+    if await _daemon_id(env) != daemon_id:
+        raise PDFError('Docker daemon changed')
+    code, _, _ = await _docker_output(['rm', '-f', name], env)
+    # Even "not found" and "removal in progress" are uncertain here.
+    if code:
+        raise PDFError('Container cleanup failed')
+
+
+async def _verify_removed(name, daemon):
+    env, daemon_id = daemon
+    code, _, error = await _docker_output(['container', 'inspect', name], env)
+    if code == 0 or b'No such container' not in error or await _daemon_id(env) != daemon_id:
+        raise PDFError(f'Cannot verify removal of pending job {name}')
+
+
+async def _job(data, operation, page, name, started, daemon):
     inspect = await _spawn('docker', 'image', 'inspect', '--format', '{{.Id}}', IMAGE,
-        stdin=asyncio.subprocess.DEVNULL, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL)
+        stdin=asyncio.subprocess.DEVNULL, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL, env=daemon[0])
     try:
         # inspect output is bounded as well as time-limited by the enclosing deadline.
         output = await inspect.stdout.read(256)
@@ -149,7 +179,7 @@ async def _job(data, operation, page, name, started):
     _claim(name)
     started.append(True)
     proc = await _spawn(*_arguments(name), stdin=asyncio.subprocess.PIPE,
-        stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL)
+        stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL, env=daemon[0])
     try:
         async def send():
             proc.stdin.write(json.dumps({'operation': operation, 'page': page}).encode() + b'\n' + data)
@@ -198,10 +228,14 @@ async def run_container_pdf(data, operation, page=0):
         raise _pending_error()
     name = 'rtl-pdf-' + secrets.token_hex(16)
     started = []
+    try:
+        daemon = await _daemon()
+    except OSError as exc:
+        raise PDFError('Docker worker unavailable') from exc
     succeeded = False
     try:
         try:
-            result = await asyncio.wait_for(_job(data, operation, page, name, started), TIMEOUT)
+            result = await asyncio.wait_for(_job(data, operation, page, name, started, daemon), TIMEOUT)
             succeeded = True
             return result
         except asyncio.TimeoutError:
@@ -210,7 +244,10 @@ async def run_container_pdf(data, operation, page=0):
             raise PDFError('Docker worker unavailable') from exc
     finally:
         # Shield cleanup from cancellation, including repeated cancellation requests.
-        cleanup = asyncio.create_task(_remove(name)) if started else None
+        async def reconcile():
+            await _remove(name, daemon)
+            await _verify_removed(name, daemon)
+        cleanup = asyncio.create_task(reconcile()) if started else None
         cancelled = False
         while cleanup is not None and not cleanup.done():
             try:
@@ -225,7 +262,6 @@ async def run_container_pdf(data, operation, page=0):
             except Exception as exc:
                 raise PDFError(f'Cleanup uncertain for pending job {name}; manual recovery required') from exc
         if succeeded and not cancelled and started:
-            await _verify_removed(name)
             _resolve(name)
         elif started:
             error = sys.exc_info()[1]

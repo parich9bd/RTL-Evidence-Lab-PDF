@@ -25,7 +25,7 @@ def pdf():
 
 def test_arguments_are_fixed():
     args = launcher._arguments('rtl-pdf-test')
-    assert args == ['docker', 'run', '--rm', '-i', '--pull', 'never', '--name', 'rtl-pdf-test',
+    assert args == ['docker', 'run', '-i', '--pull', 'never', '--name', 'rtl-pdf-test',
                     '--network', 'none', '--read-only', '--tmpfs', '/tmp:rw,noexec,nosuid,nodev,size=16m',
                     '--user', '65532:65532', '--cap-drop', 'ALL', '--security-opt', 'no-new-privileges',
                     '--pids-limit', '32', '--memory', '512m', '--cpus', '1', '--log-driver', 'none', launcher.IMAGE]
@@ -59,11 +59,11 @@ def test_timeout_removes_container(monkeypatch):
     monkeypatch.setattr(launcher, 'TIMEOUT', 0.5)
     original = launcher._arguments
     # Keep the real verified image and runtime, but withhold EOF to keep it waiting.
-    async def wait_job(data, operation, page, container_name, started):
+    async def wait_job(data, operation, page, container_name, started, daemon):
         launcher._claim(container_name)
         started.append(True)
         proc = await asyncio.create_subprocess_exec(*original(container_name), stdin=asyncio.subprocess.PIPE,
-                                                   stdout=asyncio.subprocess.DEVNULL, stderr=asyncio.subprocess.DEVNULL)
+                                                   stdout=asyncio.subprocess.DEVNULL, stderr=asyncio.subprocess.DEVNULL, env=daemon[0])
         try:
             await proc.wait()
         finally:
