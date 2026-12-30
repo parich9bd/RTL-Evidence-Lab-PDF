@@ -11,3 +11,5 @@ frontend/*.tsbuildinfo
 frontend/public/pdf.worker.min.mjs
 .venv313/
 frontend/.next-*/
+
+var/

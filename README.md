@@ -286,3 +286,11 @@ In Evidence Review, **Download Review Session** saves the current groups and rev
 ### Phase 10.1 interface
 
 The landing page puts the local PDF upload and synthetic sample first. Evidence review remains a manual workflow: group source glyphs, link the physical header, review and explicitly approve before exporting JSON. Extraction mode has separate JSON and CSV exports. Scanned pages and OCR remain unsupported. The sample and screenshots use synthetic data; automated test approvals are not human verification. The frontend and API must remain on loopback as described above.
+
+### Phase 11.1: local accounts
+
+Install the existing locked dependencies once (`.venv313/bin/python -m pip install -r requirements-web-lock.txt` and `cd frontend && npm ci`), then run `./scripts/dev.sh` from the repository root. It waits for the API and frontend and prints the local URL; Ctrl-C stops both. Set `PYTHON`, `API_PORT`, or `FRONTEND_PORT` to change the interpreter or default ports (8000 and 3000). The API only accepts loopback clients and hostnames. Use the printed URL; do not expose either service to a network.
+
+The API bootstraps the SQLite schema on startup; `RTL_ACCOUNT_DB=/path/to/accounts.sqlite3 .venv313/bin/python -m api.accounts` runs the same versioned bootstrap explicitly. The default database is `var/accounts.sqlite3`, excluded from Git. Back it up securely before upgrading or deleting it. Local sign-up creates a free account without email verification; no email is sent. Passwords are hashed with Python's scrypt, sessions are random server-side records with a 24-hour expiry and HttpOnly SameSite cookies, and logout revokes the current session. Authentication requests require an allowed origin and JSON; attempts are bounded per loopback client. These controls are for local development, not a production security review. Accounts do not store documents or reviews. Guest demo remains available.
+
+Hosted mode is deliberately disabled (`RTL_HOSTED_MODE=1` fails startup). Public registration needs verified email or secure invites, HTTPS-only cookies, deployment-specific origin and proxy controls, distributed abuse protection and an independent security review before it can be enabled. There is no production bypass or billing. Dependency audit remains blocked by unavailable registry access as recorded in the readiness checklist.

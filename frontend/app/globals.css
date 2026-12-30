@@ -1226,3 +1226,18 @@ html { scroll-behavior:smooth; scroll-padding-top:90px; }
   .faq details[open]::details-content { height:auto; }
 }
 @media (prefers-reduced-motion:reduce) { .faq details::details-content { transition:none; } }
+
+.account-control { position: relative; font-size: .85rem; }
+.account-control > button, .account-control > span + button { text-decoration: underline; }
+.account-error { display: block; color: #a12626; max-width: 20rem; }
+.account-popover { position: absolute; z-index: 50; inset-inline-end: 0; top: 100%; width: min(22rem, 90vw); padding: 1rem; background: white; border: 1px solid #ccd5d3; border-radius: .75rem; box-shadow: 0 8px 24px #0002; }
+.account-popover h2 { font-weight: 700; margin-bottom: .75rem; }
+.account-popover form, .account-popover label { display: grid; gap: .5rem; }
+.account-popover input { border: 1px solid #889; border-radius: .3rem; padding: .5rem; width: 100%; }
+.account-popover > button { display: block; margin-top: .75rem; text-decoration: underline; }
+@media (max-width: 560px) {
+  .account-control > span[dir="ltr"] { display: none; }
+  .account-control { white-space: nowrap; }
+  .account-popover { white-space: normal; }
+  .identity-title { display: none; }
+}

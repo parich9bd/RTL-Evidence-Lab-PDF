@@ -3,6 +3,9 @@ import io
 import hashlib
 import json
 import math
+import os
+
+from api import accounts
 
 import pdfplumber
 import pypdfium2 as pdfium
@@ -14,9 +17,33 @@ from src.extract import extract_page
 
 MAX_FILE = 10 * 1024 * 1024
 MAX_PAGES = 30
-ORIGINS = ["http://localhost:3000", "http://127.0.0.1:3000", "http://127.0.0.1:13000"]
+ORIGINS = list(accounts.ORIGINS)
 app = FastAPI()
-app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["POST"], allow_headers=["Content-Type"])
+
+
+@app.middleware('http')
+async def local_only(request: Request, call_next):
+    host = request.headers.get('host', '').split(':')[0].lower()
+    if host not in ('127.0.0.1', 'localhost', 'testserver') or (request.client and request.client.host not in ('127.0.0.1', '::1', 'testclient')):
+        return JSONResponse({'error': 'Local access only'}, status_code=403)
+    return await call_next(request)
+
+app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET", "POST"], allow_headers=["Content-Type"], allow_credentials=True)
+
+
+@app.on_event('startup')
+def startup():
+    if os.environ.get('RTL_HOSTED_MODE', '').lower() not in ('', '0', 'false'):
+        raise RuntimeError('Hosted mode is disabled pending security hardening')
+    accounts.migrate()
+
+
+@app.get('/api/health')
+def health():
+    return {'ok': True}
+
+
+app.include_router(accounts.router)
 
 
 @app.post('/api/inspect')

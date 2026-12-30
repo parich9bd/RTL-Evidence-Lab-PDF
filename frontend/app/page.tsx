@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { PDFDocumentProxy, RenderTask } from 'pdfjs-dist';
 
 import EvidenceWorkspace from './evidence';
+import Account from './account';
 import ProductExplanation, { WorkflowAnimation } from './product-explanation';
 import { Icon, Mark } from './visuals';
 import { auditRecords, exportData, initialReview, reviewedCsv, type Decision, type Page, type Reviews } from './review';
@@ -76,7 +77,7 @@ export default function Home() {
       if (id !== sequence.current) { await document.destroy(); return; }
       if (document.numPages !== result.pages.length || !result.pages.length) throw new Error(t.error);
       setDocumentId(result.document_id); setPages(result.pages); setPdf(document); setState('ready');
-    } catch (e) { if (id === sequence.current) { setError(e instanceof Error ? e.message : t.error); setState('error'); } }
+    } catch (e) { if (id === sequence.current) { setError(e instanceof TypeError ? (lang === 'fa' ? 'اتصال به سرویس ممکن نیست. دستور اجرای محلی را اجرا کنید.' : 'API unreachable. Start both services with ./scripts/dev.sh.') : e instanceof Error ? e.message : t.error); setState('error'); } }
   }
   const records = auditRecords(pages, reviews);
   const selectedCell = selected === null ? null : page?.cells[selected];
@@ -126,7 +127,7 @@ export default function Home() {
   </nav>;
   const upload = <label className="button button-primary upload-control"><Icon name="upload" />{t.choose}<input ref={uploadInput} className="sr-only" type="file" accept="application/pdf,.pdf" onChange={e => { const f = e.target.files?.[0]; if (f && canReplace()) void open(f, requestedMode.current); requestedMode.current = 'extraction'; e.target.value = ''; }} /></label>;
   return <main className="min-h-screen" dir={lang === 'fa' ? 'rtl' : 'ltr'}>
-    <header className="topbar"><div className="topbar-inner"><button className="drawer-toggle" aria-label={lang === 'fa' ? 'باز کردن فهرست' : 'Open navigation'} onClick={() => drawer.current?.showModal()}>☰</button><button className="identity" onClick={() => goHome('product')}><Mark /><strong className="identity-title">{t.title}</strong></button><nav className="header-nav" aria-label={lang === 'fa' ? 'پیوندهای سربرگ' : 'Header navigation'}><button onClick={() => goHome('product')}>{lang === 'fa' ? 'محصول' : 'Product'}</button><button onClick={() => goHome('how-it-works')}>{lang === 'fa' ? 'راهنما' : 'Guide'}</button></nav><div className="top-actions"><button className="language-switch" onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} aria-label={lang === 'en' ? 'Switch to Persian' : 'Switch to English'}>EN / FA</button><button className="button button-primary header-demo" onClick={() => void tryDemo()}>{lang === 'fa' ? 'آزمایش نمونه' : 'Try Demo'}</button></div></div></header>
+    <header className="topbar"><div className="topbar-inner"><button className="drawer-toggle" aria-label={lang === 'fa' ? 'باز کردن فهرست' : 'Open navigation'} onClick={() => drawer.current?.showModal()}>☰</button><button className="identity" onClick={() => goHome('product')}><Mark /><strong className="identity-title">{t.title}</strong></button><nav className="header-nav" aria-label={lang === 'fa' ? 'پیوندهای سربرگ' : 'Header navigation'}><button onClick={() => goHome('product')}>{lang === 'fa' ? 'محصول' : 'Product'}</button><button onClick={() => goHome('how-it-works')}>{lang === 'fa' ? 'راهنما' : 'Guide'}</button></nav><div className="top-actions"><Account fa={lang === 'fa'} /><button className="language-switch" onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} aria-label={lang === 'en' ? 'Switch to Persian' : 'Switch to English'}>EN / FA</button><button className="button button-primary header-demo" onClick={() => void tryDemo()}>{lang === 'fa' ? 'آزمایش نمونه' : 'Try Demo'}</button></div></div></header>
     <dialog ref={drawer} className="nav-drawer" aria-label={lang === 'fa' ? 'فهرست ناوبری' : 'Navigation menu'}><div className="drawer-heading"><strong>{t.title}</strong><button onClick={() => drawer.current?.close()} aria-label={lang === 'fa' ? 'بستن فهرست' : 'Close navigation'}><Icon name="close" /></button></div>{sidebar}</dialog>
     <div className={`page-layout ${collapsed ? 'sidebar-collapsed' : ''}`}><aside className="desktop-sidebar"><button className="collapse-nav" onClick={() => setCollapsed(!collapsed)} aria-expanded={!collapsed} aria-label={collapsed ? (lang === 'fa' ? 'باز کردن ناوبری' : 'Expand navigation') : (lang === 'fa' ? 'جمع کردن ناوبری' : 'Collapse navigation')}>{collapsed ? '☰' : '‹'}</button>{!collapsed && sidebar}</aside>
     <div className="app-shell" id="product">
