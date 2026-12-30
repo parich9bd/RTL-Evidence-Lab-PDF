@@ -2,13 +2,83 @@
 import argparse
 import asyncio
 import json
+import os
+import stat
 from pathlib import Path
 import secrets
 import sys
 
 from api.pdf_process import MAX_FILE, MAX_OUTPUT, PDFError, TIMEOUT, _validate
 
+JOURNAL_DIR = Path.home() / '.rtl-pdf-operator'
+
 IMAGE = 'sha256:381a86d1962100ec94f29e6a92adee917788fb64f2f82fa124be7ce7555891c6'
+
+
+def _journal_dir():
+    try:
+        JOURNAL_DIR.mkdir(mode=0o700, exist_ok=True)
+        info = JOURNAL_DIR.lstat()
+        if not stat.S_ISDIR(info.st_mode) or info.st_uid != os.geteuid() or info.st_mode & 0o077:
+            raise PDFError('Operator journal directory must be owned and private')
+    except OSError as exc:
+        raise PDFError('Operator journal unavailable') from exc
+
+
+def _sync_dir():
+    fd = os.open(JOURNAL_DIR, os.O_RDONLY)
+    try:
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+
+
+def _pending_error():
+    try:
+        record = json.loads((JOURNAL_DIR / 'pending.json').read_text())
+        name = record['job_id']
+        if not isinstance(name, str) or not name.startswith('rtl-pdf-') or len(name) != 40 or any(c not in '0123456789abcdef' for c in name[8:]):
+            raise ValueError
+    except (OSError, ValueError, KeyError, TypeError):
+        raise PDFError('Operator journal is unreadable; manual recovery required') from None
+    return PDFError(f'Pending job {name}; manual recovery required')
+
+
+def _claim(name):
+    _journal_dir()
+    temporary = JOURNAL_DIR / ('.pending-' + secrets.token_hex(16))
+    try:
+        fd = os.open(temporary, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        with os.fdopen(fd, 'w') as file:
+            json.dump({'job_id': name, 'state': 'pending-create'}, file)
+            file.flush()
+            os.fsync(file.fileno())
+        try:
+            os.link(temporary, JOURNAL_DIR / 'pending.json')
+        except FileExistsError:
+            raise _pending_error() from None
+        _sync_dir()
+    except PDFError:
+        raise
+    except OSError as exc:
+        if (JOURNAL_DIR / 'pending.json').exists():
+            raise _pending_error() from exc
+        raise PDFError('Operator journal unavailable; manual inspection required') from exc
+    finally:
+        try:
+            temporary.unlink(missing_ok=True)
+        except OSError:
+            pass
+
+
+def _resolve(name):
+    try:
+        if json.loads((JOURNAL_DIR / 'pending.json').read_text()) != {'job_id': name, 'state': 'pending-create'}:
+            raise PDFError('Operator journal changed; manual recovery required')
+        (JOURNAL_DIR / 'pending.json').unlink()
+        _sync_dir()
+    except (OSError, ValueError) as exc:
+        raise PDFError(f'Could not resolve pending job {name}; manual recovery required') from exc
 
 
 def _arguments(name):
@@ -47,6 +117,23 @@ async def _remove(name):
         raise PDFError('Container cleanup unavailable') from exc
 
 
+async def _verify_removed(name):
+    try:
+        proc = await asyncio.create_subprocess_exec('docker', 'container', 'inspect', name,
+            stdin=asyncio.subprocess.DEVNULL, stdout=asyncio.subprocess.DEVNULL,
+            stderr=asyncio.subprocess.PIPE)
+        try:
+            _, error = await asyncio.wait_for(proc.communicate(), 5)
+            if proc.returncode == 0 or b'No such container' not in error:
+                raise PDFError(f'Cannot verify removal of pending job {name}')
+        finally:
+            if proc.returncode is None:
+                proc.kill()
+                await proc.wait()
+    except (OSError, asyncio.TimeoutError) as exc:
+        raise PDFError(f'Cannot verify removal of pending job {name}') from exc
+
+
 async def _job(data, operation, page, name, started):
     inspect = await _spawn('docker', 'image', 'inspect', '--format', '{{.Id}}', IMAGE,
         stdin=asyncio.subprocess.DEVNULL, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL)
@@ -59,6 +146,7 @@ async def _job(data, operation, page, name, started):
         if inspect.returncode is None:
             inspect.kill()
             await inspect.wait()
+    _claim(name)
     started.append(True)
     proc = await _spawn(*_arguments(name), stdin=asyncio.subprocess.PIPE,
         stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL)
@@ -105,11 +193,17 @@ async def run_container_pdf(data, operation, page=0):
         or operation not in ('count', 'inspect', 'evidence') or type(page) is not int
         or not -(2**63) <= page < 2**63):
         raise PDFError('Invalid PDF request')
+    _journal_dir()
+    if (JOURNAL_DIR / 'pending.json').exists():
+        raise _pending_error()
     name = 'rtl-pdf-' + secrets.token_hex(16)
     started = []
+    succeeded = False
     try:
         try:
-            return await asyncio.wait_for(_job(data, operation, page, name, started), TIMEOUT)
+            result = await asyncio.wait_for(_job(data, operation, page, name, started), TIMEOUT)
+            succeeded = True
+            return result
         except asyncio.TimeoutError:
             raise PDFError('PDF processing timed out') from None
         except (OSError, BrokenPipeError) as exc:
@@ -123,8 +217,20 @@ async def run_container_pdf(data, operation, page=0):
                 await asyncio.shield(cleanup)
             except asyncio.CancelledError:
                 cancelled = True
+            except Exception:
+                break
         if cleanup is not None:
-            cleanup.result()
+            try:
+                cleanup.result()
+            except Exception as exc:
+                raise PDFError(f'Cleanup uncertain for pending job {name}; manual recovery required') from exc
+        if succeeded and not cancelled and started:
+            await _verify_removed(name)
+            _resolve(name)
+        elif started:
+            error = sys.exc_info()[1]
+            if isinstance(error, PDFError):
+                error.args = (f'{error}; pending job {name}; manual recovery required',)
         if cancelled:
             raise asyncio.CancelledError
 

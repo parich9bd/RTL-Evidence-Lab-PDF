@@ -9,6 +9,11 @@ from api import pdf_container as launcher
 from api.pdf_process import PDFError
 
 
+@pytest.fixture(autouse=True)
+def private_journal(monkeypatch, tmp_path):
+    monkeypatch.setattr(launcher, 'JOURNAL_DIR', tmp_path / 'journal')
+
+
 def pdf():
     out = io.BytesIO()
     doc = canvas.Canvas(out, invariant=1)
@@ -55,6 +60,7 @@ def test_timeout_removes_container(monkeypatch):
     original = launcher._arguments
     # Keep the real verified image and runtime, but withhold EOF to keep it waiting.
     async def wait_job(data, operation, page, container_name, started):
+        launcher._claim(container_name)
         started.append(True)
         proc = await asyncio.create_subprocess_exec(*original(container_name), stdin=asyncio.subprocess.PIPE,
                                                    stdout=asyncio.subprocess.DEVNULL, stderr=asyncio.subprocess.DEVNULL)
