@@ -2,20 +2,34 @@
 
 **Every value deserves a trail back to its source.**
 
-A local, review-first workspace for inspecting digital PDF glyphs and their physical header associations. It keeps original evidence separate from proposed and explicitly reviewed values. This v0.1 MVP is suitable for a **local synthetic portfolio demonstration**, not production extraction or an accuracy claim.
+A bilingual, review-first workspace for inspecting digital PDF glyphs, linking values to their physical headers and recording human decisions. English and Persian interfaces support left-to-right and right-to-left review.
 
-### Built for careful review
+> **Status: local synthetic demonstration, v0.1.** PDF bytes are sent to a local FastAPI service; processing is not browser-only. The application is not hardened for public hosting, untrusted files or private multi-user documents. Do not expose it to the internet. See the [deployment hardening backlog](docs/phase104-deployment-hardening.md).
 
-Analysts and document reviewers need to see not just a number, but where it came from and which physical header it belongs to. RTL Evidence Lab keeps PDF glyphs, proposed corrections and human decisions visible together, with English and Persian controls.
+## See the workspace
 
-- Inspect the original PDF alongside selectable, page-scoped glyph boxes and source provenance.
-- Propose a value group and link a physical header explicitly; unresolved relationships remain unresolved.
-- Accept, reject or correct evidence, save a portable session, and re-confirm imported approvals before export.
-- Keep the existing extraction workflow and Phase 05 JSON/CSV contracts available separately.
+| English | فارسی |
+| --- | --- |
+| ![English homepage with synthetic demo](docs/phase104-home-1440-en.png) | ![Persian homepage with synthetic demo](docs/phase104-home-1440-fa.png) |
+| ![English evidence review workspace](docs/phase104-workspace-1440-en.png) | ![Persian evidence review workspace](docs/phase104-workspace-1440-fa.png) |
 
-### Quickstart
+[Mobile homepage (English)](docs/phase104-home-390-en.png) · [Mobile homepage (Persian)](docs/phase104-home-390-fa.png) · [Mobile review (English)](docs/phase104-workspace-390-en.png) · [Mobile review (Persian)](docs/phase104-workspace-390-fa.png)
 
-Requires Python 3.13, Node.js and npm. Dependency installation needs package access; the demo itself needs no cloud service, paid API or private PDF. From the repository root:
+The navigation opens the synthetic demo and explains the workflow. In review, inspect page-scoped glyphs alongside the source PDF, propose a value group, explicitly link its physical header and record a decision. Evidence remains separate from proposed corrections; unresolved associations stay unresolved. The existing extraction mode and its JSON/CSV exports remain separate.
+
+## Try the synthetic review
+
+1. Start both services as described below, open the workspace and choose the bundled synthetic demo.
+2. Select **Experimental evidence review**, select the four glyphs of `0012` and propose a group. The leading zeroes are evidence and remain strings.
+3. Optionally propose `0013` as a hypothetical correction. Select the glyphs of `Count A` and explicitly link them as the physical header.
+4. Check the original page and resolve the review statement yourself before accepting. Download approved evidence JSON only after your own review.
+5. Download a review session, reopen the exact same PDF and resume it. Imported approvals are unauthenticated and must be explicitly re-confirmed before export.
+
+This workflow demonstrates human review; it does not establish automated extraction accuracy. Session files may contain document text and decisions. The manual synthetic demo has been completed; automated test clicks are not human verification. See the [session format](docs/phase092-review-sessions.md) and [release checklist](docs/phase093-release.md).
+
+## Run locally
+
+Requires Python 3.13, Node.js and npm. Installation requires package access; the demo needs no cloud service or private PDF.
 
 ```bash
 python3.13 -m venv .venv313
@@ -25,48 +39,42 @@ cd frontend && npm ci && cd ..
 python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
 ```
 
-In another terminal, run `cd frontend && npm run dev -- --hostname 127.0.0.1`, then open `http://127.0.0.1:3000`. If `python3.13` is not on your path, substitute the path to your Python 3.13 executable.
+In another terminal:
 
-Choose [the synthetic demo PDF](fixtures/phase093/demo.pdf), switch to **Experimental evidence review**, select the four glyphs of `0012` and propose a group. Enter `0013` as a hypothetical correction, select the glyphs of `Count A`, and link them as the physical header. Verify the page and resolve the review statement yourself before accepting. Download a review session, reopen the exact same PDF, resume it and explicitly re-confirm any prior approval before downloading approved evidence. Tests simulate the reviewer clicks; they are not human verification. Use **Remove group** to discard a group and its history after confirmation.
+```bash
+cd frontend
+npm run dev -- --hostname 127.0.0.1
+```
 
-![Synthetic demo in English](docs/phase093-demo-en.png)
+Open <http://127.0.0.1:3000>. Use trusted synthetic inputs and keep both services on loopback. Substitute the path to Python 3.13 if it is not on your `PATH`.
 
-![Synthetic demo in Persian](docs/phase093-demo-fa.png)
-
-[Persian RTL screenshot](docs/phase093-demo-fa.png) · [Release checklist](docs/phase093-release.md) · [Case study](docs/phase093-case-study.md) · [Session format](docs/phase092-review-sessions.md)
-
-### Interface and deployment status
-
-Phase 10.4 adds a sticky charcoal header, collapsible desktop navigation and an accessible mobile drawer, bilingual English/Persian layout, an FAQ and a resource footer. The red document mark and the Phase 10.3 workflow animation remain. The demo button opens the bundled synthetic PDF; sessions require the same PDF and imported approvals must be reviewed again.
-
-The current browser sends PDF bytes to a loopback API for processing. This is a local demonstration, not a browser-only or production-hosted service. A future hosted version would send documents to its server. See the [outstanding deployment hardening work](docs/phase104-deployment-hardening.md); no deployment has been performed in this phase.
-
-### Architecture and scope
+## Architecture
 
 ```mermaid
 flowchart LR
-    PDF[Local PDF] --> API[Loopback FastAPI + pdfplumber]
-    PDF --> Viewer[Next.js + PDF.js viewer]
-    API -->|glyphs, boxes, source hash| Viewer
-    Viewer --> Review[Human review and physical header link]
-    Review --> Session[Portable session JSON]
-    Review --> Export[Approved evidence JSON]
+    PDF[Trusted synthetic PDF] --> Viewer[Next.js and PDF.js]
+    PDF --> API[Local FastAPI and pdfplumber]
+    API -->|glyphs, boxes, source SHA-256| Viewer
+    Viewer --> Review[Human review and header link]
+    Review --> Session[User-downloaded session JSON]
+    Review --> Export[User-downloaded approved JSON]
 ```
 
-A Next.js frontend renders the original PDF with PDF.js; a loopback-only FastAPI service uses pdfplumber for page-scoped glyph evidence. Review remains in browser memory; session JSON is written only when the user chooses a local download. The original Phase 05 extraction and export mode remains separate. Only supported, digital text-only pages are handled; page geometry, PDF text mappings and physical associations can be misleading. Review is a human decision, never machine certification. Run both services only on loopback and use trusted synthetic inputs for this demo.
+The current application has no account database or hosted document storage. Review state lives in browser memory until a user downloads a session; reloading without saving loses it. The API handles the PDF locally, and the browser renders it with PDF.js. No storage or server-side ownership guarantees should be inferred from this diagram.
 
-The manual synthetic demo has also been completed: `0012` was linked to `Count A` and exported as approved evidence. This demonstrates the review workflow; it does not establish automated correctness or real-world accuracy.
+## Verification and limits
 
-The v0.1 release checks reported **165 Python tests passed, one skipped** (Tesseract language data unavailable), **16 Playwright tests passed**, and successful typecheck, lint and production build. See the [release checklist](docs/phase093-release.md) for the clean-checkout setup, remaining dependency advisories and exact scope.
+The v0.1 release checklist records **165 Python tests passed, one skipped**, **16 Playwright tests passed**, and successful typecheck, lint and production build in that release environment. These are historical results, not a claim that the current branch has been re-tested. See the [release checklist](docs/phase093-release.md) for commands, environment and dependency caveats.
 
-Development moved from synthetic extraction and geometry experiments (Phases 01–03), to the local workspace and review exports (04–05), frozen research and exploratory evaluation (06–08), and glyph evidence plus portable review sessions (09.1–09.2). Phase 09.3 completes the synthetic demo and release checks. No classifier or training is part of the MVP.
+Supported digital pages and table layouts are limited; PDF text mappings, page geometry and physical header associations can be misleading. Scans and mixed pages are not eligible for this review export. Human verification is essential, not a machine certification. On a frozen synthetic stress corpus the character observer matched 24/48 authored spans and 0/24 LibreOffice spans under the specified rule. In a separate two-page AI-reviewed exploratory real-document pilot, both candidates had association F1 **0**; it was not a human-audited benchmark. See the [synthetic results](docs/phase084b-stress-results.md) and [exploratory pilot](docs/phase082-exploratory.md).
 
-**Research context:** On a frozen synthetic stress corpus, the character observer matched 24/48 authored spans under the specified matching rule; the legacy observer matched 12/48. Both matched 0/24 LibreOffice spans. These are synthetic extraction observations, not classifier accuracy. In the separate two-page AI-reviewed real-document exploratory pilot, both the logistic candidate and geometry baseline had association F1 **0**; this was not a human-audited benchmark. See [synthetic results](docs/phase084b-stress-results.md) and [exploratory pilot](docs/phase082-exploratory.md).
+## Roadmap
 
-A reviewer checking an inventory report can spot a garbled word. A perfectly transcribed quantity silently filed under the price column is harder to catch. Converting a code like `۰۰۱۰` into an integer can destroy evidence too. [Microsoft MarkItDown issue #2336](https://github.com/microsoft/markitdown/issues/2336) describes related reading-order and column-association problems in Arabic PDFs. This project tests its own methods on synthetic Persian and English tables.
+Private accounts and document management, isolated untrusted PDF processing, retention and deletion, security audits and reproducible deployment remain future work. The [hardening backlog](docs/phase104-deployment-hardening.md) lists release prerequisites. No hosted deployment is claimed.
 
-### Research question
-Does using PDF geometry preserve header–value relationships more reliably than pairing words in reading order?
+## Research history
+
+The following sections preserve the project’s earlier experiments and their limitations. Historical statements about planned features describe the phase in which they were written.
 
 ## Phase 01 · Local research prototype
 
