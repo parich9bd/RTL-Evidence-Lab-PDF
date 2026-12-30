@@ -1,0 +1,3001 @@
+{
+  "pages": {
+    "stress01": {
+      "renderer": "ReportLab",
+      "methods": {
+        "legacy": {
+          "matching": {
+            "pairs": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "prediction_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched"
+            },
+            "annotation_status": {
+              "0": "matched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "unmatched",
+              "4": "matched",
+              "5": "matched"
+            }
+          },
+          "details": [
+            {
+              "id": "s01-n1",
+              "annotation_index": 0,
+              "text": "۰۰۷",
+              "region": [
+                275,
+                596,
+                292.1914,
+                614
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 2,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    260.0,
+                    635.5546872,
+                    291.82226479999997,
+                    647.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s01-n2",
+              "annotation_index": 1,
+              "text": "۱۲٫۵",
+              "region": [
+                445,
+                596,
+                466.8906,
+                614
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s01-n3",
+              "annotation_index": 2,
+              "text": "١٬٢٣٤",
+              "region": [
+                275,
+                556,
+                301.332,
+                574
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s01-n4",
+              "annotation_index": 3,
+              "text": "۰/۴",
+              "region": [
+                445,
+                556,
+                461.8633,
+                574
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s01-n5",
+              "annotation_index": 4,
+              "text": "۲۰۲۶",
+              "region": [
+                45,
+                731,
+                68.4668,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 0,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s01-n6",
+              "annotation_index": 5,
+              "text": "۱۹",
+              "region": [
+                96,
+                596,
+                105.2461,
+                614
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 1,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {}
+        },
+        "character": {
+          "matching": {
+            "pairs": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                3
+              ]
+            ],
+            "prediction_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched",
+              "3": "matched",
+              "4": "matched",
+              "5": "matched"
+            },
+            "annotation_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched",
+              "3": "matched",
+              "4": "matched",
+              "5": "matched"
+            }
+          },
+          "details": [
+            {
+              "id": "s01-n1",
+              "annotation_index": 0,
+              "text": "۰۰۷",
+              "region": [
+                275,
+                596,
+                292.1914,
+                614
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 2,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    260.0,
+                    635.5546872,
+                    291.82226479999997,
+                    647.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s01-n2",
+              "annotation_index": 1,
+              "text": "۱۲٫۵",
+              "region": [
+                445,
+                596,
+                466.8906,
+                614
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "matched",
+              "prediction_index": 3,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Rate",
+                  "region": [
+                    430.0,
+                    635.5546872,
+                    454.210936,
+                    647.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s01-n3",
+              "annotation_index": 2,
+              "text": "١٬٢٣٤",
+              "region": [
+                275,
+                556,
+                301.332,
+                574
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 4,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    260.0,
+                    635.5546872,
+                    291.82226479999997,
+                    647.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s01-n4",
+              "annotation_index": 3,
+              "text": "۰/۴",
+              "region": [
+                445,
+                556,
+                461.8633,
+                574
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "matched",
+              "prediction_index": 5,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Rate",
+                  "region": [
+                    430.0,
+                    635.5546872,
+                    454.210936,
+                    647.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s01-n5",
+              "annotation_index": 4,
+              "text": "۲۰۲۶",
+              "region": [
+                45,
+                731,
+                68.4668,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 0,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s01-n6",
+              "annotation_index": 5,
+              "text": "۱۹",
+              "region": [
+                96,
+                596,
+                105.2461,
+                614
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 1,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {
+            "unresolved_word_boundary": 6,
+            "ambiguous_order": 0
+          }
+        }
+      }
+    },
+    "stress02": {
+      "renderer": "ReportLab",
+      "methods": {
+        "legacy": {
+          "matching": {
+            "pairs": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "prediction_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched"
+            },
+            "annotation_status": {
+              "0": "matched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "unmatched",
+              "4": "matched",
+              "5": "matched"
+            }
+          },
+          "details": [
+            {
+              "id": "s02-n1",
+              "annotation_index": 0,
+              "text": "007",
+              "region": [
+                288,
+                567,
+                308.2324,
+                585
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 2,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    273.0,
+                    606.5546872,
+                    304.82226479999997,
+                    618.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s02-n2",
+              "annotation_index": 1,
+              "text": "12.5",
+              "region": [
+                458,
+                567,
+                481.4902,
+                585
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s02-n3",
+              "annotation_index": 2,
+              "text": "1,234",
+              "region": [
+                288,
+                527,
+                317.3379,
+                545
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s02-n4",
+              "annotation_index": 3,
+              "text": "09/4",
+              "region": [
+                458,
+                527,
+                483.1777,
+                545
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s02-n5",
+              "annotation_index": 4,
+              "text": "2026",
+              "region": [
+                58,
+                731,
+                84.9766,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 0,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s02-n6",
+              "annotation_index": 5,
+              "text": "19",
+              "region": [
+                109,
+                567,
+                122.4883,
+                585
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 1,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {}
+        },
+        "character": {
+          "matching": {
+            "pairs": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                3
+              ]
+            ],
+            "prediction_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched",
+              "3": "matched",
+              "4": "matched",
+              "5": "matched"
+            },
+            "annotation_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched",
+              "3": "matched",
+              "4": "matched",
+              "5": "matched"
+            }
+          },
+          "details": [
+            {
+              "id": "s02-n1",
+              "annotation_index": 0,
+              "text": "007",
+              "region": [
+                288,
+                567,
+                308.2324,
+                585
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 2,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    273.0,
+                    606.5546872,
+                    304.82226479999997,
+                    618.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s02-n2",
+              "annotation_index": 1,
+              "text": "12.5",
+              "region": [
+                458,
+                567,
+                481.4902,
+                585
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "matched",
+              "prediction_index": 3,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Rate",
+                  "region": [
+                    443.0,
+                    606.5546872,
+                    467.210936,
+                    618.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s02-n3",
+              "annotation_index": 2,
+              "text": "1,234",
+              "region": [
+                288,
+                527,
+                317.3379,
+                545
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 4,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    273.0,
+                    606.5546872,
+                    304.82226479999997,
+                    618.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s02-n4",
+              "annotation_index": 3,
+              "text": "09/4",
+              "region": [
+                458,
+                527,
+                483.1777,
+                545
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "matched",
+              "prediction_index": 5,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Rate",
+                  "region": [
+                    443.0,
+                    606.5546872,
+                    467.210936,
+                    618.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s02-n5",
+              "annotation_index": 4,
+              "text": "2026",
+              "region": [
+                58,
+                731,
+                84.9766,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 0,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s02-n6",
+              "annotation_index": 5,
+              "text": "19",
+              "region": [
+                109,
+                567,
+                122.4883,
+                585
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 1,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {
+            "unresolved_word_boundary": 6,
+            "ambiguous_order": 0
+          }
+        }
+      }
+    },
+    "stress03": {
+      "renderer": "ReportLab",
+      "methods": {
+        "legacy": {
+          "matching": {
+            "pairs": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "prediction_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched"
+            },
+            "annotation_status": {
+              "0": "matched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "unmatched",
+              "4": "matched",
+              "5": "matched"
+            }
+          },
+          "details": [
+            {
+              "id": "s03-n1",
+              "annotation_index": 0,
+              "text": "۰۰۷",
+              "region": [
+                301,
+                538,
+                318.1914,
+                556
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 2,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    286.0,
+                    577.5546872,
+                    317.82226479999997,
+                    589.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s03-n2",
+              "annotation_index": 1,
+              "text": "۱۲٫۵",
+              "region": [
+                471,
+                538,
+                492.8906,
+                556
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s03-n3",
+              "annotation_index": 2,
+              "text": "١٬٢٣٤",
+              "region": [
+                301,
+                498,
+                327.332,
+                516
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s03-n4",
+              "annotation_index": 3,
+              "text": "۰/۴",
+              "region": [
+                471,
+                498,
+                487.8633,
+                516
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s03-n5",
+              "annotation_index": 4,
+              "text": "۲۰۲۶",
+              "region": [
+                71,
+                731,
+                94.4668,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 0,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s03-n6",
+              "annotation_index": 5,
+              "text": "۱۹",
+              "region": [
+                122,
+                538,
+                131.2461,
+                556
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 1,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {}
+        },
+        "character": {
+          "matching": {
+            "pairs": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                3
+              ]
+            ],
+            "prediction_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched",
+              "3": "matched",
+              "4": "matched",
+              "5": "matched"
+            },
+            "annotation_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched",
+              "3": "matched",
+              "4": "matched",
+              "5": "matched"
+            }
+          },
+          "details": [
+            {
+              "id": "s03-n1",
+              "annotation_index": 0,
+              "text": "۰۰۷",
+              "region": [
+                301,
+                538,
+                318.1914,
+                556
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 2,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    286.0,
+                    577.5546872,
+                    317.82226479999997,
+                    589.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s03-n2",
+              "annotation_index": 1,
+              "text": "۱۲٫۵",
+              "region": [
+                471,
+                538,
+                492.8906,
+                556
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "matched",
+              "prediction_index": 3,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Rate",
+                  "region": [
+                    456.0,
+                    577.5546872,
+                    480.210936,
+                    589.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s03-n3",
+              "annotation_index": 2,
+              "text": "١٬٢٣٤",
+              "region": [
+                301,
+                498,
+                327.332,
+                516
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 4,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    286.0,
+                    577.5546872,
+                    317.82226479999997,
+                    589.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s03-n4",
+              "annotation_index": 3,
+              "text": "۰/۴",
+              "region": [
+                471,
+                498,
+                487.8633,
+                516
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "matched",
+              "prediction_index": 5,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Rate",
+                  "region": [
+                    456.0,
+                    577.5546872,
+                    480.210936,
+                    589.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s03-n5",
+              "annotation_index": 4,
+              "text": "۲۰۲۶",
+              "region": [
+                71,
+                731,
+                94.4668,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 0,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s03-n6",
+              "annotation_index": 5,
+              "text": "۱۹",
+              "region": [
+                122,
+                538,
+                131.2461,
+                556
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 1,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {
+            "unresolved_word_boundary": 6,
+            "ambiguous_order": 0
+          }
+        }
+      }
+    },
+    "stress04": {
+      "renderer": "ReportLab",
+      "methods": {
+        "legacy": {
+          "matching": {
+            "pairs": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "prediction_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched"
+            },
+            "annotation_status": {
+              "0": "matched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "unmatched",
+              "4": "matched",
+              "5": "matched"
+            }
+          },
+          "details": [
+            {
+              "id": "s04-n1",
+              "annotation_index": 0,
+              "text": "007",
+              "region": [
+                275,
+                509,
+                295.2324,
+                527
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 2,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    260.0,
+                    548.5546872,
+                    291.82226479999997,
+                    560.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s04-n2",
+              "annotation_index": 1,
+              "text": "12.5",
+              "region": [
+                445,
+                509,
+                468.4902,
+                527
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s04-n3",
+              "annotation_index": 2,
+              "text": "1,234",
+              "region": [
+                275,
+                469,
+                304.3379,
+                487
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s04-n4",
+              "annotation_index": 3,
+              "text": "09/4",
+              "region": [
+                445,
+                469,
+                470.1777,
+                487
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s04-n5",
+              "annotation_index": 4,
+              "text": "2026",
+              "region": [
+                45,
+                731,
+                71.9766,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 0,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s04-n6",
+              "annotation_index": 5,
+              "text": "19",
+              "region": [
+                96,
+                509,
+                109.4883,
+                527
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 1,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {}
+        },
+        "character": {
+          "matching": {
+            "pairs": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                3
+              ]
+            ],
+            "prediction_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched",
+              "3": "matched",
+              "4": "matched",
+              "5": "matched"
+            },
+            "annotation_status": {
+              "0": "matched",
+              "1": "matched",
+              "2": "matched",
+              "3": "matched",
+              "4": "matched",
+              "5": "matched"
+            }
+          },
+          "details": [
+            {
+              "id": "s04-n1",
+              "annotation_index": 0,
+              "text": "007",
+              "region": [
+                275,
+                509,
+                295.2324,
+                527
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 2,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    260.0,
+                    548.5546872,
+                    291.82226479999997,
+                    560.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s04-n2",
+              "annotation_index": 1,
+              "text": "12.5",
+              "region": [
+                445,
+                509,
+                468.4902,
+                527
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "matched",
+              "prediction_index": 3,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Rate",
+                  "region": [
+                    430.0,
+                    548.5546872,
+                    454.210936,
+                    560.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s04-n3",
+              "annotation_index": 2,
+              "text": "1,234",
+              "region": [
+                275,
+                469,
+                304.3379,
+                487
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "matched",
+              "prediction_index": 4,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Count",
+                  "region": [
+                    260.0,
+                    548.5546872,
+                    291.82226479999997,
+                    560.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s04-n4",
+              "annotation_index": 3,
+              "text": "09/4",
+              "region": [
+                445,
+                469,
+                470.1777,
+                487
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "matched",
+              "prediction_index": 5,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": true,
+              "correct_candidates": [
+                {
+                  "text": "Rate",
+                  "region": [
+                    430.0,
+                    548.5546872,
+                    454.210936,
+                    560.5546872
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "s04-n5",
+              "annotation_index": 4,
+              "text": "2026",
+              "region": [
+                45,
+                731,
+                71.9766,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 0,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s04-n6",
+              "annotation_index": 5,
+              "text": "19",
+              "region": [
+                96,
+                509,
+                109.4883,
+                527
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "matched",
+              "prediction_index": 1,
+              "exact_unicode": true,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {
+            "unresolved_word_boundary": 6,
+            "ambiguous_order": 0
+          }
+        }
+      }
+    },
+    "stress05": {
+      "renderer": "LibreOffice Draw",
+      "methods": {
+        "legacy": {
+          "matching": {
+            "pairs": [],
+            "prediction_status": {
+              "0": "unmatched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "split_or_merged",
+              "4": "split_or_merged",
+              "5": "split_or_merged"
+            },
+            "annotation_status": {
+              "0": "unmatched",
+              "1": "ambiguous",
+              "2": "ambiguous",
+              "3": "ambiguous",
+              "4": "unmatched",
+              "5": "unmatched"
+            }
+          },
+          "details": [
+            {
+              "id": "s05-n1",
+              "annotation_index": 0,
+              "text": "۰۰۷",
+              "region": [
+                288,
+                596,
+                330.0,
+                614
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n2",
+              "annotation_index": 1,
+              "text": "۱۲٫۵",
+              "region": [
+                458,
+                596,
+                509.0,
+                614
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n3",
+              "annotation_index": 2,
+              "text": "١٬٢٣٤",
+              "region": [
+                288,
+                556,
+                348.0,
+                574
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n4",
+              "annotation_index": 3,
+              "text": "۰/۴",
+              "region": [
+                458,
+                556,
+                500.0,
+                574
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n5",
+              "annotation_index": 4,
+              "text": "۲۰۲۶",
+              "region": [
+                58,
+                731,
+                109.0,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n6",
+              "annotation_index": 5,
+              "text": "۱۹",
+              "region": [
+                109,
+                596,
+                142.0,
+                614
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {}
+        },
+        "character": {
+          "matching": {
+            "pairs": [],
+            "prediction_status": {
+              "0": "unmatched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "split_or_merged",
+              "4": "split_or_merged",
+              "5": "split_or_merged",
+              "6": "split_or_merged",
+              "7": "split_or_merged",
+              "8": "split_or_merged"
+            },
+            "annotation_status": {
+              "0": "unmatched",
+              "1": "ambiguous",
+              "2": "ambiguous",
+              "3": "ambiguous",
+              "4": "unmatched",
+              "5": "unmatched"
+            }
+          },
+          "details": [
+            {
+              "id": "s05-n1",
+              "annotation_index": 0,
+              "text": "۰۰۷",
+              "region": [
+                288,
+                596,
+                330.0,
+                614
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n2",
+              "annotation_index": 1,
+              "text": "۱۲٫۵",
+              "region": [
+                458,
+                596,
+                509.0,
+                614
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n3",
+              "annotation_index": 2,
+              "text": "١٬٢٣٤",
+              "region": [
+                288,
+                556,
+                348.0,
+                574
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n4",
+              "annotation_index": 3,
+              "text": "۰/۴",
+              "region": [
+                458,
+                556,
+                500.0,
+                574
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n5",
+              "annotation_index": 4,
+              "text": "۲۰۲۶",
+              "region": [
+                58,
+                731,
+                109.0,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s05-n6",
+              "annotation_index": 5,
+              "text": "۱۹",
+              "region": [
+                109,
+                596,
+                142.0,
+                614
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {
+            "unresolved_word_boundary": 9,
+            "ambiguous_order": 0
+          }
+        }
+      }
+    },
+    "stress06": {
+      "renderer": "LibreOffice Draw",
+      "methods": {
+        "legacy": {
+          "matching": {
+            "pairs": [],
+            "prediction_status": {
+              "0": "unmatched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "split_or_merged",
+              "4": "split_or_merged",
+              "5": "split_or_merged"
+            },
+            "annotation_status": {
+              "0": "unmatched",
+              "1": "ambiguous",
+              "2": "ambiguous",
+              "3": "ambiguous",
+              "4": "unmatched",
+              "5": "unmatched"
+            }
+          },
+          "details": [
+            {
+              "id": "s06-n1",
+              "annotation_index": 0,
+              "text": "007",
+              "region": [
+                301,
+                567,
+                343.0,
+                585
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n2",
+              "annotation_index": 1,
+              "text": "12.5",
+              "region": [
+                471,
+                567,
+                522.0,
+                585
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n3",
+              "annotation_index": 2,
+              "text": "1,234",
+              "region": [
+                301,
+                527,
+                361.0,
+                545
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n4",
+              "annotation_index": 3,
+              "text": "09/4",
+              "region": [
+                471,
+                527,
+                522.0,
+                545
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n5",
+              "annotation_index": 4,
+              "text": "2026",
+              "region": [
+                71,
+                731,
+                122.0,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n6",
+              "annotation_index": 5,
+              "text": "19",
+              "region": [
+                122,
+                567,
+                155.0,
+                585
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {}
+        },
+        "character": {
+          "matching": {
+            "pairs": [],
+            "prediction_status": {
+              "0": "unmatched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "split_or_merged",
+              "4": "split_or_merged",
+              "5": "split_or_merged",
+              "6": "split_or_merged",
+              "7": "split_or_merged",
+              "8": "split_or_merged"
+            },
+            "annotation_status": {
+              "0": "unmatched",
+              "1": "ambiguous",
+              "2": "ambiguous",
+              "3": "ambiguous",
+              "4": "unmatched",
+              "5": "unmatched"
+            }
+          },
+          "details": [
+            {
+              "id": "s06-n1",
+              "annotation_index": 0,
+              "text": "007",
+              "region": [
+                301,
+                567,
+                343.0,
+                585
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n2",
+              "annotation_index": 1,
+              "text": "12.5",
+              "region": [
+                471,
+                567,
+                522.0,
+                585
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n3",
+              "annotation_index": 2,
+              "text": "1,234",
+              "region": [
+                301,
+                527,
+                361.0,
+                545
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n4",
+              "annotation_index": 3,
+              "text": "09/4",
+              "region": [
+                471,
+                527,
+                522.0,
+                545
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n5",
+              "annotation_index": 4,
+              "text": "2026",
+              "region": [
+                71,
+                731,
+                122.0,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s06-n6",
+              "annotation_index": 5,
+              "text": "19",
+              "region": [
+                122,
+                567,
+                155.0,
+                585
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {
+            "unresolved_word_boundary": 9,
+            "ambiguous_order": 0
+          }
+        }
+      }
+    },
+    "stress07": {
+      "renderer": "LibreOffice Draw",
+      "methods": {
+        "legacy": {
+          "matching": {
+            "pairs": [],
+            "prediction_status": {
+              "0": "unmatched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "split_or_merged",
+              "4": "split_or_merged",
+              "5": "split_or_merged"
+            },
+            "annotation_status": {
+              "0": "unmatched",
+              "1": "ambiguous",
+              "2": "ambiguous",
+              "3": "ambiguous",
+              "4": "unmatched",
+              "5": "unmatched"
+            }
+          },
+          "details": [
+            {
+              "id": "s07-n1",
+              "annotation_index": 0,
+              "text": "۰۰۷۲",
+              "region": [
+                275,
+                538,
+                326.0,
+                556
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n2",
+              "annotation_index": 1,
+              "text": "۱۲٫۵",
+              "region": [
+                445,
+                538,
+                496.0,
+                556
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n3",
+              "annotation_index": 2,
+              "text": "١٬٢٣٤",
+              "region": [
+                275,
+                498,
+                335.0,
+                516
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n4",
+              "annotation_index": 3,
+              "text": "۰/۴",
+              "region": [
+                445,
+                498,
+                487.0,
+                516
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n5",
+              "annotation_index": 4,
+              "text": "۲۰۲۶",
+              "region": [
+                45,
+                731,
+                96.0,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n6",
+              "annotation_index": 5,
+              "text": "۱۹",
+              "region": [
+                96,
+                538,
+                129.0,
+                556
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {}
+        },
+        "character": {
+          "matching": {
+            "pairs": [],
+            "prediction_status": {
+              "0": "unmatched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "split_or_merged",
+              "4": "split_or_merged",
+              "5": "split_or_merged",
+              "6": "split_or_merged",
+              "7": "split_or_merged",
+              "8": "split_or_merged"
+            },
+            "annotation_status": {
+              "0": "unmatched",
+              "1": "ambiguous",
+              "2": "ambiguous",
+              "3": "ambiguous",
+              "4": "unmatched",
+              "5": "unmatched"
+            }
+          },
+          "details": [
+            {
+              "id": "s07-n1",
+              "annotation_index": 0,
+              "text": "۰۰۷۲",
+              "region": [
+                275,
+                538,
+                326.0,
+                556
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n2",
+              "annotation_index": 1,
+              "text": "۱۲٫۵",
+              "region": [
+                445,
+                538,
+                496.0,
+                556
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n3",
+              "annotation_index": 2,
+              "text": "١٬٢٣٤",
+              "region": [
+                275,
+                498,
+                335.0,
+                516
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n4",
+              "annotation_index": 3,
+              "text": "۰/۴",
+              "region": [
+                445,
+                498,
+                487.0,
+                516
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n5",
+              "annotation_index": 4,
+              "text": "۲۰۲۶",
+              "region": [
+                45,
+                731,
+                96.0,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s07-n6",
+              "annotation_index": 5,
+              "text": "۱۹",
+              "region": [
+                96,
+                538,
+                129.0,
+                556
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {
+            "unresolved_word_boundary": 9,
+            "ambiguous_order": 0
+          }
+        }
+      }
+    },
+    "stress08": {
+      "renderer": "LibreOffice Draw",
+      "methods": {
+        "legacy": {
+          "matching": {
+            "pairs": [],
+            "prediction_status": {
+              "0": "unmatched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "split_or_merged",
+              "4": "split_or_merged",
+              "5": "split_or_merged"
+            },
+            "annotation_status": {
+              "0": "unmatched",
+              "1": "ambiguous",
+              "2": "ambiguous",
+              "3": "ambiguous",
+              "4": "unmatched",
+              "5": "unmatched"
+            }
+          },
+          "details": [
+            {
+              "id": "s08-n1",
+              "annotation_index": 0,
+              "text": "0073",
+              "region": [
+                288,
+                509,
+                339.0,
+                527
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n2",
+              "annotation_index": 1,
+              "text": "12.5",
+              "region": [
+                458,
+                509,
+                509.0,
+                527
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n3",
+              "annotation_index": 2,
+              "text": "1,234",
+              "region": [
+                288,
+                469,
+                348.0,
+                487
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n4",
+              "annotation_index": 3,
+              "text": "09/4",
+              "region": [
+                458,
+                469,
+                509.0,
+                487
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n5",
+              "annotation_index": 4,
+              "text": "2026",
+              "region": [
+                58,
+                731,
+                109.0,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n6",
+              "annotation_index": 5,
+              "text": "19",
+              "region": [
+                109,
+                509,
+                142.0,
+                527
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {}
+        },
+        "character": {
+          "matching": {
+            "pairs": [],
+            "prediction_status": {
+              "0": "unmatched",
+              "1": "unmatched",
+              "2": "unmatched",
+              "3": "split_or_merged",
+              "4": "split_or_merged",
+              "5": "split_or_merged",
+              "6": "split_or_merged",
+              "7": "split_or_merged",
+              "8": "split_or_merged"
+            },
+            "annotation_status": {
+              "0": "unmatched",
+              "1": "ambiguous",
+              "2": "ambiguous",
+              "3": "ambiguous",
+              "4": "unmatched",
+              "5": "unmatched"
+            }
+          },
+          "details": [
+            {
+              "id": "s08-n1",
+              "annotation_index": 0,
+              "text": "0073",
+              "region": [
+                288,
+                509,
+                339.0,
+                527
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "value",
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n2",
+              "annotation_index": 1,
+              "text": "12.5",
+              "region": [
+                458,
+                509,
+                509.0,
+                527
+              ],
+              "classification": "table_cell",
+              "row_id": "r1",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n3",
+              "annotation_index": 2,
+              "text": "1,234",
+              "region": [
+                288,
+                469,
+                348.0,
+                487
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "value",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n4",
+              "annotation_index": 3,
+              "text": "09/4",
+              "region": [
+                458,
+                469,
+                509.0,
+                487
+              ],
+              "classification": "table_cell",
+              "row_id": "r2",
+              "column_id": "rate",
+              "status": "ambiguous",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n5",
+              "annotation_index": 4,
+              "text": "2026",
+              "region": [
+                58,
+                731,
+                109.0,
+                749
+              ],
+              "classification": "non_table",
+              "row_id": null,
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            },
+            {
+              "id": "s08-n6",
+              "annotation_index": 5,
+              "text": "19",
+              "region": [
+                109,
+                509,
+                142.0,
+                527
+              ],
+              "classification": "label_fragment",
+              "row_id": "r1",
+              "column_id": null,
+              "status": "unmatched",
+              "prediction_index": null,
+              "exact_unicode": false,
+              "correct_cell_candidate_available": null,
+              "correct_candidates": []
+            }
+          ],
+          "flags": {
+            "unresolved_word_boundary": 9,
+            "ambiguous_order": 0
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "legacy": {
+      "overall": {
+        "counts": {
+          "spans": 48,
+          "matched": 12,
+          "unmatched": 24,
+          "ambiguous": 12,
+          "exact_unicode": 12
+        },
+        "classification": {
+          "table_cell": {
+            "spans": 32,
+            "matched": 4,
+            "unmatched": 16,
+            "ambiguous": 12,
+            "exact_unicode": 4
+          },
+          "non_table": {
+            "spans": 8,
+            "matched": 4,
+            "unmatched": 4,
+            "ambiguous": 0,
+            "exact_unicode": 4
+          },
+          "label_fragment": {
+            "spans": 8,
+            "matched": 4,
+            "unmatched": 4,
+            "ambiguous": 0,
+            "exact_unicode": 4
+          }
+        },
+        "prediction_status": {
+          "matched": 12,
+          "unmatched": 12,
+          "ambiguous": 0,
+          "invalid": 0,
+          "split_or_merged": 12
+        },
+        "prediction_flags": {},
+        "preservation": {
+          "leading_zero": {
+            "authored_spans": 16,
+            "exact_unicode_matched": 4
+          },
+          "unicode_digits": {
+            "authored_spans": 24,
+            "exact_unicode_matched": 6
+          },
+          "separators": {
+            "authored_spans": 24,
+            "exact_unicode_matched": 0
+          }
+        },
+        "candidate_availability": {
+          "available": 4,
+          "matched_table_spans": 4,
+          "all_table_spans": 32
+        }
+      },
+      "by_renderer": {
+        "ReportLab": {
+          "counts": {
+            "spans": 24,
+            "matched": 12,
+            "unmatched": 12,
+            "ambiguous": 0,
+            "exact_unicode": 12
+          },
+          "classification": {
+            "table_cell": {
+              "spans": 16,
+              "matched": 4,
+              "unmatched": 12,
+              "ambiguous": 0,
+              "exact_unicode": 4
+            },
+            "non_table": {
+              "spans": 4,
+              "matched": 4,
+              "unmatched": 0,
+              "ambiguous": 0,
+              "exact_unicode": 4
+            },
+            "label_fragment": {
+              "spans": 4,
+              "matched": 4,
+              "unmatched": 0,
+              "ambiguous": 0,
+              "exact_unicode": 4
+            }
+          },
+          "prediction_status": {
+            "matched": 12,
+            "unmatched": 0,
+            "ambiguous": 0,
+            "invalid": 0,
+            "split_or_merged": 0
+          },
+          "prediction_flags": {},
+          "preservation": {
+            "leading_zero": {
+              "authored_spans": 8,
+              "exact_unicode_matched": 4
+            },
+            "unicode_digits": {
+              "authored_spans": 12,
+              "exact_unicode_matched": 6
+            },
+            "separators": {
+              "authored_spans": 12,
+              "exact_unicode_matched": 0
+            }
+          },
+          "candidate_availability": {
+            "available": 4,
+            "matched_table_spans": 4,
+            "all_table_spans": 16
+          }
+        },
+        "LibreOffice Draw": {
+          "counts": {
+            "spans": 24,
+            "matched": 0,
+            "unmatched": 12,
+            "ambiguous": 12,
+            "exact_unicode": 0
+          },
+          "classification": {
+            "table_cell": {
+              "spans": 16,
+              "matched": 0,
+              "unmatched": 4,
+              "ambiguous": 12,
+              "exact_unicode": 0
+            },
+            "non_table": {
+              "spans": 4,
+              "matched": 0,
+              "unmatched": 4,
+              "ambiguous": 0,
+              "exact_unicode": 0
+            },
+            "label_fragment": {
+              "spans": 4,
+              "matched": 0,
+              "unmatched": 4,
+              "ambiguous": 0,
+              "exact_unicode": 0
+            }
+          },
+          "prediction_status": {
+            "matched": 0,
+            "unmatched": 12,
+            "ambiguous": 0,
+            "invalid": 0,
+            "split_or_merged": 12
+          },
+          "prediction_flags": {},
+          "preservation": {
+            "leading_zero": {
+              "authored_spans": 8,
+              "exact_unicode_matched": 0
+            },
+            "unicode_digits": {
+              "authored_spans": 12,
+              "exact_unicode_matched": 0
+            },
+            "separators": {
+              "authored_spans": 12,
+              "exact_unicode_matched": 0
+            }
+          },
+          "candidate_availability": {
+            "available": 0,
+            "matched_table_spans": 0,
+            "all_table_spans": 16
+          }
+        }
+      }
+    },
+    "character": {
+      "overall": {
+        "counts": {
+          "spans": 48,
+          "matched": 24,
+          "unmatched": 12,
+          "ambiguous": 12,
+          "exact_unicode": 24
+        },
+        "classification": {
+          "table_cell": {
+            "spans": 32,
+            "matched": 16,
+            "unmatched": 4,
+            "ambiguous": 12,
+            "exact_unicode": 16
+          },
+          "non_table": {
+            "spans": 8,
+            "matched": 4,
+            "unmatched": 4,
+            "ambiguous": 0,
+            "exact_unicode": 4
+          },
+          "label_fragment": {
+            "spans": 8,
+            "matched": 4,
+            "unmatched": 4,
+            "ambiguous": 0,
+            "exact_unicode": 4
+          }
+        },
+        "prediction_status": {
+          "matched": 24,
+          "unmatched": 12,
+          "ambiguous": 0,
+          "invalid": 0,
+          "split_or_merged": 24
+        },
+        "prediction_flags": {
+          "unresolved_word_boundary": 60,
+          "ambiguous_order": 0
+        },
+        "preservation": {
+          "leading_zero": {
+            "authored_spans": 16,
+            "exact_unicode_matched": 8
+          },
+          "unicode_digits": {
+            "authored_spans": 24,
+            "exact_unicode_matched": 12
+          },
+          "separators": {
+            "authored_spans": 24,
+            "exact_unicode_matched": 12
+          }
+        },
+        "candidate_availability": {
+          "available": 16,
+          "matched_table_spans": 16,
+          "all_table_spans": 32
+        }
+      },
+      "by_renderer": {
+        "ReportLab": {
+          "counts": {
+            "spans": 24,
+            "matched": 24,
+            "unmatched": 0,
+            "ambiguous": 0,
+            "exact_unicode": 24
+          },
+          "classification": {
+            "table_cell": {
+              "spans": 16,
+              "matched": 16,
+              "unmatched": 0,
+              "ambiguous": 0,
+              "exact_unicode": 16
+            },
+            "non_table": {
+              "spans": 4,
+              "matched": 4,
+              "unmatched": 0,
+              "ambiguous": 0,
+              "exact_unicode": 4
+            },
+            "label_fragment": {
+              "spans": 4,
+              "matched": 4,
+              "unmatched": 0,
+              "ambiguous": 0,
+              "exact_unicode": 4
+            }
+          },
+          "prediction_status": {
+            "matched": 24,
+            "unmatched": 0,
+            "ambiguous": 0,
+            "invalid": 0,
+            "split_or_merged": 0
+          },
+          "prediction_flags": {
+            "unresolved_word_boundary": 24,
+            "ambiguous_order": 0
+          },
+          "preservation": {
+            "leading_zero": {
+              "authored_spans": 8,
+              "exact_unicode_matched": 8
+            },
+            "unicode_digits": {
+              "authored_spans": 12,
+              "exact_unicode_matched": 12
+            },
+            "separators": {
+              "authored_spans": 12,
+              "exact_unicode_matched": 12
+            }
+          },
+          "candidate_availability": {
+            "available": 16,
+            "matched_table_spans": 16,
+            "all_table_spans": 16
+          }
+        },
+        "LibreOffice Draw": {
+          "counts": {
+            "spans": 24,
+            "matched": 0,
+            "unmatched": 12,
+            "ambiguous": 12,
+            "exact_unicode": 0
+          },
+          "classification": {
+            "table_cell": {
+              "spans": 16,
+              "matched": 0,
+              "unmatched": 4,
+              "ambiguous": 12,
+              "exact_unicode": 0
+            },
+            "non_table": {
+              "spans": 4,
+              "matched": 0,
+              "unmatched": 4,
+              "ambiguous": 0,
+              "exact_unicode": 0
+            },
+            "label_fragment": {
+              "spans": 4,
+              "matched": 0,
+              "unmatched": 4,
+              "ambiguous": 0,
+              "exact_unicode": 0
+            }
+          },
+          "prediction_status": {
+            "matched": 0,
+            "unmatched": 12,
+            "ambiguous": 0,
+            "invalid": 0,
+            "split_or_merged": 24
+          },
+          "prediction_flags": {
+            "unresolved_word_boundary": 36,
+            "ambiguous_order": 0
+          },
+          "preservation": {
+            "leading_zero": {
+              "authored_spans": 8,
+              "exact_unicode_matched": 0
+            },
+            "unicode_digits": {
+              "authored_spans": 12,
+              "exact_unicode_matched": 0
+            },
+            "separators": {
+              "authored_spans": 12,
+              "exact_unicode_matched": 0
+            }
+          },
+          "candidate_availability": {
+            "available": 0,
+            "matched_table_spans": 0,
+            "all_table_spans": 16
+          }
+        }
+      }
+    }
+  }
+}
