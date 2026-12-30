@@ -1,3 +1,4 @@
+import argparse
 import asyncio
 import json
 import io
@@ -130,3 +131,95 @@ def test_real_worker(tmp_path, monkeypatch, fixture, operation, page):
         result = await client.run(path, data, operation, page)
         assert result == await run_pdf(data, operation, page)
     exercise(tmp_path, scenario)
+
+
+def test_linux_credentials_validation(monkeypatch):
+    class Sock:
+        def __init__(self, value):
+            self.value = value
+
+        def getsockopt(self, *args):
+            if isinstance(self.value, Exception):
+                raise self.value
+            return self.value
+
+    monkeypatch.setattr(broker.socket, 'SO_PEERCRED', 17, raising=False)
+    assert broker.linux_peer_uid(Sock(struct.pack('=iII', 123, 42, 99))) == 42
+    for value in (b'', b'bad', struct.pack('=iII', 0, 42, 99),
+                  struct.pack('=iII', 123, 0xffffffff, 99), OSError('failed')):
+        with pytest.raises(PDFError):
+            broker.linux_peer_uid(Sock(value))
+    with pytest.raises(PDFError):
+        broker.linux_peer_uid(None)
+
+
+def test_allowlist_configuration(monkeypatch):
+    monkeypatch.setattr(broker.sys, 'platform', 'linux')
+    monkeypatch.setattr(broker.socket, 'SO_PEERCRED', 17, raising=False)
+    assert broker.validate_policy('linux-allowlist', [42, 43]) == {42, 43}
+    for mode, uids in [('linux-allowlist', []), ('linux-allowlist', [-1]),
+                       ('linux-allowlist', [True]), ('linux-allowlist', [0xffffffff]),
+                       ('same-uid', [42]), ('bad', [42])]:
+        with pytest.raises(PDFError):
+            broker.validate_policy(mode, uids)
+    monkeypatch.setattr(broker.sys, 'platform', 'darwin')
+    with pytest.raises(PDFError, match='Linux'):
+        broker.validate_policy('linux-allowlist', [42])
+    for value in ('-1', '+1', ' 1', '1.0', '4294967295', ''):
+        with pytest.raises(argparse.ArgumentTypeError):
+            broker.numeric_uid(value)
+    assert broker.numeric_uid('123') == 123
+
+
+def test_linux_mode_rejects_before_request(tmp_path, monkeypatch):
+    monkeypatch.setattr(broker.sys, 'platform', 'linux')
+    monkeypatch.setattr(broker.socket, 'SO_PEERCRED', 17, raising=False)
+    for result in (99, PDFError('unavailable')):
+        instance = broker.Broker('linux-allowlist', [42])
+        class Writer:
+            closed = False
+            def get_extra_info(self, name):
+                return object()
+            def close(self):
+                self.closed = True
+            async def wait_closed(self):
+                pass
+        writer = Writer()
+        def credentials(sock):
+            if isinstance(result, Exception):
+                raise result
+            return result
+        monkeypatch.setattr(broker, 'linux_peer_uid', credentials)
+        async def forbidden(*args):
+            pytest.fail('request was processed')
+        monkeypatch.setattr(instance, 'request', forbidden)
+        asyncio.run(instance.handle(None, writer))
+        assert writer.closed
+
+
+def test_allowlist_directory_rejects_other_writers(tmp_path):
+    tmp_path.chmod(0o711)
+    assert broker.private_directory(tmp_path, 'linux-allowlist') == tmp_path
+    tmp_path.chmod(0o733)
+    with pytest.raises(PDFError):
+        broker.private_directory(tmp_path, 'linux-allowlist')
+
+
+def test_linux_mode_allows_configured_peer(monkeypatch):
+    monkeypatch.setattr(broker.sys, 'platform', 'linux')
+    monkeypatch.setattr(broker.socket, 'SO_PEERCRED', 17, raising=False)
+    monkeypatch.setattr(broker, 'linux_peer_uid', lambda sock: 42)
+    instance = broker.Broker('linux-allowlist', [42])
+    called = []
+    async def request(reader, writer):
+        called.append(True)
+    monkeypatch.setattr(instance, 'request', request)
+    class Writer:
+        def get_extra_info(self, name):
+            return object()
+        def close(self):
+            pass
+        async def wait_closed(self):
+            pass
+    asyncio.run(instance.handle(None, Writer()))
+    assert called == [True]

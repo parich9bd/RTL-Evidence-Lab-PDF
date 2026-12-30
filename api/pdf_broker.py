@@ -1,4 +1,4 @@
-"""Standalone, same-UID local broker for the experimental PDF launcher."""
+"""Standalone local broker for the experimental PDF launcher."""
 import argparse
 import asyncio
 import json
@@ -52,11 +52,50 @@ def peer_uid(sock):
     raise PDFError('Peer credentials unavailable')
 
 
-def private_directory(path):
+def linux_peer_uid(sock):
+    if sock is None:
+        raise PDFError('Peer credentials unavailable')
+    try:
+        credentials = sock.getsockopt(socket.SOL_SOCKET, socket.SO_PEERCRED, 12)
+        if len(credentials) != 12:
+            raise PDFError('Invalid peer credentials')
+        pid, uid, _ = struct.unpack('=iII', credentials)
+        if pid <= 0 or uid == 0xffffffff:
+            raise PDFError('Invalid peer credentials')
+        return uid
+    except (AttributeError, OSError, struct.error) as exc:
+        raise PDFError('Peer credentials unavailable') from exc
+
+
+def validate_policy(mode, uids):
+    if mode == 'same-uid':
+        if uids:
+            raise PDFError('UID allowlist requires linux-allowlist mode')
+        return frozenset()
+    if mode != 'linux-allowlist':
+        raise PDFError('Invalid peer credential mode')
+    if sys.platform != 'linux' or not hasattr(socket, 'SO_PEERCRED'):
+        raise PDFError('Linux SO_PEERCRED required')
+    if not uids or any(type(uid) is not int or not 0 <= uid < 0xffffffff for uid in uids):
+        raise PDFError('Invalid UID allowlist')
+    return frozenset(uids)
+
+
+def numeric_uid(value):
+    if not value.isascii() or not value.isdecimal():
+        raise argparse.ArgumentTypeError('UID must be an unsigned decimal integer')
+    uid = int(value)
+    if uid >= 0xffffffff:
+        raise argparse.ArgumentTypeError('UID out of range')
+    return uid
+
+
+def private_directory(path, mode='same-uid'):
     path = Path(path)
     info = path.lstat()
-    if not stat.S_ISDIR(info.st_mode) or info.st_uid != os.geteuid() or info.st_mode & 0o077:
-        raise PDFError('Socket directory must be owned and private')
+    if (not stat.S_ISDIR(info.st_mode) or info.st_uid != os.geteuid()
+            or info.st_mode & (0o077 if mode == 'same-uid' else 0o022)):
+        raise PDFError('Socket directory must be owned and protected from other writers')
     return path
 
 
@@ -75,7 +114,9 @@ async def write_frame(writer, data, limit):
 
 
 class Broker:
-    def __init__(self):
+    def __init__(self, mode='same-uid', uids=()):
+        self.uids = validate_policy(mode, uids)
+        self.mode = mode
         self.busy = False
         self.tasks = set()
 
@@ -84,7 +125,11 @@ class Broker:
         self.tasks.add(task)
         acquired = False
         try:
-            if peer_uid(writer.get_extra_info('socket')) != os.geteuid():
+            sock = writer.get_extra_info('socket')
+            if self.mode == 'same-uid':
+                if peer_uid(sock) != os.geteuid():
+                    return
+            elif linux_peer_uid(sock) not in self.uids:
                 return
             if self.busy:
                 await asyncio.wait_for(self.respond(writer, {'ok': False, 'error': 'Broker busy'}), 2)
@@ -137,14 +182,14 @@ class Broker:
             await asyncio.gather(job, disconnect, return_exceptions=True)
 
 
-async def serve(directory):
-    path = private_directory(directory) / 'broker.sock'
-    broker = Broker()
+async def serve(directory, mode='same-uid', uids=()):
+    broker = Broker(mode, uids)
+    path = private_directory(directory, mode) / 'broker.sock'
     # Never unlink a pre-existing endpoint, even if it appears stale.
     if os.path.lexists(path):
         raise PDFError('Socket path already exists')
     server = await asyncio.start_unix_server(broker.handle, path=str(path))
-    os.chmod(path, 0o600)
+    os.chmod(path, 0o600 if mode == 'same-uid' else 0o666)
     identity = path.lstat()
     try:
         async with server:
@@ -166,9 +211,11 @@ async def serve(directory):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('socket_directory', type=Path)
+    parser.add_argument('--peer-mode', choices=('same-uid', 'linux-allowlist'), default='same-uid')
+    parser.add_argument('--allow-uid', type=numeric_uid, action='append', default=[])
     args = parser.parse_args()
     try:
-        asyncio.run(serve(args.socket_directory))
+        asyncio.run(serve(args.socket_directory, args.peer_mode, args.allow_uid))
     except KeyboardInterrupt:
         return 0
     except (OSError, PDFError) as exc:
