@@ -4,19 +4,21 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { PDFDocumentProxy, RenderTask } from 'pdfjs-dist';
 import type { Page } from './review';
 import { Icon } from './visuals';
+import { documentRequest } from './document-api';
 
 import { makeSession, MAX_GLYPHS, MAX_GROUPS, MAX_TEXT, MAX_SESSION_BYTES, restoreSession, withEvent, type Action, type Evidence, type Group } from './session';
 
-export default function EvidenceWorkspace({ file, pdf, pages, current, move, lang, documentId, onDirty, isActive }: { file: File; pdf: PDFDocumentProxy; pages: Page[]; current: number; move: (n: number) => void; lang: 'en' | 'fa'; documentId: string; onDirty: (dirty: boolean) => void; isActive: boolean }) {
+export default function EvidenceWorkspace({ file, pdf, pages, current, move, lang, documentId, onDirty, isActive, initialGroups, savedId, onSaved, onExpired }: { file: File; pdf: PDFDocumentProxy; pages: Page[]; current: number; move: (n: number) => void; lang: 'en' | 'fa'; documentId: string; onDirty: (dirty: boolean) => void; isActive: boolean; initialGroups?: Group[]; savedId: string | null; onSaved: () => void; onExpired: () => void }) {
   const [evidence, setEvidence] = useState<Evidence | null>(null);
   const [error, setError] = useState('');
   const [sessionError, setSessionError] = useState('');
   const [sessionMessage, setSessionMessage] = useState<'' | 'downloaded' | 'restored' | 'exported'>('');
   const [importing, setImporting] = useState(false);
+  const [saving, setSaving] = useState(false);
   const alive = useRef(true);
   useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
   const [selected, setSelected] = useState<string[]>([]);
-  const [groups, setGroups] = useState<Group[]>([]);
+  const [groups, setGroups] = useState<Group[]>(initialGroups ?? []);
   const [active, setActive] = useState<string | null>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const fa = lang === 'fa';
@@ -24,6 +26,8 @@ export default function EvidenceWorkspace({ file, pdf, pages, current, move, lan
   const actionLabel = (value: Action) => fa ? ({ proposed: 'پیشنهاد', edited: 'ویرایش', linked_header: 'پیوند عنوان', asserted: 'بررسی انسانی', accepted: 'پذیرش', rejected: 'رد', restored: 'بازیابی', imported_snapshot: 'تصویر واردشده' })[value] : value;
   const group = groups.find(g => g.id === active);
   const sessionContents = useMemo(() => JSON.stringify(makeSession(documentId, pages.length, groups), null, 2), [documentId, pages.length, groups]);
+  const latestSession = useRef(sessionContents);
+  useEffect(() => { latestSession.current = sessionContents; }, [sessionContents]);
   const sessionBytes = useMemo(() => new Blob([sessionContents]).size, [sessionContents]);
   useEffect(() => {
     let cancelled = false;
@@ -51,6 +55,15 @@ export default function EvidenceWorkspace({ file, pdf, pages, current, move, lan
     const url = URL.createObjectURL(new Blob([JSON.stringify({ document_id: documentId, groups: approved }, null, 2)], { type: 'application/json' }));
     const a = document.createElement('a'); a.href = url; a.download = 'evidence-reviewed.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
     setSessionError(''); setSessionMessage('exported');
+  }
+  async function saveToAccount() {
+    if (!savedId) return;
+    setSessionError(''); setSaving(true);
+    try {
+      if (sessionBytes > MAX_SESSION_BYTES) throw new Error('Session exceeds 2 MiB');
+      await documentRequest(`/${savedId}/session`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: sessionContents });
+      if (alive.current && latestSession.current === sessionContents) onSaved();
+    } catch (e) { if (!alive.current) return; if (e instanceof Error && e.message === 'SESSION_EXPIRED') onExpired(); setSessionError(fa ? 'ذخیره نشست ناموفق بود.' : 'Could not save review session. Your current review remains open.'); } finally { if (alive.current) setSaving(false); }
   }
   function downloadSession() {
     if (sessionBytes > MAX_SESSION_BYTES) { setSessionError(fa ? 'نشست بیش از حد بزرگ است (حداکثر ۲ مگابایت).' : 'Session exceeds the 2 MiB limit.'); return; }
@@ -88,7 +101,7 @@ export default function EvidenceWorkspace({ file, pdf, pages, current, move, lan
     <div className="evidence-heading"><div><div className="eyebrow"><span className="eyebrow-dot" /> {fa ? 'فضای آزمایشی' : 'EXPERIMENTAL WORKSPACE'}</div><h2>{fa ? 'بررسی شواهد' : 'Make evidence visible.'}</h2><p>{fa ? 'از نویسه تا تصمیم، همراه با منبع.' : 'From a single glyph to a decision, with the source in sight.'}</p></div><div className="review-required"><Icon name="eye" /><span>{fa ? 'بررسی انسانی لازم است' : 'Human review required'}</span></div></div>
     <div className="review-path" aria-label={fa ? 'مراحل بررسی' : 'Review steps'}>{steps.map((step, i) => <div key={step} className={`path-step ${stage === i + 1 ? 'current' : ''}`}><span className="step-number">{String(i + 1).padStart(2, '0')}</span><span>{step}</span>{i < steps.length - 1 && <span className="step-line" aria-hidden="true" />}</div>)}</div>
     <div className="evidence-notice"><Icon name="eye" /><p><strong>{fa ? 'آزمایشی · بررسی انسانی لازم است' : 'Experimental · Human review required'}</strong><br/>{fa ? 'گروه‌بندی و ارتباط عنوان خودکار نیست. تأیید، گواهی ماشینی صحت نیست.' : 'Grouping and header links are never inferred. Approval is a human decision, not a machine certification.'}</p></div>
-    <div className="evidence-actions" id="session-actions"><div className="action-group"><button className="button button-quiet" onClick={download}><Icon name="download" />{fa ? 'دریافت شواهد تأییدشده' : 'Download approved evidence'}</button><button className="button button-quiet" onClick={downloadSession}><Icon name="file" />{fa ? 'دریافت نشست بررسی' : 'Download Review Session'}</button>{isActive && <label className="button button-quiet upload-control"><Icon name="restore" />{fa ? 'بازیابی نشست بررسی (JSON)' : 'Resume Review Session (JSON)'}<input className="sr-only" type="file" accept="application/json,.json" disabled={importing} onChange={e => { const f = e.target.files?.[0]; if (f) void resume(f); e.target.value = ''; }} /></label>}</div><span className={sessionBytes >= MAX_SESSION_BYTES * 0.8 ? 'session-size size-warning' : 'session-size'}>{fa ? 'حجم نشست' : 'Session size'}: {(sessionBytes / 1024 / 1024).toFixed(2)} / 2 MiB {sessionBytes >= MAX_SESSION_BYTES * 0.8 && (sessionBytes > MAX_SESSION_BYTES ? (fa ? '· بیش از محدودیت؛ برای دریافت نشست گروه‌ها را حذف کنید.' : '· Over the limit; remove groups before downloading.') : (fa ? '· نزدیک به محدودیت؛ برای کاهش حجم گروه‌ها را حذف کنید.' : '· Near the limit; remove groups to reduce its size.'))}</span></div>
+    <div className="evidence-actions" id="session-actions"><div className="action-group">{savedId && <button className="button button-primary" disabled={saving} onClick={() => void saveToAccount()}>{fa ? 'ذخیره تغییرات' : 'Save changes'}</button>}<button className="button button-quiet" onClick={download}><Icon name="download" />{fa ? 'دریافت شواهد تأییدشده' : 'Download approved evidence'}</button><button className="button button-quiet" onClick={downloadSession}><Icon name="file" />{fa ? 'دریافت نشست بررسی' : 'Download Review Session'}</button>{isActive && <label className="button button-quiet upload-control"><Icon name="restore" />{fa ? 'بازیابی نشست بررسی (JSON)' : 'Resume Review Session (JSON)'}<input className="sr-only" type="file" accept="application/json,.json" disabled={importing} onChange={e => { const f = e.target.files?.[0]; if (f) void resume(f); e.target.value = ''; }} /></label>}</div><span className={sessionBytes >= MAX_SESSION_BYTES * 0.8 ? 'session-size size-warning' : 'session-size'}>{fa ? 'حجم نشست' : 'Session size'}: {(sessionBytes / 1024 / 1024).toFixed(2)} / 2 MiB {sessionBytes >= MAX_SESSION_BYTES * 0.8 && (sessionBytes > MAX_SESSION_BYTES ? (fa ? '· بیش از محدودیت؛ برای دریافت نشست گروه‌ها را حذف کنید.' : '· Over the limit; remove groups before downloading.') : (fa ? '· نزدیک به محدودیت؛ برای کاهش حجم گروه‌ها را حذف کنید.' : '· Near the limit; remove groups to reduce its size.'))}</span></div>
     {sessionError && <p role="alert" className="feedback feedback-error">{sessionError}</p>}
     <p className={sessionMessage || importing ? 'feedback feedback-success' : 'sr-only'} aria-live="polite">{importing ? (fa ? 'در حال بررسی نشست…' : 'Validating session…') : sessionMessage === 'restored' ? (fa ? 'نشست بازیابی شد. بررسی‌های واردشده احراز هویت نشده‌اند؛ تأییدها باید دوباره بررسی شوند.' : 'Session restored. Imported reviews are not independently authenticated; approvals require re-confirmation.') : sessionMessage === 'downloaded' ? (fa ? 'دریافت فایل نشست آغاز شد. آن را در جای امن نگهداری کنید.' : 'Session download started. Store the file securely.') : sessionMessage === 'exported' ? (fa ? 'دریافت شواهد تأییدشده آغاز شد.' : 'Approved evidence download started.') : ''}</p>
     {!evidence && !error && <p className="feedback" aria-live="polite">{fa ? 'در حال بارگذاری نویسه‌های صفحه…' : 'Loading page glyphs…'}</p>}

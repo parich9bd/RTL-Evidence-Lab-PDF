@@ -7,6 +7,7 @@ import secrets
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import unquote_to_bytes
 
 import pypdfium2 as pdfium
 from fastapi import APIRouter, Request
@@ -133,7 +134,15 @@ async def upload(request: Request):
     with accounts.connect() as db:
         user = check(request, db)
         if not isinstance(user, int): return user
-        name = request.headers.get('x-filename', '')
+        encoded = request.headers.get('x-filename-encoded')
+        try:
+            if encoded is not None:
+                if re.search(r'%(?![0-9A-Fa-f]{2})', encoded): raise ValueError()
+                name = unquote_to_bytes(encoded).decode('utf-8', errors='strict')
+            else:
+                name = request.headers.get('x-filename', '')
+        except (ValueError, UnicodeDecodeError):
+            return error('Invalid filename encoding', 400)
         if not filename(name) or request.headers.get('content-type', '').split(';')[0] != 'application/pdf':
             return error('Invalid filename or content type', 400)
         try:

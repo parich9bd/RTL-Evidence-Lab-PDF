@@ -123,3 +123,17 @@ def test_persists_across_application_restart(tmp_path, monkeypatch):
         second.cookies.set(accounts.COOKIE, token, domain='127.0.0.1', path='/')
         assert second.get(f'/api/documents/{doc}/download', headers=ORIGIN).content == PDF
         assert second.get(f'/api/documents/{doc}', headers=ORIGIN).json()['session']['source_sha256'] == hashlib.sha256(PDF).hexdigest()
+
+
+def test_unicode_filename_header_and_invalid_encoding(client):
+    signup(client, 'unicode@example.com')
+    from urllib.parse import quote
+    name = 'گزارش فارسی.pdf'
+    response = client.post('/api/documents', headers={**ORIGIN, 'Content-Type': 'application/pdf', 'X-Filename-Encoded': quote(name)}, content=PDF)
+    assert response.status_code == 201
+    assert response.json()['filename'] == name
+    assert client.get('/api/documents', headers=ORIGIN).json()['documents'][0]['filename'] == name
+    assert client.get('/api/documents', headers=ORIGIN).headers['cache-control'] == 'no-store'
+    for invalid in ('%ff', '%zz', '..%2Fsecret.pdf'):
+        response = client.post('/api/documents', headers={**ORIGIN, 'Content-Type': 'application/pdf', 'X-Filename-Encoded': invalid}, content=PDF)
+        assert response.status_code == 400

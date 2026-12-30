@@ -1241,3 +1241,19 @@ html { scroll-behavior:smooth; scroll-padding-top:90px; }
   .account-popover { white-space: normal; }
   .identity-title { display: none; }
 }
+.documents-page { padding: 40px 0; max-width: 1100px; margin: auto; }
+.documents-heading { display: flex; justify-content: space-between; align-items: start; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+.documents-heading h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; }
+.documents-heading p, .documents-list p { color: #687272; }
+.documents-toolbar { display: flex; align-items: end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.documents-toolbar label:not(.upload-control) { display: grid; gap: 6px; }
+.documents-toolbar input:not([type=file]) { border: 1px solid #cbd3d2; border-radius: 8px; padding: 10px; min-width: min(20rem, 80vw); }
+.documents-list { display: grid; gap: 10px; }
+.documents-list li { background: white; border: 1px solid #e4e8e7; border-radius: 12px; padding: 18px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.documents-list strong { overflow-wrap: anywhere; }
+.document-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.document-actions button { color: #a92529; text-decoration: underline; }
+.account-popover button:focus-visible, .document-actions button:focus-visible { outline: 2px solid #a92529; outline-offset: 3px; }
+@media (max-width: 560px) {
+  .account-popover { position: fixed; inset-inline: 12px; top: 62px; width: auto; max-height: calc(100dvh - 74px); overflow: auto; }
+}

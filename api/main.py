@@ -26,9 +26,12 @@ async def local_only(request: Request, call_next):
     host = request.headers.get('host', '').split(':')[0].lower()
     if host not in ('127.0.0.1', 'localhost', 'testserver') or (request.client and request.client.host not in ('127.0.0.1', '::1', 'testclient')):
         return JSONResponse({'error': 'Local access only'}, status_code=403)
-    return await call_next(request)
+    response = await call_next(request)
+    if request.url.path.startswith('/api/documents'):
+        response.headers['Cache-Control'] = 'no-store'
+    return response
 
-app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"], allow_headers=["Content-Type", "X-Filename"], allow_credentials=True)
+app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"], allow_headers=["Content-Type", "X-Filename", "X-Filename-Encoded"], allow_credentials=True)
 
 
 @app.on_event('startup')

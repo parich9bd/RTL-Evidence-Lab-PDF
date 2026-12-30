@@ -1,10 +1,13 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { PDFDocumentProxy, RenderTask } from 'pdfjs-dist';
 
 import EvidenceWorkspace from './evidence';
 import Account from './account';
+import Documents from './documents';
+import { documentRequest, uploadDocument, type DocumentRecord } from './document-api';
+import { restoreSession, type Evidence, type Group } from './session';
 import ProductExplanation, { WorkflowAnimation } from './product-explanation';
 import { Icon, Mark } from './visuals';
 import { auditRecords, exportData, initialReview, reviewedCsv, type Decision, type Page, type Reviews } from './review';
@@ -15,6 +18,12 @@ const copy = {
 };
 
 export default function Home() {
+  const [email, setEmail] = useState<string | null>(null);
+  const [showDocuments, setShowDocuments] = useState(false);
+  const [savedId, setSavedId] = useState<string | null>(null);
+  const [workspaceVersion, setWorkspaceVersion] = useState(0);
+  const [initialGroups, setInitialGroups] = useState<Group[] | undefined>();
+  const [saveError, setSaveError] = useState('');
   const [dragging, setDragging] = useState(false);
   const [collapsed, setCollapsed] = useState(false);
   const drawer = useRef<HTMLDialogElement>(null);
@@ -37,6 +46,25 @@ export default function Home() {
   const canvas = useRef<HTMLCanvasElement>(null);
   const sequence = useRef(0);
   const page = pages[current];
+  const accountRef = useRef<string | null>(null);
+  const accountGeneration = useRef(0);
+  const onAccount = useCallback((next: string | null) => {
+    const previous = accountRef.current;
+    if (previous !== next) {
+      accountGeneration.current++;
+      accountRef.current = next;
+      if (previous !== null) {
+        setShowDocuments(false); setSavedId(null); setInitialGroups(undefined);
+        ++sequence.current; setState('empty'); setFile(null); setPdf(null); setPages([]); setReviews({}); setEvidenceDirty(false); setName(''); setDocumentId('');
+      }
+    }
+    setEmail(next); if (next) setSaveError('');
+  }, []);
+  const onExpired = useCallback(() => {
+    accountGeneration.current++;
+    setShowDocuments(false); setEmail(null);
+    setSaveError(lang === 'fa' ? 'نشست منقضی شد. برای ذخیره دوباره وارد شوید؛ بررسی فعلی باز می‌ماند.' : 'Session expired. Log in again to save; your current review remains open.');
+  }, [lang]);
   useEffect(() => {
     const warn = (event: BeforeUnloadEvent) => { if (evidenceDirty || Object.keys(reviews).length) { event.preventDefault(); event.returnValue = ''; } };
     window.addEventListener('beforeunload', warn);
@@ -61,9 +89,9 @@ export default function Home() {
     })();
     return () => { cancelled = true; task?.cancel(); };
   }, [pdf, page, current, t.renderError, mode]);
-  async function open(file: File, nextMode: 'extraction' | 'evidence' = 'extraction') {
+  async function open(file: File, nextMode: 'extraction' | 'evidence' = 'extraction', saved: string | null = null, restored?: Group[]) {
     const id = ++sequence.current;
-    setFile(file); setMode(nextMode); setEvidenceDirty(false);
+    setWorkspaceVersion(v => v + 1); setFile(file); setMode(nextMode); setEvidenceDirty(false); setSavedId(saved); setInitialGroups(restored); setShowDocuments(false);
     setState('loading'); setError(''); setName(file.name); setPages([]); setReviews({}); setDocumentId(''); setPdf(null); setSelected(null); setCurrent(0);
     try {
       const [response, bytes, pdfjs] = await Promise.all([
@@ -78,6 +106,38 @@ export default function Home() {
       if (document.numPages !== result.pages.length || !result.pages.length) throw new Error(t.error);
       setDocumentId(result.document_id); setPages(result.pages); setPdf(document); setState('ready');
     } catch (e) { if (id === sequence.current) { setError(e instanceof TypeError ? (lang === 'fa' ? 'اتصال به سرویس ممکن نیست. دستور اجرای محلی را اجرا کنید.' : 'API unreachable. Start both services with ./scripts/dev.sh.') : e instanceof Error ? e.message : t.error); setState('error'); } }
+  }
+  async function resumeDocument(doc: DocumentRecord) {
+    if (!canReplace()) return;
+    const accountAtStart = accountGeneration.current;
+    const info = await (await documentRequest(`/${doc.id}`)).json();
+    const bytes = await (await documentRequest(`/${doc.id}/download`)).arrayBuffer();
+    const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))).map(b => b.toString(16).padStart(2, '0')).join('');
+    if (hash !== info.source_sha256 || hash !== doc.source_sha256) throw new Error('PDF hash mismatch');
+    const candidate = new File([bytes], info.filename, { type: 'application/pdf' });
+    const inspection = await fetch(`http://127.0.0.1:${process.env.NEXT_PUBLIC_API_PORT || '8000'}/api/inspect`, { method: 'POST', headers: { 'Content-Type': 'application/pdf' }, body: candidate, cache: 'no-store' });
+    const inspected = await inspection.json();
+    if (!inspection.ok || inspected.document_id !== hash || inspected.pages.length !== info.page_count) throw new Error('PDF page count or hash mismatch');
+    const restored = await restoreSession(info.session, hash, info.page_count, async page => {
+      const response = await fetch(`http://127.0.0.1:${process.env.NEXT_PUBLIC_API_PORT || '8000'}/api/evidence/${page}`, { method: 'POST', headers: { 'Content-Type': 'application/pdf' }, body: candidate, cache: 'no-store' });
+      if (!response.ok) throw new Error('Evidence extraction failed');
+      return await response.json() as Evidence;
+    });
+    const pdfjs = await import('pdfjs-dist');
+    pdfjs.GlobalWorkerOptions.workerSrc = '/pdf.worker.min.mjs';
+    const document = await pdfjs.getDocument({ data: bytes.slice(0) }).promise;
+    if (document.numPages !== info.page_count) { await document.destroy(); throw new Error('PDF page count mismatch'); }
+    if (accountAtStart !== accountGeneration.current) { await document.destroy(); return; }
+    ++sequence.current;
+    setWorkspaceVersion(v => v + 1); setFile(candidate); setMode('evidence'); setEvidenceDirty(false); setSavedId(doc.id); setInitialGroups(restored); setShowDocuments(false);
+    setError(''); setName(info.filename); setPages(inspected.pages); setReviews({}); setDocumentId(hash); setPdf(document); setSelected(null); setCurrent(0); setState('ready');
+  }
+  async function saveDocument() {
+    if (!file) return;
+    setSaveError('');
+    const accountAtStart = accountGeneration.current; const fileAtStart = sequence.current;
+    try { const response = await uploadDocument(file); const doc = await response.json(); if (accountAtStart === accountGeneration.current && fileAtStart === sequence.current) setSavedId(doc.id); }
+    catch (e) { const message = e instanceof Error ? e.message : ''; if (accountAtStart !== accountGeneration.current || fileAtStart !== sequence.current) return; if (message === 'SESSION_EXPIRED') { onExpired(); return; } setSaveError(message === 'DUPLICATE' ? (lang === 'fa' ? 'این سند قبلاً ذخیره شده است.' : 'This document is already saved. Resume it from My Documents.') : (lang === 'fa' ? 'ذخیره سند ناموفق بود.' : 'Could not save document. Your review remains open.')); }
   }
   const records = auditRecords(pages, reviews);
   const selectedCell = selected === null ? null : page?.cells[selected];
@@ -127,11 +187,12 @@ export default function Home() {
   </nav>;
   const upload = <label className="button button-primary upload-control"><Icon name="upload" />{t.choose}<input ref={uploadInput} className="sr-only" type="file" accept="application/pdf,.pdf" onChange={e => { const f = e.target.files?.[0]; if (f && canReplace()) void open(f, requestedMode.current); requestedMode.current = 'extraction'; e.target.value = ''; }} /></label>;
   return <main className="min-h-screen" dir={lang === 'fa' ? 'rtl' : 'ltr'}>
-    <header className="topbar"><div className="topbar-inner"><button className="drawer-toggle" aria-label={lang === 'fa' ? 'باز کردن فهرست' : 'Open navigation'} onClick={() => drawer.current?.showModal()}>☰</button><button className="identity" onClick={() => goHome('product')}><Mark /><strong className="identity-title">{t.title}</strong></button><nav className="header-nav" aria-label={lang === 'fa' ? 'پیوندهای سربرگ' : 'Header navigation'}><button onClick={() => goHome('product')}>{lang === 'fa' ? 'محصول' : 'Product'}</button><button onClick={() => goHome('how-it-works')}>{lang === 'fa' ? 'راهنما' : 'Guide'}</button></nav><div className="top-actions"><Account fa={lang === 'fa'} /><button className="language-switch" onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} aria-label={lang === 'en' ? 'Switch to Persian' : 'Switch to English'}>EN / FA</button><button className="button button-primary header-demo" onClick={() => void tryDemo()}>{lang === 'fa' ? 'آزمایش نمونه' : 'Try Demo'}</button></div></div></header>
+    <header className="topbar"><div className="topbar-inner"><button className="drawer-toggle" aria-label={lang === 'fa' ? 'باز کردن فهرست' : 'Open navigation'} onClick={() => drawer.current?.showModal()}>☰</button><button className="identity" onClick={() => goHome('product')}><Mark /><strong className="identity-title">{t.title}</strong></button><nav className="header-nav" aria-label={lang === 'fa' ? 'پیوندهای سربرگ' : 'Header navigation'}><button onClick={() => goHome('product')}>{lang === 'fa' ? 'محصول' : 'Product'}</button><button onClick={() => goHome('how-it-works')}>{lang === 'fa' ? 'راهنما' : 'Guide'}</button></nav><div className="top-actions"><Account fa={lang === 'fa'} email={email} onAccount={onAccount} onDocuments={() => setShowDocuments(true)} canLogout={canReplace} /><button className="language-switch" onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} aria-label={lang === 'en' ? 'Switch to Persian' : 'Switch to English'}>EN / FA</button><button className="button button-primary header-demo" onClick={() => void tryDemo()}>{lang === 'fa' ? 'آزمایش نمونه' : 'Try Demo'}</button></div></div></header>
     <dialog ref={drawer} className="nav-drawer" aria-label={lang === 'fa' ? 'فهرست ناوبری' : 'Navigation menu'}><div className="drawer-heading"><strong>{t.title}</strong><button onClick={() => drawer.current?.close()} aria-label={lang === 'fa' ? 'بستن فهرست' : 'Close navigation'}><Icon name="close" /></button></div>{sidebar}</dialog>
     <div className={`page-layout ${collapsed ? 'sidebar-collapsed' : ''}`}><aside className="desktop-sidebar"><button className="collapse-nav" onClick={() => setCollapsed(!collapsed)} aria-expanded={!collapsed} aria-label={collapsed ? (lang === 'fa' ? 'باز کردن ناوبری' : 'Expand navigation') : (lang === 'fa' ? 'جمع کردن ناوبری' : 'Collapse navigation')}>{collapsed ? '☰' : '‹'}</button>{!collapsed && sidebar}</aside>
     <div className="app-shell" id="product">
-      {state === 'empty' ? <>
+      {saveError && state === 'empty' && <p role="alert" className="feedback feedback-error">{saveError}</p>}
+      {showDocuments && email && <Documents key={email} fa={lang === 'fa'} onClose={() => setShowDocuments(false)} onResume={resumeDocument} onExpired={onExpired} onDeleted={id => { if (id === savedId) setSavedId(null); }} />}<div hidden={showDocuments}>{state === 'empty' ? <>
         <section className={`welcome ${dragging ? 'is-dragging' : ''}`} onDragOver={e => { e.preventDefault(); setDragging(true); }} onDragLeave={e => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setDragging(false); }} onDrop={e => { e.preventDefault(); setDragging(false); const f = e.dataTransfer.files[0]; if (f && canReplace()) void open(f); }}>
           <div className="welcome-copy">
             <h1>{lang === 'fa' ? 'جدول‌های PDF را بررسی کنید و خروجی تأییدشده بگیرید.' : 'Review PDF tables. Export approved evidence.'}</h1>
@@ -142,10 +203,10 @@ export default function Home() {
           <WorkflowAnimation fa={lang === 'fa'} />
         </section>
         <ProductExplanation fa={lang === 'fa'} onDemo={() => void tryDemo()} onWorkspace={goWorkspace} onExternal={external} />
-      </> : <div className="document-bar"><div className="document-name"><span className="document-icon"><Icon name="file" /></span><div><span className="micro-label">{lang === 'fa' ? 'سند محلی' : 'LOCAL DOCUMENT'}</span><strong dir="auto">{name || t.none}</strong></div></div><div className="document-controls"><span className="document-status" role="status" aria-live="polite">{state === 'loading' ? t.opening : state === 'ready' ? t.ready : ''}</span>{upload}</div></div>}
+      </> : <div className="document-bar"><div className="document-name"><span className="document-icon"><Icon name="file" /></span><div><span className="micro-label">{lang === 'fa' ? 'سند محلی' : 'LOCAL DOCUMENT'}</span><strong dir="auto">{name || t.none}</strong></div></div><div className="document-controls"><span className="document-status" role="status" aria-live="polite">{state === 'loading' ? t.opening : state === 'ready' ? t.ready : ''}</span>{upload}{email && file && !savedId && <button className="button button-quiet" onClick={() => void saveDocument()}>{lang === 'fa' ? 'ذخیره سند' : 'Save document'}</button>}{email && savedId && mode === 'extraction' && <span>{lang === 'fa' ? 'بررسی استخراج ذخیره نمی‌شود؛ فقط نشست شواهد قابل ذخیره است.' : 'Extraction reviews are not saved; only evidence review sessions are persisted.'}</span>}{(evidenceDirty || Object.keys(reviews).length > 0) ? <span role="status">{lang === 'fa' ? 'تغییرات ذخیره‌نشده' : 'Unsaved changes'}</span> : email && savedId && <span role="status">{lang === 'fa' ? 'ذخیره‌شده' : 'Saved'}</span>}</div>{saveError && <p role="alert">{saveError}</p>}</div>}
       {state === 'empty' && <span className="sr-only" role="status" aria-live="polite" />}
       {pages.length > 0 && <div className="mode-bar" id="workspace"><div><span className="micro-label">{lang === 'fa' ? 'فضای کاری' : 'WORKSPACE'}</span><p>{lang === 'fa' ? 'حالت بررسی را انتخاب کنید' : 'Choose how to inspect'}</p></div><div className="mode-tabs"><button className="mode-tab" aria-pressed={mode === 'extraction'} onClick={() => setMode('extraction')}>{lang === 'fa' ? 'استخراج' : 'Extraction mode'}</button><button className="mode-tab" aria-pressed={mode === 'evidence'} onClick={() => setMode('evidence')}>{lang === 'fa' ? 'بررسی شواهد آزمایشی' : 'Experimental evidence review'}</button></div></div>}
-      {file && pdf && <div hidden={mode !== 'evidence'}><EvidenceWorkspace key={documentId} documentId={documentId} isActive={mode === 'evidence'} onDirty={setEvidenceDirty} file={file} pdf={pdf} pages={pages} current={current} move={move} lang={lang} /></div>}
+      {file && pdf && <div hidden={mode !== 'evidence'}><EvidenceWorkspace key={`${documentId}:${workspaceVersion}`} documentId={documentId} isActive={mode === 'evidence'} onDirty={setEvidenceDirty} initialGroups={initialGroups} savedId={email ? savedId : null} onSaved={() => setEvidenceDirty(false)} onExpired={onExpired} file={file} pdf={pdf} pages={pages} current={current} move={move} lang={lang} /></div>}
       <div hidden={mode !== 'extraction' || state === 'empty'} className="extraction-workspace">
       {state === 'error' && <div role="alert" className="mb-5 rounded-lg border border-red-300 bg-red-50 p-4 text-red-800">{t.error}: {error}</div>}
       {page && page.source !== 'digital' && <div role="note" className="mb-5 rounded-lg border border-amber-400 bg-amber-50 p-4 text-amber-950"><strong>{page.source === 'mixed' ? t.mixed : t.scanned}</strong><p className="mt-1 text-sm">{page.source === 'mixed' ? t.mixedDetail : t.scannedDetail}</p></div>}
@@ -153,6 +214,7 @@ export default function Home() {
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1.7fr)_minmax(300px,0.8fr)]">
         <section className="overflow-hidden rounded-xl border border-slate-200 bg-white" aria-label={t.doc}><div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 p-4"><h2 className="font-bold">{t.doc}</h2><nav className="flex items-center gap-3" aria-label={t.page}><button className="rounded border border-slate-300 px-3 py-1" disabled={!page || current === 0} onClick={() => move(-1)} aria-label={t.previous}>‹</button><span className="text-sm" dir="ltr">{page ? `${current + 1} / ${pages.length}` : '—'}</span><button className="rounded border border-slate-300 px-3 py-1" disabled={!page || current === pages.length - 1} onClick={() => move(1)} aria-label={t.next}>›</button></nav></div><div className="flex min-h-[360px] justify-center overflow-auto bg-[#e4ebea] p-5">{page ? <div className="relative h-fit w-full max-w-[900px] shadow-lg" dir="ltr"><canvas ref={canvas} className="block h-auto w-full" aria-label={`${t.page} ${current + 1}`} />{selected !== null && (() => { const [x0,y0,x1,y1] = page.cells[selected].bbox; return <div data-testid="highlight" aria-hidden="true" className="pointer-events-none absolute bg-amber-300/50 outline-2 outline-amber-600" style={{left:`${100*x0/page.width}%`,top:`${100*y0/page.height}%`,width:`${100*(x1-x0)/page.width}%`,height:`${100*(y1-y0)/page.height}%`}} />; })()}</div> : <p className="self-center text-sm text-slate-500">{state === 'loading' ? t.opening : t.empty}</p>}</div></section>
         <section className="rounded-xl border border-slate-200 bg-white" aria-label={t.results}><div className="flex items-center justify-between p-5 pb-2"><h2 className="font-bold">{t.results}</h2><span className="rounded-full bg-teal-50 px-3 py-1 text-sm font-bold text-teal-800">{page?.cells.length || 0}</span></div><p className="px-5 pb-4 text-sm text-slate-500">{t.hint}</p><div className="max-h-[720px] overflow-auto px-3 pb-4">{!page ? <p className="px-2 text-sm text-slate-500">{t.empty}</p> : !page.cells.length ? <p className="px-2 text-sm text-slate-500">{t.noValues}</p> : page.cells.map((cell, i) => <button key={i} aria-pressed={selected === i} onClick={() => setSelected(i)} className={`mb-2 flex w-full items-center justify-between gap-3 rounded-lg border p-3 text-start ${selected === i ? 'border-teal-700 bg-teal-50' : 'border-slate-200 hover:bg-slate-50'}`}><span className="min-w-0"><span className="block text-sm text-slate-500" dir="auto">{cell.header || t.unassigned}</span><span className="block break-all font-bold" dir="auto">{cell.value}</span></span><span className="shrink-0 rounded-full bg-amber-50 px-2 py-1 text-xs text-amber-900">{t[cell.status]}</span></button>)}</div>{selectedCell && selectedReview && <div className="border-t border-slate-200 p-5" aria-label={t.reviewPanel} role="region"><h3 className="mb-3 font-bold">{t.reviewPanel}</h3><dl className="mb-3 text-sm"><dt className="text-slate-500">{t.originalHeader}</dt><dd dir="auto" className="mb-2 break-all">{selectedCell.header ?? t.unassigned}</dd><dt className="text-slate-500">{t.originalValue}</dt><dd dir="auto" className="break-all">{selectedCell.value}</dd></dl><label className="mb-3 block text-sm">{t.proposedHeader}<input dir="auto" className="mt-1 block w-full rounded border border-slate-400 p-2" value={selectedReview.proposedHeader} onChange={e => updateReview({ proposedHeader: e.target.value, decision: 'unreviewed' })} /></label><label className="mb-3 block text-sm">{t.proposedValue}<input dir="auto" className="mt-1 block w-full rounded border border-slate-400 p-2" value={selectedReview.proposedValue} onChange={e => updateReview({ proposedValue: e.target.value, decision: 'unreviewed' })} /></label><p className="mb-2 text-sm">{t.decision}: <strong>{t[selectedReview.decision]}</strong></p><div className="flex flex-wrap gap-2">{([['approved', t.approve], ['rejected', t.reject], ['unreviewed', t.reset]] as [Decision, string][]).map(([decision, label]) => <button key={decision} aria-pressed={selectedReview.decision === decision} className="rounded border border-teal-700 px-3 py-2 text-sm aria-pressed:bg-teal-100" onClick={() => updateReview({ decision })}>{label}</button>)}</div></div>}</section>
+      </div>
       </div>
       </div>
     </div></div>
