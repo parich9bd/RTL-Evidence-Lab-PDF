@@ -9,11 +9,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote_to_bytes
 
-import pypdfium2 as pdfium
 from fastapi import APIRouter, Request
 from fastapi.responses import JSONResponse, Response
 
 from api import accounts
+from api.pdf_process import run_pdf, PDFError
 
 router = APIRouter(prefix='/api/documents')
 MAX_FILE = 10 * 1024 * 1024
@@ -151,11 +151,8 @@ async def upload(request: Request):
             return error('PDF exceeds 10 MiB', 413)
         if not data.startswith(b'%PDF-'): return error('Invalid PDF', 400)
         try:
-            pdf = pdfium.PdfDocument(data)
-            try: pages = len(pdf)
-            finally: pdf.close()
-            if not 1 <= pages <= 30: raise ValueError()
-        except Exception:
+            pages = (await run_pdf(data, 'count'))['page_count']
+        except PDFError:
             return error('Invalid PDF or page count', 400)
         source = hashlib.sha256(data).hexdigest()
         document_id, storage_name = secrets.token_hex(16), secrets.token_hex(32) + '.pdf'
