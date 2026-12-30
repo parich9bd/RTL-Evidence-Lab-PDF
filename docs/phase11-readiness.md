@@ -8,7 +8,7 @@
 | --- | --- |
 | Repository showcase | Updated with existing synthetic EN/FA screenshots, review walkthrough and architecture. Login and private workspace screenshots do not exist. |
 | Accounts | Local-only accounts implemented; hosted invite or verified-email registration, secure deployment configuration and independent security review remain outstanding. |
-| Private documents | Not implemented: ownership enforcement, consent, document database and migrations, private storage, retention/deletion and resume. |
+| Private documents | Local-only storage API implemented; UI integration, consent, retention policy, crash recovery, backups and independent security review remain outstanding. |
 | Untrusted PDF isolation | Not implemented. PDF parsing currently runs in the API process; existing size and page limits do not provide CPU, memory, execution-time or network isolation. |
 | Hosted configuration | Not implemented: same-origin routing, secure defaults, TLS, secrets, resource limits, backups and restore test. |
 | Dependency audit | Not completed. In this environment npm audit could not resolve the npm registry, and `pip_audit` is not installed. Existing lockfiles do not establish that dependencies are free of current advisories. |
@@ -18,6 +18,12 @@ Before release, implement and independently verify each missing control, audit c
 
 ## Phase 11.1 local account foundation
 
-Local-only SQLite schema v1, scrypt password hashes, expiring revocable server-side sessions, origin checks, bounded attempts and bilingual account navigation have been added. Registration is local only and does not verify email. Hosted mode deliberately fails startup; HTTPS cookies, verified email or secure invitations, deployment configuration and independent security review remain release blockers. Local account sessions do not protect or persist documents. No billing or hosted deployment was implemented.
+Local-only SQLite schema v1, scrypt password hashes, expiring revocable server-side sessions, origin checks, bounded attempts and bilingual account navigation have been added. Registration is local only and does not verify email. Hosted mode deliberately fails startup; HTTPS cookies, verified email or secure invitations, deployment configuration and independent security review remain release blockers. At Phase 11.1 local account sessions did not protect or persist documents. No billing or hosted deployment was implemented.
 
 Validation: Python suite 168 passed, 1 skipped (OCR language data); lint, typecheck and production build passed. The full Playwright suite passed (35 tests) with loopback networking enabled. The account flow passed in EN/FA at desktop and mobile viewport sizes, including signup, logout and login; screenshots are saved in `docs/screenshots/phase11-account-*`. Sandbox execution cannot bind loopback sockets; the suites require local networking permission. Dependency audit remains incomplete: previous npm registry resolution failed and pip-audit was unavailable; no new Python or npm dependencies were introduced.
+
+## Phase 11.2a local document backend
+
+Schema v2 and authenticated local document endpoints store PDFs in a private directory alongside the account database by default (`RTL_DOCUMENT_DIR` overrides it). Each operation checks the active account and allowed Origin; files have generated names, a 10 MiB and 30-page limit, and SHA-256 is checked on download. Sessions are limited to 2 MiB and must match the source hash and page count. Returned approvals are historical and require re-review. Session records remain untrusted: the existing client restore code must validate glyphs against freshly extracted evidence. The API has no frontend integration; guests cannot save documents. Hosted mode remains disabled.
+
+This is not production-ready private document handling. PDF parsing is not isolated; the local machine's user and administrators can access its files. There is no quota, retention policy, encryption at rest, backup or crash-recovery reconciliation across SQLite and filesystem operations. A crash between file and database updates can leave an orphan file or missing file. My Documents, consent and resume UI are outstanding; the release decision remains blocked.

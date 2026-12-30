@@ -60,7 +60,7 @@ flowchart LR
     Review --> Export[User-downloaded approved JSON]
 ```
 
-The current application has no account database or hosted document storage. Review state lives in browser memory until a user downloads a session; reloading without saving loses it. The API handles the PDF locally, and the browser renders it with PDF.js. No storage or server-side ownership guarantees should be inferred from this diagram.
+The current application has local accounts and a local-only document storage API, which is not yet connected to the interface. Review state lives in browser memory until a user downloads a session; reloading without saving loses it. The API handles the PDF locally, and the browser renders it with PDF.js. The interface does not yet use the storage API.
 
 ## Verification and limits
 
@@ -291,6 +291,8 @@ The landing page puts the local PDF upload and synthetic sample first. Evidence 
 
 Install the existing locked dependencies once (`.venv313/bin/python -m pip install -r requirements-web-lock.txt` and `cd frontend && npm ci`), then run `./scripts/dev.sh` from the repository root. It waits for the API and frontend and prints the local URL; Ctrl-C stops both. Set `PYTHON`, `API_PORT`, or `FRONTEND_PORT` to change the interpreter or default ports (8000 and 3000). The API only accepts loopback clients and hostnames. Use the printed URL; do not expose either service to a network.
 
-The API bootstraps the SQLite schema on startup; `RTL_ACCOUNT_DB=/path/to/accounts.sqlite3 .venv313/bin/python -m api.accounts` runs the same versioned bootstrap explicitly. The default database is `var/accounts.sqlite3`, excluded from Git. Back it up securely before upgrading or deleting it. Local sign-up creates a free account without email verification; no email is sent. Passwords are hashed with Python's scrypt, sessions are random server-side records with a 24-hour expiry and HttpOnly SameSite cookies, and logout revokes the current session. Authentication requests require an allowed origin and JSON; attempts are bounded per loopback client. These controls are for local development, not a production security review. Accounts do not store documents or reviews. Guest demo remains available.
+The API bootstraps the SQLite schema on startup; `RTL_ACCOUNT_DB=/path/to/accounts.sqlite3 .venv313/bin/python -m api.accounts` runs the same versioned bootstrap explicitly. The default database is `var/accounts.sqlite3`, excluded from Git. Back it up securely before upgrading or deleting it. Local sign-up creates a free account without email verification; no email is sent. Passwords are hashed with Python's scrypt, sessions are random server-side records with a 24-hour expiry and HttpOnly SameSite cookies, and logout revokes the current session. Authentication requests require an allowed origin and JSON; attempts are bounded per loopback client. These controls are for local development, not a production security review. The interface does not yet save documents or reviews to accounts. Guest demo remains available.
+
+The local document API stores files by default in `var/documents` (or `RTL_DOCUMENT_DIR`) outside the web root. It is not integrated into My Documents. See [Phase 11 readiness](docs/phase11-readiness.md) for API limitations and remaining release blockers.
 
 Hosted mode is deliberately disabled (`RTL_HOSTED_MODE=1` fails startup). Public registration needs verified email or secure invites, HTTPS-only cookies, deployment-specific origin and proxy controls, distributed abuse protection and an independent security review before it can be enabled. There is no production bypass or billing. Dependency audit remains blocked by unavailable registry access as recorded in the readiness checklist.

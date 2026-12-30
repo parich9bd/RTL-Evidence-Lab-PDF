@@ -1,0 +1,125 @@
+import hashlib
+import time
+from pathlib import Path
+
+import pytest
+from fastapi.testclient import TestClient
+from api import accounts, documents
+from api.main import app
+
+ORIGIN = {'Origin': 'http://127.0.0.1:3000'}
+PDF = Path('fixtures/phase02/pdf/atlas-1.pdf').read_bytes()
+
+
+@pytest.fixture
+def client(tmp_path, monkeypatch):
+    monkeypatch.setattr(accounts, 'DB', tmp_path / 'accounts.db')
+    monkeypatch.delenv('RTL_DOCUMENT_DIR', raising=False)
+    with TestClient(app, base_url='http://127.0.0.1:8000') as c:
+        yield c
+
+
+def signup(c, email):
+    return c.post('/api/account/signup', headers=ORIGIN, json={'email': email, 'password': 'correct horse battery staple'})
+
+
+def upload(c, data=PDF, name='test.pdf'):
+    return c.post('/api/documents', headers={**ORIGIN, 'Content-Type': 'application/pdf', 'X-Filename': name}, content=data)
+
+
+def requests(c, doc):
+    return [c.get('/api/documents', headers=ORIGIN), c.post('/api/documents', headers={**ORIGIN, 'Content-Type': 'application/pdf', 'X-Filename': 'x.pdf'}, content=PDF),
+            c.get(f'/api/documents/{doc}', headers=ORIGIN), c.get(f'/api/documents/{doc}/download', headers=ORIGIN),
+            c.put(f'/api/documents/{doc}/session', headers=ORIGIN, json={}), c.patch(f'/api/documents/{doc}', headers=ORIGIN, json={'filename': 'x.pdf'}),
+            c.delete(f'/api/documents/{doc}', headers=ORIGIN)]
+
+
+def test_ownership_persistence_and_deletion(client):
+    signup(client, 'one@example.com')
+    token = client.cookies.get(accounts.COOKIE)
+    result = upload(client)
+    assert result.status_code == 201
+    doc = result.json()['id']
+    assert result.json()['source_sha256'] == hashlib.sha256(PDF).hexdigest()
+    session = client.get(f'/api/documents/{doc}', headers=ORIGIN).json()['session']
+    assert client.put(f'/api/documents/{doc}/session', headers=ORIGIN, json=session).status_code == 200
+    signup(client, 'two@example.com')
+    assert client.get('/api/documents', headers=ORIGIN).json() == {'documents': []}
+    assert upload(client).status_code == 201
+    for response in requests(client, doc)[2:]: assert response.status_code == 404
+    client.cookies.set(accounts.COOKIE, token, domain='127.0.0.1', path='/')
+    accounts.migrate()
+    assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).content == PDF
+    assert client.patch(f'/api/documents/{doc}', headers=ORIGIN, json={'filename': 'renamed.pdf'}).status_code == 200
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 200
+    assert client.get(f'/api/documents/{doc}', headers=ORIGIN).status_code == 404
+    assert len(list((accounts.DB.parent / 'documents').iterdir())) == 1
+
+
+def test_guest_expired_and_invalid_sessions(client):
+    assert all(r.status_code == 401 for r in requests(client, 'unknown'))
+    signup(client, 'one@example.com')
+    token = client.cookies.get(accounts.COOKIE)
+    with accounts.connect() as db:
+        db.execute('UPDATE sessions SET expires=? WHERE token_hash=?', (int(time.time()) - 1, accounts.digest(token)))
+    assert all(r.status_code == 401 for r in requests(client, 'unknown'))
+    client.cookies.set(accounts.COOKIE, 'invalid', domain='127.0.0.1', path='/')
+    assert all(r.status_code == 401 for r in requests(client, 'unknown'))
+
+
+def test_origin_and_validation(client, monkeypatch):
+    signup(client, 'one@example.com')
+    doc = upload(client).json()['id']
+    for method, path in [('get', '/api/documents'), ('post', '/api/documents'), ('get', f'/api/documents/{doc}'), ('get', f'/api/documents/{doc}/download'), ('put', f'/api/documents/{doc}/session'), ('patch', f'/api/documents/{doc}'), ('delete', f'/api/documents/{doc}')]:
+        assert getattr(client, method)(path, headers={'Origin': 'http://evil.example'}).status_code == 403
+        assert getattr(client, method)(path).status_code == 403
+    assert upload(client, b'%PDF-invalid').status_code == 400
+    assert upload(client, name='../test.pdf').status_code == 400
+    assert client.patch(f'/api/documents/{doc}', headers=ORIGIN, json={'filename': '../x'}).status_code == 400
+    monkeypatch.setattr(documents, 'MAX_FILE', 10)
+    assert upload(client).status_code == 413
+    assert client.put(f'/api/documents/{doc}/session', headers=ORIGIN, json={'bad': 1}).status_code == 400
+    session = client.get(f'/api/documents/{doc}', headers=ORIGIN).json()['session']
+    session['source_sha256'] = '0' * 64
+    assert client.put(f'/api/documents/{doc}/session', headers=ORIGIN, json=session).status_code == 400
+    monkeypatch.setattr(documents, 'MAX_SESSION', 10)
+    assert client.put(f'/api/documents/{doc}/session', headers=ORIGIN, json=session).status_code == 413
+
+
+def test_approval_is_historical_and_bad_groups_rejected(client):
+    signup(client, 'one@example.com')
+    doc = upload(client).json()['id']
+    url = f'/api/documents/{doc}'
+    session = client.get(url, headers=ORIGIN).json()['session']
+    glyph = {'id': 'g', 'text': 'x', 'bbox': [0, 0, 1, 1], 'provenance': {'engine': 'pdfplumber', 'object_index': 0}}
+    group = {'id': '12345678-1234-4234-8234-123456789abc', 'page': 1, 'glyphs': [glyph], 'original': 'x', 'value': 'x', 'header': [glyph], 'assertions': True, 'decision': 'approved', 'history': [], 'imported': False, 'proposed_header': 'x', 'uncertainty': 'reviewer_asserted'}
+    session['groups'] = [group]
+    assert client.put(url + '/session', headers=ORIGIN, json=session).status_code == 200
+    restored = client.get(url, headers=ORIGIN).json()['session']['groups'][0]
+    assert restored['decision'] == 'unreviewed' and not restored['assertions'] and restored['imported']
+    assert restored['history'][-1]['decision'] == 'approved'
+    group['header'] = [None]
+    assert client.put(url + '/session', headers=ORIGIN, json=session).status_code == 400
+
+
+def test_integrity_and_failed_write_cleanup(client, monkeypatch):
+    signup(client, 'one@example.com')
+    doc = upload(client).json()['id']
+    path = next((accounts.DB.parent / 'documents').iterdir())
+    path.write_bytes(b'tampered')
+    assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).status_code == 500
+    assert upload(client).status_code == 409
+    assert list((accounts.DB.parent / 'documents').iterdir()) == [path]
+
+
+def test_persists_across_application_restart(tmp_path, monkeypatch):
+    monkeypatch.setattr(accounts, 'DB', tmp_path / 'accounts.db')
+    monkeypatch.delenv('RTL_DOCUMENT_DIR', raising=False)
+    with TestClient(app, base_url='http://127.0.0.1:8000') as first:
+        signup(first, 'one@example.com')
+        doc = upload(first).json()['id']
+        token = first.cookies.get(accounts.COOKIE)
+    with TestClient(app, base_url='http://127.0.0.1:8000') as second:
+        second.cookies.set(accounts.COOKIE, token, domain='127.0.0.1', path='/')
+        assert second.get(f'/api/documents/{doc}/download', headers=ORIGIN).content == PDF
+        assert second.get(f'/api/documents/{doc}', headers=ORIGIN).json()['session']['source_sha256'] == hashlib.sha256(PDF).hexdigest()

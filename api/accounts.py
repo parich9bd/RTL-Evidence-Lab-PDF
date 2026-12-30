@@ -27,7 +27,7 @@ def migrate():
     DB.parent.mkdir(parents=True, exist_ok=True)
     with connect() as db:
         version = db.execute('PRAGMA user_version').fetchone()[0]
-        if version > 1:
+        if version > 2:
             raise RuntimeError('Account database is newer than this application')
         if version == 0:
             db.executescript('''
@@ -37,6 +37,26 @@ def migrate():
                 CREATE TABLE attempts (ip TEXT NOT NULL, created INTEGER NOT NULL);
                 CREATE INDEX attempts_ip_time ON attempts(ip, created);
                 PRAGMA user_version=1;
+                COMMIT;
+            ''')
+            version = 1
+        if version == 1:
+            db.executescript('''
+                BEGIN IMMEDIATE;
+                CREATE TABLE documents (
+                    id TEXT PRIMARY KEY,
+                    owner_id INTEGER NOT NULL REFERENCES users(id),
+                    filename TEXT NOT NULL,
+                    storage_name TEXT NOT NULL UNIQUE,
+                    source_sha256 TEXT NOT NULL,
+                    page_count INTEGER NOT NULL CHECK (page_count BETWEEN 1 AND 30),
+                    created_at TEXT NOT NULL,
+                    updated_at TEXT NOT NULL,
+                    session_json TEXT NOT NULL,
+                    UNIQUE(owner_id, source_sha256)
+                );
+                CREATE INDEX documents_owner ON documents(owner_id);
+                PRAGMA user_version=2;
                 COMMIT;
             ''')
     os.chmod(DB, 0o600)

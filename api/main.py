@@ -5,7 +5,7 @@ import json
 import math
 import os
 
-from api import accounts
+from api import accounts, documents
 
 import pdfplumber
 import pypdfium2 as pdfium
@@ -28,7 +28,7 @@ async def local_only(request: Request, call_next):
         return JSONResponse({'error': 'Local access only'}, status_code=403)
     return await call_next(request)
 
-app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET", "POST"], allow_headers=["Content-Type"], allow_credentials=True)
+app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"], allow_headers=["Content-Type", "X-Filename"], allow_credentials=True)
 
 
 @app.on_event('startup')
@@ -44,6 +44,7 @@ def health():
 
 
 app.include_router(accounts.router)
+app.include_router(documents.router)
 
 
 @app.post('/api/inspect')
