@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import sample from '../public/demo/approved-evidence.json';
 
 const group = sample.groups[0];
@@ -13,9 +14,12 @@ function Code({ text }: { text: string }) {
 
 export function WorkflowAnimation({ fa }: { fa: boolean }) {
   const [run, setRun] = useState(0);
-  return <figure className="workflow-figure"><figcaption>{fa ? 'روند نمونه · بررسی انسانی لازم است' : 'Example workflow · human review required'}</figcaption><div className="workflow-animation" key={run} aria-label={fa ? 'نمونه نمایشی انتخاب نویسه‌ها، پیوند عنوان و تأیید انسانی' : 'Illustration of selecting glyphs, linking a header and human review'} role="img">
-    <div className="animation-sheet" dir="ltr"><span className="sheet-label">PDF</span><div className="mini-table"><div className="mini-header">Count A</div><div>Count B</div><div className="mini-value">{'0012'.split('').map((digit, i) => <span className={`digit digit-${i}`} key={i}>{digit}</span>)}</div><div>0034</div></div><div className="association" aria-hidden="true" /></div>
-    <div className="animation-result"><div className="review-action">{fa ? 'بازبینی و تأیید انسان' : 'Human review & confirm'} <span>✓</span></div><div className="animation-json" dir="ltr"><code>{'{'}<br />&nbsp; <b>&quot;original&quot;</b>: <i>&quot;{group.original}&quot;</i>,<br />&nbsp; <b>&quot;value&quot;</b>: <i>&quot;{group.value}&quot;</i>,<br />&nbsp; <b>&quot;decision&quot;</b>: <i>&quot;{group.decision}&quot;</i><br />{'}'}</code></div></div>
+  return <figure className="workflow-figure"><figcaption>{fa ? 'روند نمونه · PDF به JSON · بررسی انسانی لازم است' : 'Example workflow · PDF to JSON · human review required'}</figcaption><div className="workflow-animation" key={run}>
+    <div className="motion-stage" dir="ltr" role="img" aria-label={fa ? 'نمونه نمایشی: انتخاب 0012 و عنوان Count A از PDF، بررسی انسانی و اصلاح فرضی به 0013 در JSON' : 'Illustrative example: select 0012 and its Count A header from the PDF, then human review and a hypothetical correction to 0013 in JSON'}>
+      <div className="pdf-file"><div className="file-top"><span className="pdf-badge">PDF</span><span>evidence-demo.pdf</span></div><div className="pdf-page"><Image src="/demo/hero-page.png" alt="" width={1000} height={596} /><div className="scan-line" /><div className="header-highlight" /><div className="glyph-highlights">{group.original.split('').map((digit, i) => <span className={`glyph-highlight glyph-${i}`} key={i}>{digit}</span>)}</div></div><div className="paper-lines"><i /><i /><i /></div></div>
+      <div className="transfer"><div className="transfer-line" /><span className="evidence-token">0012</span><div className="checkpoint"><span className="checkpoint-mark">✓</span><strong dir={fa ? 'rtl' : 'ltr'}>{fa ? 'بررسی انسانی لازم است' : 'Human review required'}</strong><small dir={fa ? 'rtl' : 'ltr'}>{fa ? 'تأیید نمایشی' : 'Illustrative confirmation'}</small></div></div>
+      <div className="json-file"><div className="json-top"><span className="brace-icon">{'{}'}</span><span>evidence.json</span><b>JSON</b></div><div className="json-code" dir="ltr"><div className="code-row row-1"><em>1</em><span>{'{'}</span></div><div className="code-row row-2"><em>2</em><span>  <b>&quot;original&quot;</b>: <i>&quot;{group.original}&quot;</i>,</span></div><div className="code-row row-3"><em>3</em><span>  <b>&quot;value&quot;</b>: <i>&quot;{group.value}&quot;</i>,</span></div><div className="code-row row-4"><em>4</em><span>  <b>&quot;decision&quot;</b>: <i>&quot;{group.decision}&quot;</i></span></div><div className="code-row row-5"><em>5</em><span>{'}'}<span className="code-cursor" /></span></div></div><div className="correction-note" dir={fa ? 'rtl' : 'ltr'}>{fa ? 'اصلاح فرضی: 0012 ← 0013' : 'Hypothetical correction: 0012 → 0013'}</div></div>
+    </div>
   </div><button className="replay" onClick={() => setRun(run + 1)}>{fa ? 'پخش دوباره' : 'Replay animation'}</button></figure>;
 }
 

@@ -20,7 +20,7 @@ for (const lang of ['en', 'fa'] as const) {
 
 test('animation reaches its final state, replays and honours reduced motion', async ({ page }) => {
   await page.goto('/');
-  const result = page.locator('.animation-json');
+  const result = page.locator('.json-file');
   await expect.poll(() => result.evaluate(el => getComputedStyle(el).opacity), { timeout: 6000 }).toBe('1');
   await page.getByRole('button', { name: 'Replay animation' }).click();
   await expect.poll(() => result.evaluate(el => getComputedStyle(el).opacity)).toBe('0');

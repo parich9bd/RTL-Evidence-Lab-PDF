@@ -1138,3 +1138,37 @@ html[lang="fa"] .mode-bar p,html[lang="fa"] .evidence-heading h2 { font-family:V
 @media (prefers-reduced-motion: reduce) { .workflow-animation * { animation:none !important; } }
 .workflow-steps { list-style:decimal; }
 .animation-json code { white-space:nowrap; }
+/* Phase 10.3: finite illustrative evidence journey. */
+.workflow-animation { min-height:340px; padding:24px 18px; border-radius:12px; background:linear-gradient(145deg,#faf9f7,#f3f1ef); }
+.motion-stage { width:100%; display:grid; grid-template-columns:minmax(0,1fr) 100px minmax(0,1fr); align-items:center; }
+.pdf-file,.json-file { min-width:0; position:relative; border:1px solid #dedcda; border-radius:7px; background:#fff; box-shadow:0 12px 26px #34302b16,0 3px 7px #34302b0d; }
+.pdf-file { padding:13px 10px 24px; animation:document-in .8s cubic-bezier(.2,.7,.2,1) both; }
+.pdf-file:before { content:''; position:absolute; inset:5px -5px -5px 5px; background:#ece9e6; border:1px solid #dedbd8; border-radius:7px; z-index:-1; }
+.pdf-file:after { content:''; position:absolute; right:-1px; top:-1px; border-top:20px solid #f1efed; border-left:20px solid transparent; }
+.file-top,.json-top { display:flex; align-items:center; gap:7px; color:#62686d; font-size:9px; font-weight:700; white-space:nowrap; overflow:hidden; }
+.pdf-badge { background:#b7252b; color:white; padding:4px 5px; border-radius:3px; letter-spacing:.04em; }
+.pdf-page { position:relative; margin-top:14px; overflow:hidden; }.pdf-page img { width:100%; display:block; }
+.scan-line { position:absolute; left:3%; right:3%; top:20%; height:2px; background:#bd373b; opacity:0; box-shadow:0 0 9px #bd373b80; animation:scan 1.5s .55s ease-in-out both; }
+.header-highlight { position:absolute; left:12%; top:33%; width:26%; height:9%; background:#f6cb7e80; border-radius:2px; animation:highlight .35s 1.05s both; }
+.glyph-highlights { position:absolute; left:12.8%; top:51%; height:9%; display:flex; align-items:center; font:clamp(7px,.75vw,11px)/1 Arial,sans-serif; color:transparent; }.glyph-highlight { background:#f6cb7e99; border-radius:2px; animation:highlight .3s both; }.glyph-0 { animation-delay:1.15s }.glyph-1 { animation-delay:1.27s }.glyph-2 { animation-delay:1.39s }.glyph-3 { animation-delay:1.51s }
+.paper-lines { display:grid; gap:5px; margin:9px 5px 0; }.paper-lines i { display:block; height:2px; width:80%; background:#ecebea; }.paper-lines i:nth-child(2) { width:62%; }.paper-lines i:nth-child(3) { width:71%; }
+.transfer { height:130px; position:relative; display:grid; place-items:center; }.transfer-line { position:absolute; left:0; right:0; top:42%; height:1px; background:#d6b9b7; }.evidence-token { position:absolute; left:0; top:calc(42% - 11px); padding:4px 5px; border:1px solid #e4b7a9; border-radius:4px; background:#fff8ef; color:#8d3c32; font:700 9px monospace; animation:token-travel 1.15s 1.55s cubic-bezier(.25,.7,.25,1) both; }
+.checkpoint { position:relative; z-index:1; width:94px; padding:8px 5px; text-align:center; background:#fff; border:1px solid #e5dcda; border-radius:7px; box-shadow:0 4px 12px #493b3510; color:#4e4b4a; }.checkpoint strong,.checkpoint small { display:block; font-size:9px; line-height:1.35; }.checkpoint small { margin-top:3px; color:#777; font-size:8px; }.checkpoint-mark { display:grid; place-items:center; width:19px; height:19px; margin:0 auto 5px; border-radius:50%; background:#edf5ee; color:#35724d; animation:confirm .4s 2.65s both; }
+.json-file { overflow:hidden; animation:json-emerge .7s 2.65s cubic-bezier(.2,.7,.2,1) both; }.json-top { padding:11px 9px; background:#fff; }.json-top b { margin-left:auto; color:#a5272c; font-size:8px; }.brace-icon { display:grid; place-items:center; width:24px; height:24px; border-radius:4px; color:#a6282d; background:#faeaea; font:700 12px monospace; }
+.json-code { padding:15px 7px 17px; background:#222a31; color:#d5dde0; font:clamp(8px,.72vw,11px)/1.9 monospace; white-space:pre; text-align:left; }.code-row { display:flex; animation:code-in .4s both; }.code-row em { flex:0 0 18px; color:#7f8e98; font-style:normal; user-select:none; }.code-row b { color:#91c9e6; font-weight:400; }.code-row i { color:#c2dba3; font-style:normal; }.row-1 { animation-delay:3s }.row-2 { animation-delay:3.18s }.row-3 { animation-delay:3.36s }.row-4 { animation-delay:3.54s }.row-5 { animation-delay:3.72s }.code-cursor { display:inline-block; width:1px; height:1em; margin-left:3px; background:#e9eeee; vertical-align:middle; animation:cursor-end .8s 3.8s both; }.correction-note { padding:9px; color:#7b4b42; font-size:9px; line-height:1.4; background:#fff9f5; }
+@keyframes document-in { from { opacity:0; transform:translateY(14px) scale(.96) rotate(-2deg); } to { opacity:1; transform:none; } }@keyframes scan { 0% { opacity:0; transform:translateY(0); } 20%,80% { opacity:.7; } 100% { opacity:0; transform:translateY(75px); } }@keyframes highlight { from { opacity:0; } to { opacity:1; } }@keyframes token-travel { 0% { opacity:0; transform:translateX(-15px); } 20%,75% { opacity:1; } 100% { opacity:0; transform:translateX(42px); } }@keyframes confirm { from { opacity:0; transform:scale(.7); } to { opacity:1; transform:scale(1); } }@keyframes json-emerge { from { opacity:0; transform:translateY(12px) scale(.97); } to { opacity:1; transform:none; } }@keyframes code-in { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:none; } }@keyframes cursor-end { from { opacity:1; } to { opacity:.6; } }
+@media (max-width:560px) { .workflow-animation { min-height:275px; padding:16px 10px; }.motion-stage { grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr); }.checkpoint { width:68px; padding:6px 3px; }.checkpoint strong { font-size:8px; }.checkpoint small { font-size:7px; }.file-top,.json-top { font-size:8px; }.json-code { font-size:8px; padding-inline:4px; }.code-row em { flex-basis:13px; }.correction-note { font-size:8px; }.evidence-token { animation-name:token-travel-mobile; } }
+@keyframes token-travel-mobile { 0% { opacity:0; transform:translateX(-10px); } 20%,75% { opacity:1; } 100% { opacity:0; transform:translateX(25px); } }
+@media (prefers-reduced-motion:reduce) { .workflow-animation * { animation:none !important; }.scan-line,.evidence-token { display:none; } }
+@media (max-width:560px) {
+  .motion-stage { grid-template-columns:1fr; justify-items:center; }
+  .pdf-file,.json-file { width:min(100%,240px); }
+  .transfer { width:100%; height:78px; }
+  .transfer-line { left:50%; right:auto; top:0; height:100%; width:1px; }
+  .evidence-token { left:calc(50% - 15px); top:0; animation-name:token-travel-vertical; }
+  .checkpoint { width:120px; }
+  .checkpoint strong { font-size:9px; }.checkpoint small { font-size:8px; }
+  .json-code { font-size:11px; }.code-row em { flex-basis:20px; }
+  .correction-note { font-size:10px; }
+}
+@keyframes token-travel-vertical { 0% { opacity:0; transform:translateY(-10px); } 20%,75% { opacity:1; } 100% { opacity:0; transform:translateY(25px); } }
