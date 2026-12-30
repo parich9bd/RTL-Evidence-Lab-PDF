@@ -1,4 +1,5 @@
 import asyncio
+import hashlib
 import os
 from pathlib import Path
 import time
@@ -73,6 +74,15 @@ def test_input_validation():
         asyncio.run(process.run_pdf(b'bad', 'count'))
     with pytest.raises(process.PDFError):
         asyncio.run(process.run_pdf(b'%PDF-' + b'x' * process.MAX_FILE, 'count'))
+
+
+def test_inspect_rejects_non_string_non_null_header():
+    result = {'document_id': hashlib.sha256(DATA).hexdigest(), 'pages': [{
+        'index': 0, 'width': 100, 'height': 100, 'source': 'digital',
+        'cells': [{'id': '1', 'value': '42', 'header': 42, 'status': 'abstain', 'bbox': [0, 0, 1, 1]}],
+    }]}
+    with pytest.raises(process.PDFError, match='Invalid worker response'):
+        process._validate(result, 'inspect', DATA, 0)
 
 
 def test_synthetic_pdf_all_operations():

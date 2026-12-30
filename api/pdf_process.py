@@ -48,7 +48,7 @@ def _validate(result, operation, data, page):
             for cell in item['cells']:
                 if (not isinstance(cell, dict) or set(cell) != {'id', 'value', 'header', 'status', 'bbox'}
                     or not all(isinstance(cell[k], str) for k in ('id', 'value', 'status'))
-                    or not isinstance(cell['header'], str) or not box(cell['bbox'])):
+                    or (cell['header'] is not None and not isinstance(cell['header'], str)) or not box(cell['bbox'])):
                     raise PDFError('Invalid worker response')
     else:
         if (set(result) != {'document_id', 'page', 'width', 'height', 'page_id', 'coordinate_system', 'glyphs'}

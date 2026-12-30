@@ -1,11 +1,31 @@
 from pathlib import Path
 
+import pytest
 from fastapi.testclient import TestClient
 from api.main import app
 from src.extract import extract
 
 client = TestClient(app)
 ROOT = Path(__file__).resolve().parents[1]
+
+
+@pytest.mark.parametrize('fixture', [
+    'fixtures/phase093/demo.pdf',
+    'fixtures/pdf/ledger-1.pdf',
+    'fixtures/phase02/pdf/harbour-1.pdf',
+])
+def test_inspect_preserves_extractor_headers(fixture):
+    path = ROOT / fixture
+    response = client.post('/api/inspect', content=path.read_bytes())
+    assert response.status_code == 200
+    cells = [cell for page in response.json()['pages'] for cell in page['cells']]
+    expected = extract(path, 'geometry_v2')
+    assert cells and len(cells) == len(expected)
+    assert [(c['value'], c['header'], c['status']) for c in cells] == [
+        (c.value, c.header, c.status) for c in expected
+    ]
+    if fixture == 'fixtures/phase093/demo.pdf':
+        assert any(c['header'] is None and c['status'] == 'abstain' for c in cells)
 
 
 def test_contract_uses_real_extractor():
