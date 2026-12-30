@@ -1,6 +1,17 @@
 # RTL Evidence Lab
 
+**Every value deserves a trail back to its source.**
+
 A local, review-first workspace for inspecting digital PDF glyphs and their physical header associations. It keeps original evidence separate from proposed and explicitly reviewed values. This v0.1 MVP is suitable for a **local synthetic portfolio demonstration**, not production extraction or an accuracy claim.
+
+### Built for careful review
+
+Analysts and document reviewers need to see not just a number, but where it came from and which physical header it belongs to. RTL Evidence Lab keeps PDF glyphs, proposed corrections and human decisions visible together, with English and Persian controls.
+
+- Inspect the original PDF alongside selectable, page-scoped glyph boxes and source provenance.
+- Propose a value group and link a physical header explicitly; unresolved relationships remain unresolved.
+- Accept, reject or correct evidence, save a portable session, and re-confirm imported approvals before export.
+- Keep the existing extraction workflow and Phase 05 JSON/CSV contracts available separately.
 
 ### Quickstart
 
@@ -20,11 +31,27 @@ Choose [the synthetic demo PDF](fixtures/phase093/demo.pdf), switch to **Experim
 
 ![Synthetic demo in English](docs/phase093-demo-en.png)
 
+![Synthetic demo in Persian](docs/phase093-demo-fa.png)
+
 [Persian RTL screenshot](docs/phase093-demo-fa.png) · [Release checklist](docs/phase093-release.md) · [Case study](docs/phase093-case-study.md) · [Session format](docs/phase092-review-sessions.md)
 
 ### Architecture and scope
 
+```mermaid
+flowchart LR
+    PDF[Local PDF] --> API[Loopback FastAPI + pdfplumber]
+    PDF --> Viewer[Next.js + PDF.js viewer]
+    API -->|glyphs, boxes, source hash| Viewer
+    Viewer --> Review[Human review and physical header link]
+    Review --> Session[Portable session JSON]
+    Review --> Export[Approved evidence JSON]
+```
+
 A Next.js frontend renders the original PDF with PDF.js; a loopback-only FastAPI service uses pdfplumber for page-scoped glyph evidence. Review remains in browser memory; session JSON is written only when the user chooses a local download. The original Phase 05 extraction and export mode remains separate. Only supported, digital text-only pages are handled; page geometry, PDF text mappings and physical associations can be misleading. Review is a human decision, never machine certification. Run both services only on loopback and use trusted synthetic inputs for this demo.
+
+The manual synthetic demo has also been completed: `0012` was linked to `Count A` and exported as approved evidence. This demonstrates the review workflow; it does not establish automated correctness or real-world accuracy.
+
+The v0.1 release checks reported **165 Python tests passed, one skipped** (Tesseract language data unavailable), **16 Playwright tests passed**, and successful typecheck, lint and production build. See the [release checklist](docs/phase093-release.md) for the clean-checkout setup, remaining dependency advisories and exact scope.
 
 Development moved from synthetic extraction and geometry experiments (Phases 01–03), to the local workspace and review exports (04–05), frozen research and exploratory evaluation (06–08), and glyph evidence plus portable review sessions (09.1–09.2). Phase 09.3 completes the synthetic demo and release checks. No classifier or training is part of the MVP.
 
