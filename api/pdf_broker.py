@@ -1,6 +1,7 @@
 """Standalone local broker for the experimental PDF launcher."""
 import argparse
 import asyncio
+import errno
 import json
 import os
 from pathlib import Path
@@ -99,6 +100,57 @@ def private_directory(path, mode='same-uid'):
     return path
 
 
+def linux_boundary_directory(path, *, owner, group=None, mode=None):
+    """Validate every component using directory descriptors, without following links."""
+    path = Path(path)
+    if not path.is_absolute() or '..' in path.parts:
+        raise PDFError('Boundary paths must be absolute and contain no ..')
+    flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | os.O_CLOEXEC
+    fd = None
+    try:
+        fd = os.open('/', flags)
+        parts = path.parts[1:]
+        for index in range(len(parts) + 1):
+            info = os.fstat(fd)
+            final = index == len(parts)
+            if info.st_uid not in (0, owner) or info.st_mode & 0o022:
+                raise PDFError('Unsafe boundary directory owner or permissions')
+            if final and (info.st_uid != owner or info.st_gid != group
+                          or stat.S_IMODE(info.st_mode) != mode):
+                raise PDFError('Invalid boundary directory owner, group or mode')
+            for name in ('system.posix_acl_access', 'system.posix_acl_default'):
+                try:
+                    os.getxattr(fd, name)
+                except OSError as exc:
+                    if exc.errno != errno.ENODATA:
+                        raise PDFError('Cannot validate directory ACLs') from exc
+                else:
+                    raise PDFError('Unexpected directory ACL')
+            if not final:
+                next_fd = os.open(parts[index], flags, dir_fd=fd)
+                os.close(fd)
+                fd = next_fd
+    except (OSError, AttributeError) as exc:
+        raise PDFError('Cannot validate boundary directory') from exc
+    finally:
+        if fd is not None:
+            os.close(fd)
+    return path
+
+
+def validate_linux_boundary(socket_dir, journal_dir, socket_gid, mode, uids):
+    if (sys.platform != 'linux' or mode != 'linux-allowlist' or os.geteuid() == 0
+            or os.getegid() == 0 or type(socket_gid) is not int or socket_gid <= 0
+            or socket_gid not in (os.getegid(), *os.getgroups())
+            or not uids or any(uid == 0 or uid == os.geteuid() for uid in uids)):
+        raise PDFError('Invalid Linux filesystem boundary identity configuration')
+    socket_dir = linux_boundary_directory(socket_dir, owner=os.geteuid(), group=socket_gid, mode=0o750)
+    journal_dir = linux_boundary_directory(journal_dir, owner=os.geteuid(), group=os.getegid(), mode=0o700)
+    if socket_dir == journal_dir or socket_dir in journal_dir.parents or journal_dir in socket_dir.parents:
+        raise PDFError('Socket and journal directories must be separate')
+    return socket_dir, journal_dir
+
+
 async def read_frame(reader, limit):
     length = struct.unpack('!I', await reader.readexactly(4))[0]
     if not 0 < length <= limit:
@@ -182,16 +234,31 @@ class Broker:
             await asyncio.gather(job, disconnect, return_exceptions=True)
 
 
-async def serve(directory, mode='same-uid', uids=()):
+async def serve(directory, mode='same-uid', uids=(), *, journal_directory=None, socket_gid=None):
     broker = Broker(mode, uids)
-    path = private_directory(directory, mode) / 'broker.sock'
+    boundary = journal_directory is not None or socket_gid is not None
+    if boundary:
+        if journal_directory is None or socket_gid is None:
+            raise PDFError('Both journal directory and socket group are required')
+        directory, journal = validate_linux_boundary(directory, journal_directory, socket_gid, mode, broker.uids)
+        pdf_container.JOURNAL_DIR = journal
+    else:
+        directory = private_directory(directory, mode)
+    path = directory / 'broker.sock'
     # Never unlink a pre-existing endpoint, even if it appears stale.
     if os.path.lexists(path):
         raise PDFError('Socket path already exists')
-    server = await asyncio.start_unix_server(broker.handle, path=str(path))
-    os.chmod(path, 0o600 if mode == 'same-uid' else 0o666)
+    # Do not expose a newly bound socket before its final group and mode are set.
+    old_umask = os.umask(0o077)
+    try:
+        server = await asyncio.start_unix_server(broker.handle, path=str(path))
+    finally:
+        os.umask(old_umask)
     identity = path.lstat()
     try:
+        if boundary:
+            os.chown(path, -1, socket_gid)
+        os.chmod(path, 0o660 if boundary else (0o600 if mode == 'same-uid' else 0o666))
         async with server:
             await server.serve_forever()
     finally:
@@ -213,9 +280,12 @@ def main():
     parser.add_argument('socket_directory', type=Path)
     parser.add_argument('--peer-mode', choices=('same-uid', 'linux-allowlist'), default='same-uid')
     parser.add_argument('--allow-uid', type=numeric_uid, action='append', default=[])
+    parser.add_argument('--journal-directory', type=Path)
+    parser.add_argument('--socket-gid', type=numeric_uid)
     args = parser.parse_args()
     try:
-        asyncio.run(serve(args.socket_directory, args.peer_mode, args.allow_uid))
+        asyncio.run(serve(args.socket_directory, args.peer_mode, args.allow_uid,
+                          journal_directory=args.journal_directory, socket_gid=args.socket_gid))
     except KeyboardInterrupt:
         return 0
     except (OSError, PDFError) as exc:
