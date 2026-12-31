@@ -262,44 +262,12 @@ async def upload(request: Request):
         document_id, storage_name = secrets.token_hex(16), secrets.token_hex(32) + '.pdf'
         now = datetime.now(timezone.utc).isoformat()
         session = json.dumps({'schema': 'rtl-evidence-review-session', 'version': 1, 'source_sha256': source, 'page_count': pages, 'groups': []}, separators=(',', ':'))
+        from api import upload_recovery
         try:
-            limits = quota_configuration()
-            db.execute('BEGIN IMMEDIATE')
-            # Preserve the existing duplicate-upload response, even when a file is damaged.
-            if db.execute('SELECT 1 FROM documents WHERE owner_id=? AND source_sha256=?', (user, source)).fetchone():
-                return error('Document already saved', 409)
-            with storage_directory() as directory:
-                usage = quota_usage(db, directory, user)
-                if (usage[0] + 1 > limits[0] or usage[1] + len(data) > limits[1]
-                        or usage[2] + 1 > limits[2] or usage[3] + len(data) > limits[3]):
-                    return error('Document storage quota exceeded', 413)
-                fd = os.open(storage_name, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600, dir_fd=directory)
-                try:
-                    info = os.fstat(fd)
-                except BaseException:
-                    os.close(fd)
-                    os.unlink(storage_name, dir_fd=directory)
-                    raise
-                try:
-                    with os.fdopen(fd, 'wb') as file:
-                        file.write(data)
-                        file.flush()
-                        os.fsync(file.fileno())
-                    if not current_file(directory, storage_name, info):
-                        raise ValueError('Document file replaced')
-                    saved, _ = read_verified(directory, (document_id, name, storage_name, source))
-                    if len(saved) != len(data):
-                        raise ValueError('Document size mismatch')
-                    db.execute('INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', (document_id, user, name, storage_name, source, pages, now, now, session))
-                    db.commit()
-                except BaseException:
-                    try:
-                        if current_file(directory, storage_name, info):
-                            os.unlink(storage_name, dir_fd=directory)
-                    except OSError:
-                        pass
-                    raise
-        except sqlite3.IntegrityError:
+            upload_recovery.store(db, user, name, data, pages, source, document_id, storage_name, now, session)
+        except upload_recovery.QuotaExceeded:
+            return error('Document storage quota exceeded', 413)
+        except (upload_recovery.DuplicateDocument, sqlite3.IntegrityError):
             return error('Document already saved', 409)
         except (OSError, ValueError, sqlite3.Error):
             return error('Unable to save document', 500)

@@ -20,30 +20,34 @@ router = APIRouter(prefix='/api/account')
 def connect():
     db = sqlite3.connect(DB, timeout=10)
     db.execute('PRAGMA foreign_keys=ON')
+    mode = db.execute('PRAGMA journal_mode').fetchone()[0].lower()
+    if mode not in ('delete', 'wal'):
+        db.close()
+        raise RuntimeError('Unsupported SQLite journal mode')
+    db.execute('PRAGMA synchronous=EXTRA')
+    if db.execute('PRAGMA synchronous').fetchone()[0] != 3:
+        db.close()
+        raise RuntimeError('SQLite durability setting unavailable')
     return db
 
 
 def migrate():
     DB.parent.mkdir(parents=True, exist_ok=True)
     with connect() as db:
+        # Read and migrate under the same cross-process write lock.
+        db.execute('BEGIN IMMEDIATE')
         version = db.execute('PRAGMA user_version').fetchone()[0]
-        if version > 2:
+        if version > 3:
             raise RuntimeError('Account database is newer than this application')
         if version == 0:
-            db.executescript('''
-                BEGIN IMMEDIATE;
-                CREATE TABLE users (id INTEGER PRIMARY KEY, email TEXT NOT NULL UNIQUE, password TEXT NOT NULL);
-                CREATE TABLE sessions (token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id), expires INTEGER NOT NULL);
-                CREATE TABLE attempts (ip TEXT NOT NULL, created INTEGER NOT NULL);
-                CREATE INDEX attempts_ip_time ON attempts(ip, created);
-                PRAGMA user_version=1;
-                COMMIT;
-            ''')
+            db.execute('CREATE TABLE users (id INTEGER PRIMARY KEY, email TEXT NOT NULL UNIQUE, password TEXT NOT NULL)')
+            db.execute('CREATE TABLE sessions (token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id), expires INTEGER NOT NULL)')
+            db.execute('CREATE TABLE attempts (ip TEXT NOT NULL, created INTEGER NOT NULL)')
+            db.execute('CREATE INDEX attempts_ip_time ON attempts(ip, created)')
+            db.execute('PRAGMA user_version=1')
             version = 1
         if version == 1:
-            db.executescript('''
-                BEGIN IMMEDIATE;
-                CREATE TABLE documents (
+            db.execute('''CREATE TABLE documents (
                     id TEXT PRIMARY KEY,
                     owner_id INTEGER NOT NULL REFERENCES users(id),
                     filename TEXT NOT NULL,
@@ -54,11 +58,18 @@ def migrate():
                     updated_at TEXT NOT NULL,
                     session_json TEXT NOT NULL,
                     UNIQUE(owner_id, source_sha256)
-                );
-                CREATE INDEX documents_owner ON documents(owner_id);
-                PRAGMA user_version=2;
-                COMMIT;
-            ''')
+                )''')
+            db.execute('CREATE INDEX documents_owner ON documents(owner_id)')
+            db.execute('PRAGMA user_version=2')
+            version = 2
+        if version == 2:
+            db.execute('''CREATE TABLE upload_intents (
+                    op_id TEXT PRIMARY KEY, owner_id INTEGER NOT NULL REFERENCES users(id),
+                    document_id TEXT NOT NULL UNIQUE, storage_name TEXT NOT NULL UNIQUE,
+                    digest TEXT NOT NULL, byte_count INTEGER NOT NULL,
+                    state TEXT NOT NULL, device INTEGER, inode INTEGER
+                )''')
+            db.execute('PRAGMA user_version=3')
     os.chmod(DB, 0o600)
 
 

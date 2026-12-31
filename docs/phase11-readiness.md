@@ -40,3 +40,7 @@ Validation: Python tests 176 passed and 1 skipped; Playwright 36 passed with ins
 ## Phase 11.5a-2 local document quotas
 
 Account and global document count and PDF byte quotas are enforced under a SQLite write lock across cooperating processes; stored file bytes and digests are verified before counting. Defaults are 100 documents and 100 MiB per account, and 1,000 documents and 1 GiB globally. See [Phase 11.5a-2](phase115a2-quotas.md) for configuration, test evidence, performance and recovery limitations. The global quota is not a filesystem disk quota. Crash reconciliation, private-document safeguards and the other release gates remain outstanding; the release decision is still blocked.
+
+## Phase 11.5a-3a upload intent (local only)
+
+Upload intents, pending quota reservations and explicit upload-only recovery are implemented for cooperating processes using the same trusted local database and directory. See [the protocol and recovery command](phase115a3-reconciliation.md). Ambiguous or corrupt artifacts remain blocked for operator investigation. Process interruption tests do not establish power-loss durability. Delete reconciliation, target-host security review, backups and the other release gates remain outstanding; the release decision remains blocked.
