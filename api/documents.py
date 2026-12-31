@@ -22,6 +22,37 @@ router = APIRouter(prefix='/api/documents')
 MAX_FILE = 10 * 1024 * 1024
 MAX_SESSION = 2 * 1024 * 1024
 
+# Limits are deliberately bounded even when an operator configures them.
+def quota_configuration():
+    settings = (
+        ('RTL_DOCUMENT_ACCOUNT_COUNT', 100, 10000),
+        ('RTL_DOCUMENT_ACCOUNT_BYTES', 100 * 1024 * 1024, 10 * 1024**3),
+        ('RTL_DOCUMENT_GLOBAL_COUNT', 1000, 10000),
+        ('RTL_DOCUMENT_GLOBAL_BYTES', 1024**3, 10 * 1024**3),
+    )
+    values = []
+    for name, default, maximum in settings:
+        raw = os.environ.get(name, str(default))
+        if not re.fullmatch(r'[0-9]{1,11}', raw) or not 1 <= int(raw) <= maximum:
+            raise ValueError(f'Invalid {name}')
+        values.append(int(raw))
+    if values[0] > values[2] or values[1] > values[3]:
+        raise ValueError('Account quota cannot exceed global quota')
+    return tuple(values)
+
+
+def quota_usage(db, directory, user):
+    account_count = account_bytes = global_count = global_bytes = 0
+    records = db.execute('SELECT id, filename, storage_name, source_sha256, page_count, created_at, updated_at, session_json, owner_id FROM documents')
+    for record in records:
+        size = len(read_verified(directory, record)[0])
+        global_count += 1
+        global_bytes += size
+        if record[8] == user:
+            account_count += 1
+            account_bytes += size
+    return account_count, account_bytes, global_count, global_bytes
+
 
 def error(message, status):
     return JSONResponse({'error': message}, status_code=status)
@@ -232,9 +263,23 @@ async def upload(request: Request):
         now = datetime.now(timezone.utc).isoformat()
         session = json.dumps({'schema': 'rtl-evidence-review-session', 'version': 1, 'source_sha256': source, 'page_count': pages, 'groups': []}, separators=(',', ':'))
         try:
+            limits = quota_configuration()
+            db.execute('BEGIN IMMEDIATE')
+            # Preserve the existing duplicate-upload response, even when a file is damaged.
+            if db.execute('SELECT 1 FROM documents WHERE owner_id=? AND source_sha256=?', (user, source)).fetchone():
+                return error('Document already saved', 409)
             with storage_directory() as directory:
+                usage = quota_usage(db, directory, user)
+                if (usage[0] + 1 > limits[0] or usage[1] + len(data) > limits[1]
+                        or usage[2] + 1 > limits[2] or usage[3] + len(data) > limits[3]):
+                    return error('Document storage quota exceeded', 413)
                 fd = os.open(storage_name, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600, dir_fd=directory)
-                info = os.fstat(fd)
+                try:
+                    info = os.fstat(fd)
+                except BaseException:
+                    os.close(fd)
+                    os.unlink(storage_name, dir_fd=directory)
+                    raise
                 try:
                     with os.fdopen(fd, 'wb') as file:
                         file.write(data)
@@ -242,9 +287,12 @@ async def upload(request: Request):
                         os.fsync(file.fileno())
                     if not current_file(directory, storage_name, info):
                         raise ValueError('Document file replaced')
+                    saved, _ = read_verified(directory, (document_id, name, storage_name, source))
+                    if len(saved) != len(data):
+                        raise ValueError('Document size mismatch')
                     db.execute('INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', (document_id, user, name, storage_name, source, pages, now, now, session))
                     db.commit()
-                except Exception:
+                except BaseException:
                     try:
                         if current_file(directory, storage_name, info):
                             os.unlink(storage_name, dir_fd=directory)
@@ -253,7 +301,7 @@ async def upload(request: Request):
                     raise
         except sqlite3.IntegrityError:
             return error('Document already saved', 409)
-        except (OSError, ValueError):
+        except (OSError, ValueError, sqlite3.Error):
             return error('Unable to save document', 500)
         return JSONResponse(public(row(db, user, document_id)), status_code=201)
 

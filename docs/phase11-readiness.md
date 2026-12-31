@@ -36,3 +36,7 @@ Signed-in users can upload, search, rename, download, resume and delete local do
 The application remains loopback-only and unsuitable for production or private material: PDF parsing is not isolated, local storage is not encrypted, and storage quotas, retention policy, backups, crash reconciliation, consent and independent security review remain release blockers. Hosted mode remains disabled.
 
 Validation: Python tests 176 passed and 1 skipped; Playwright 36 passed with installed Chrome and loopback services. Lint and typecheck passed. Screenshots use synthetic PDFs and automated review decisions.
+
+## Phase 11.5a-2 local document quotas
+
+Account and global document count and PDF byte quotas are enforced under a SQLite write lock across cooperating processes; stored file bytes and digests are verified before counting. Defaults are 100 documents and 100 MiB per account, and 1,000 documents and 1 GiB globally. See [Phase 11.5a-2](phase115a2-quotas.md) for configuration, test evidence, performance and recovery limitations. The global quota is not a filesystem disk quota. Crash reconciliation, private-document safeguards and the other release gates remain outstanding; the release decision is still blocked.

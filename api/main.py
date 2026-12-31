@@ -37,6 +37,7 @@ def startup():
         pdf_backend.configuration()
     except PDFError as exc:
         raise RuntimeError(str(exc)) from exc
+    documents.quota_configuration()
     accounts.migrate()
 
 

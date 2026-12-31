@@ -238,3 +238,131 @@ def test_delete_tombstone_collision_preserves_existing_file(client, monkeypatch)
     assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
     assert collision.read_bytes() == b'leave this alone'
     assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).content == PDF
+
+
+def test_quota_limits_and_delete(client, monkeypatch):
+    signup(client, 'quota@example.com')
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_COUNT', '2')
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_BYTES', str(len(PDF) * 2 + 2))
+    first = upload(client)
+    assert first.status_code == 201
+    assert upload(client, PDF + b'1').status_code == 201
+    rejected = upload(client, PDF + b'2')
+    assert rejected.status_code == 413
+    assert rejected.json() == {'error': 'Document storage quota exceeded'}
+    assert client.delete('/api/documents/' + first.json()['id'], headers=ORIGIN).status_code == 200
+    assert upload(client, PDF + b'2').status_code == 201
+
+
+def test_quota_bytes_existing_and_global(client, monkeypatch):
+    signup(client, 'existing@example.com')
+    assert upload(client).status_code == 201
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_BYTES', str(len(PDF) * 2))
+    assert upload(client, PDF + b'1').status_code == 413
+    signup(client, 'other@example.com')
+    monkeypatch.setenv('RTL_DOCUMENT_GLOBAL_COUNT', '1')
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_COUNT', '1')
+    response = upload(client, PDF + b'2')
+    assert response.status_code == 413
+    assert response.json() == {'error': 'Document storage quota exceeded'}
+
+
+def test_quota_failed_write_releases_capacity(client, monkeypatch):
+    signup(client, 'failure@example.com')
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_COUNT', '1')
+    original = documents.os.fsync
+    def fail(_):
+        raise OSError('synthetic failure')
+    monkeypatch.setattr(documents.os, 'fsync', fail)
+    assert upload(client).status_code == 500
+    assert list((accounts.DB.parent / 'documents').iterdir()) == []
+    monkeypatch.setattr(documents.os, 'fsync', original)
+    assert upload(client).status_code == 201
+
+
+@pytest.mark.parametrize('name,value', [
+    ('RTL_DOCUMENT_ACCOUNT_COUNT', '0'), ('RTL_DOCUMENT_ACCOUNT_COUNT', '-1'),
+    ('RTL_DOCUMENT_GLOBAL_BYTES', 'nope'), ('RTL_DOCUMENT_GLOBAL_COUNT', '10001'),
+    ('RTL_DOCUMENT_ACCOUNT_BYTES', '999999999999999999999'),
+    ('RTL_DOCUMENT_GLOBAL_COUNT', '1'),
+])
+def test_invalid_quota_configuration(monkeypatch, name, value):
+    monkeypatch.setenv(name, value)
+    with pytest.raises(ValueError):
+        documents.quota_configuration()
+
+
+def _concurrent_upload(db_path, token, data, barrier, queue):
+    import asyncio
+    accounts.DB = Path(db_path)
+    async def count(*args):
+        await asyncio.to_thread(barrier.wait, 10)
+        return {'page_count': 1}
+    documents.run_pdf = count
+    with TestClient(app, base_url='http://127.0.0.1:8000') as c:
+        c.cookies.set(accounts.COOKIE, token, domain='127.0.0.1', path='/')
+        result = upload(c, data)
+        queue.put((result.status_code, result.json()))
+
+
+@pytest.mark.parametrize('same_account', [True, False])
+@pytest.mark.parametrize('limit_kind', ['count', 'bytes'])
+def test_quota_concurrent_processes(client, monkeypatch, same_account, limit_kind):
+    import multiprocessing
+    signup(client, 'concurrent1@example.com')
+    first = client.cookies.get(accounts.COOKIE)
+    signup(client, 'concurrent2@example.com')
+    second = first if same_account else client.cookies.get(accounts.COOKIE)
+    if limit_kind == 'count':
+        monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_COUNT', '1')
+        monkeypatch.setenv('RTL_DOCUMENT_GLOBAL_COUNT', '1' if not same_account else '2')
+    else:
+        monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_BYTES', str(len(PDF) + 1))
+        monkeypatch.setenv('RTL_DOCUMENT_GLOBAL_BYTES', str((len(PDF) + 1) * (2 if same_account else 1)))
+    ctx = multiprocessing.get_context('spawn')
+    barrier, queue = ctx.Barrier(2), ctx.Queue()
+    processes = [ctx.Process(target=_concurrent_upload, args=(str(accounts.DB), token, PDF + bytes([i]), barrier, queue))
+                 for i, token in enumerate((first, second))]
+    for process in processes: process.start()
+    for process in processes:
+        process.join(30)
+        assert process.exitcode == 0
+    assert sorted(queue.get(timeout=2)[0] for _ in processes) == [201, 413]
+    with accounts.connect() as db:
+        assert db.execute('SELECT count(*) FROM documents').fetchone()[0] == 1
+
+
+def test_global_byte_limit_and_account_independence(client, monkeypatch):
+    signup(client, 'global1@example.com')
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_BYTES', str(len(PDF) + 1))
+    monkeypatch.setenv('RTL_DOCUMENT_GLOBAL_BYTES', str(2 * len(PDF) + 1))
+    assert upload(client).status_code == 201
+    signup(client, 'global2@example.com')
+    assert upload(client, PDF + b'1').status_code == 201
+    signup(client, 'global3@example.com')
+    assert upload(client, PDF + b'2').status_code == 413
+
+
+def test_corrupt_other_account_fails_closed_without_disclosure(client):
+    signup(client, 'damaged@example.com')
+    assert upload(client).status_code == 201
+    next((accounts.DB.parent / 'documents').iterdir()).write_bytes(b'damaged')
+    signup(client, 'unrelated@example.com')
+    result = upload(client, PDF + b'1')
+    assert result.status_code == 500
+    assert result.json() == {'error': 'Unable to save document'}
+
+
+def test_cancelled_write_releases_capacity(client, monkeypatch):
+    import asyncio
+    signup(client, 'cancel@example.com')
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_COUNT', '1')
+    original = documents.os.fsync
+    def cancel(_):
+        raise asyncio.CancelledError()
+    monkeypatch.setattr(documents.os, 'fsync', cancel)
+    with pytest.raises(BaseException):
+        upload(client)
+    assert list((accounts.DB.parent / 'documents').iterdir()) == []
+    monkeypatch.setattr(documents.os, 'fsync', original)
+    assert upload(client).status_code == 201
