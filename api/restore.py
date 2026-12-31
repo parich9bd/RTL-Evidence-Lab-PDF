@@ -75,7 +75,7 @@ def restore(source, destination):
                 db.execute('DELETE FROM sessions')
                 # Random invalidation hashes ensure old passwords cannot regain access.
                 for (user_id,) in db.execute('SELECT id FROM users').fetchall():
-                    db.execute('UPDATE users SET password=? WHERE id=?', (secrets.token_hex(16) + ':' + secrets.token_hex(32), user_id))
+                    db.execute('UPDATE users SET password=? WHERE id=?', ('disabled:' + secrets.token_hex(32), user_id))
                 db.commit()
                 pdf_fd = backup.directory(stage_path / 'documents')
                 try:

@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
-from api import accounts, backup, documents, restore
+from api import accounts, account_recovery, backup, documents, restore
 from api.main import app
 
 ORIGIN = {'Origin': 'http://127.0.0.1:3000'}
@@ -61,14 +61,18 @@ def test_multi_account_restore_drill(snapshot, monkeypatch):
         finally:
             os.close(pdf_fd)
         assert hashes == {hashlib.sha256(p).hexdigest() for p in PDFS}
-        # Synthetic-only local rekey enables API checks; there is no supported recovery flow yet.
-        db.execute('UPDATE users SET password=? WHERE id=2', (accounts.password_hash(PASSWORD),))
+    fresh = 'a fresh synthetic password'
+    account_recovery.recover(dest, 2, 'synthetic1@example.com', fresh)
+    with pytest.raises(ValueError):
+        account_recovery.recover(dest, 2, 'synthetic1@example.com', 'another fresh password')
     monkeypatch.setattr(accounts, 'DB', dest / 'accounts.sqlite3')
     monkeypatch.setenv('RTL_DOCUMENT_DIR', str(dest / 'documents'))
     with TestClient(app, base_url='http://127.0.0.1:8000') as client:
         client.cookies.set(accounts.COOKIE, tokens[1], domain='127.0.0.1', path='/')
         assert client.get('/api/documents', headers=ORIGIN).status_code == 401
-        assert client.post('/api/account/login', headers=ORIGIN, json={'email': 'synthetic1@example.com', 'password': PASSWORD}).status_code == 200
+        assert client.post('/api/account/login', headers=ORIGIN, json={'email': 'synthetic1@example.com', 'password': PASSWORD}).status_code == 400
+        assert client.post('/api/account/login', headers=ORIGIN, json={'email': 'synthetic0@example.com', 'password': PASSWORD}).status_code == 400
+        assert client.post('/api/account/login', headers=ORIGIN, json={'email': 'synthetic1@example.com', 'password': fresh}).status_code == 200
         assert client.get('/api/documents/' + ids[0], headers=ORIGIN).status_code == 404
         assert client.get('/api/documents/' + ids[1] + '/download', headers=ORIGIN).content == PDFS[1]
         group = client.get('/api/documents/' + ids[1], headers=ORIGIN).json()['session']['groups'][0]
@@ -135,3 +139,56 @@ def test_pending_intent_rejected_even_with_updated_manifest(snapshot):
     manifest_path.write_text(json.dumps(manifest))
     with pytest.raises(ValueError): restore.restore(source, tmp / 'restored')
     assert not (tmp / 'restored').exists()
+
+
+def test_recovery_rejects_bad_selection_and_unsafe_paths(snapshot):
+    tmp, source, _, _ = snapshot
+    dest = tmp / 'restored'
+    restore.restore(source, dest)
+    password = 'fresh synthetic password'
+    for user_id, email, candidate in [(1, 'synthetic1@example.com', password), (3, 'missing@example.com', password), (1, 'synthetic0@example.com', 'short')]:
+        with pytest.raises(ValueError):
+            account_recovery.recover(dest, user_id, email, candidate)
+    link = tmp / 'link'
+    link.symlink_to(dest, target_is_directory=True)
+    with pytest.raises(OSError):
+        account_recovery.recover(link, 1, 'synthetic0@example.com', password)
+    (dest / 'accounts.sqlite3').chmod(0o644)
+    with pytest.raises(ValueError):
+        account_recovery.recover(dest, 1, 'synthetic0@example.com', password)
+    with sqlite3.connect(dest / 'accounts.sqlite3') as db:
+        assert all(row[0].startswith('disabled:') for row in db.execute('SELECT password FROM users'))
+
+
+def test_recovery_cli_requires_terminal_and_never_prints_password(snapshot, monkeypatch, capsys):
+    import sys
+    tmp, source, _, _ = snapshot
+    dest = tmp / 'restored'
+    restore.restore(source, dest)
+    monkeypatch.setattr(sys, 'argv', ['account_recovery', str(dest), '--user-id', '1', '--email', 'synthetic0@example.com', '--identity-verified'])
+    monkeypatch.setattr(sys.stdin, 'isatty', lambda: False)
+    with pytest.raises(SystemExit):
+        account_recovery.main()
+    monkeypatch.setattr(sys.stdin, 'isatty', lambda: True)
+    values = iter(['secret synthetic passphrase', 'secret synthetic passphrase'])
+    monkeypatch.setattr(account_recovery.getpass, 'getpass', lambda _: next(values))
+    assert account_recovery.main() == 0
+    output = capsys.readouterr()
+    assert 'secret synthetic passphrase' not in output.out + output.err
+    with sqlite3.connect(dest / 'accounts.sqlite3') as db:
+        stored = db.execute('SELECT password FROM users WHERE id=1').fetchone()[0]
+        assert accounts.verify('secret synthetic passphrase', stored)
+        assert 'secret synthetic passphrase' not in stored
+
+
+def test_recovery_refuses_active_account_and_incomplete_restore(snapshot):
+    tmp, source, _, _ = snapshot
+    dest = tmp / 'restored'
+    restore.restore(source, dest)
+    (dest / '.staging').mkdir()
+    with pytest.raises(ValueError):
+        account_recovery.recover(dest, 1, 'synthetic0@example.com', 'fresh synthetic password')
+    (dest / '.staging').rmdir()
+    account_recovery.recover(dest, 1, 'synthetic0@example.com', 'fresh synthetic password')
+    with pytest.raises(ValueError):
+        account_recovery.recover(dest, 1, 'synthetic0@example.com', 'another synthetic password')

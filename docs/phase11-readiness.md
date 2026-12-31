@@ -49,3 +49,7 @@ Upload intents, pending quota reservations and explicit upload-only recovery are
 ## Phase 11.5b-1b isolated synthetic restore
 
 An operator-only restore into a new private destination has been exercised with synthetic multi-account data; see [the backup and restore guide](phase115b-backup.md) for commands, evidence and limitations. Restored login sessions are revoked and password hashes disabled, and the application has no supported account recovery flow. Approval history still requires reconfirmation. Encryption, retention, supported account recovery, target-host durability, independent review and a production restore drill remain release gates. Hosted mode remains disabled and the release decision remains blocked.
+
+## Phase 11.5b-1c local recovery
+
+A trusted local operator can recover one explicitly disabled account after independent identity verification; see [the exact procedure and trust assumptions](phase115b-backup.md#phase-115b-1c-local-operator-assisted-account-recovery). This is not a public reset flow. Public identity verification and recovery, abuse controls, security review, encryption, retention, target-host durability and a production restore drill remain release gates. Hosted mode remains disabled.

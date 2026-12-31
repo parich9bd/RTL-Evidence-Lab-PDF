@@ -17,8 +17,8 @@ LIFETIME = 60 * 60 * 24
 router = APIRouter(prefix='/api/account')
 
 
-def connect():
-    db = sqlite3.connect(DB, timeout=10)
+def connect(path=None):
+    db = sqlite3.connect(path if path is not None else DB, timeout=10, uri=path is not None)
     db.execute('PRAGMA foreign_keys=ON')
     mode = db.execute('PRAGMA journal_mode').fetchone()[0].lower()
     if mode not in ('delete', 'wal'):
@@ -81,6 +81,10 @@ def migrate():
                 )''')
             db.execute('PRAGMA user_version=4')
     os.chmod(DB, 0o600)
+
+
+def valid_password(password):
+    return isinstance(password, str) and 12 <= len(password) <= 128
 
 
 def password_hash(password, salt=None):
@@ -148,7 +152,7 @@ async def account(action: str, request: Request):
         data = json.loads(body)
         email = data['email'].strip().lower()
         password = data['password']
-        if not isinstance(email, str) or not isinstance(password, str) or not 3 <= len(email) <= 254 or email.count('@') != 1 or any(c.isspace() for c in email) or not 12 <= len(password) <= 128:
+        if not isinstance(email, str) or not isinstance(password, str) or not 3 <= len(email) <= 254 or email.count('@') != 1 or any(c.isspace() for c in email) or not valid_password(password):
             return reject()
     except (ValueError, KeyError, TypeError, AttributeError):
         return reject()

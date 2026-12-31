@@ -92,7 +92,7 @@ def validate(db, pdf_fd):
     for ident, email, password in db.execute('SELECT id, email, password FROM users'):
         if (type(ident) is not int or ident <= 0 or not isinstance(email, str) or not 3 <= len(email) <= 254
                 or email != email.strip().lower() or email.count('@') != 1 or any(c.isspace() for c in email)
-                or not isinstance(password, str) or not re.fullmatch(r'[0-9a-f]{32}:[0-9a-f]{64}', password)):
+                or not isinstance(password, str) or not re.fullmatch(r'(?:[0-9a-f]{32}:[0-9a-f]{64}|disabled:[0-9a-f]{64})', password)):
             raise ValueError('Invalid account record')
     rows = db.execute('SELECT id, filename, storage_name, source_sha256, page_count, created_at, updated_at, session_json, owner_id FROM documents LIMIT ?', (MAX_FILES + 1,)).fetchall()
     if len(rows) > MAX_FILES:
