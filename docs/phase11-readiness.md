@@ -53,3 +53,7 @@ An operator-only restore into a new private destination has been exercised with 
 ## Phase 11.5b-1c local recovery
 
 A trusted local operator can recover one explicitly disabled account after independent identity verification; see [the exact procedure and trust assumptions](phase115b-backup.md#phase-115b-1c-local-operator-assisted-account-recovery). This is not a public reset flow. Public identity verification and recovery, abuse controls, security review, encryption, retention, target-host durability and a production restore drill remain release gates. Hosted mode remains disabled.
+
+## Phase 11.5b-2a encrypted local packages
+
+Opt-in encrypted packages for verified synthetic snapshots are available; see [key custody, commands and staging limitations](phase115b-backup.md#phase-115b-2a-encrypted-local-packages). Plaintext snapshots and temporary staging remain sensitive. Live-storage encryption, target-host key management and durability, independent review and a production restore drill remain release gates.

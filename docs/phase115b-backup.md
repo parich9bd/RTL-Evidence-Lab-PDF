@@ -75,3 +75,46 @@ Enter the new password twice at the interactive terminal with echo disabled; it 
 This trusts the local operator and the integrity of the restore and its filesystem; it is not identity verification, an audit system, or a public password reset. Public recovery requires a separate threat model, verified identity or secure recovery factors, rate limiting and abuse controls, secure delivery, session management, audit, independent security review and deployment safeguards. Hosted mode remains disabled. No real-data or production recovery, power-loss durability, or target-host security claim follows from this synthetic drill.
 
 Verification on the Phase 11.5b-1c change, run sequentially with local socket and Docker access: the focused restore, backup, documents, accounts and reconciliation suites passed **101 tests**; the full backend suite passed **333 tests**, with **30 skipped** and **3 deprecation warnings**. Skips cover six disposable Linux boundary tests, six pinned Docker worker tests, one disposable Linux root integration test, ten opt-in synthetic Docker probes, six opt-in image tests and one test requiring Tesseract Persian and English data. The drill uses synthetic data and does not establish production or power-loss readiness.
+
+## Phase 11.5b-2a: encrypted local packages
+
+This opt-in workflow encrypts an already verified local snapshot as one authenticated Fernet token using the pinned `cryptography==51.0.1` dependency. The whole uncompressed archive, including the database, manifest, PDF bytes and internal filenames, is encrypted. The token reveals its creation timestamp and approximate size; the package path and filesystem metadata are also visible. It is not a replacement for live-storage encryption. Only synthetic data has been tested. There is no plaintext fallback.
+
+Fernet holds the complete payload in memory. The uncompressed archive is limited to 64 MiB, including archive overhead; larger snapshots are refused. Verification authenticates before parsing, accepts only uncompressed regular entries with the exact snapshot naming rules, enforces individual and total limits, extracts into a new private staging directory and calls the existing snapshot verifier. Restore then calls the existing isolated restore, disabling passwords and revoking sessions. Use the same quota configuration as the snapshot. Destination paths must be new, absolute and outside the source and live storage; parents and staging must be private and operator-controlled. Do not run competing or untrusted processes against these directories; filesystem aliasing and network filesystems remain unsupported.
+
+Generate a random key once in an existing private, operator-owned directory outside the repository. This example writes it directly to a new mode-0600 file and does not print it:
+
+```sh
+.venv313/bin/python - <<'PY'
+import os
+from cryptography.fernet import Fernet
+fd = os.open('/absolute/private-keys/backup.key', os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600)
+with os.fdopen(fd, 'wb') as keyfile:
+    keyfile.write(Fernet.generate_key())
+    keyfile.flush()
+    os.fsync(keyfile.fileno())
+PY
+```
+
+Keep the key separately from backups in an appropriately protected operator-managed vault and maintain a secure offline copy. Anyone with the key can read and forge packages; losing it makes them unrecoverable. Do not put keys in Git, command arguments, environment variables, logs or the backup. The key file and its parent must be operator-owned and private; the file must be a singly linked regular file, with no symlink path components. The command accepts no passphrase or key argument value. Key generation assumes the parent and ancestors are trusted and stable. Test key custody and recovery on the target host before any real use.
+
+```sh
+.venv313/bin/python -m api.encrypted_backup create /absolute/private-backups/snapshot-001 --key-file /absolute/private-keys/backup.key --destination /absolute/private-backups/snapshot-001.enc
+.venv313/bin/python -m api.encrypted_backup verify /absolute/private-backups/snapshot-001.enc --key-file /absolute/private-keys/backup.key --staging-parent /absolute/private-staging
+.venv313/bin/python -m api.encrypted_backup restore /absolute/private-backups/snapshot-001.enc --key-file /absolute/private-keys/backup.key --staging-parent /absolute/private-staging --destination /absolute/private-restores/drill-001
+```
+
+Create first validates the original snapshot and the actual archive content. It does not remove that snapshot or any existing package. Authentication failure, missing files, collisions and malformed contents are refused. Temporary plaintext is created during create, verify and restore; ordinary cleanup removes only recorded, unchanged files and leaves unexpected or replaced entries for investigation. Crashes, power loss and cleanup failures can leave plaintext staging and restore artifacts, and filesystem deletion is not secure erasure. Inspect private staging after interruptions, and use target-host protections appropriate for sensitive data. The original plaintext snapshot remains on disk and must be managed separately. The existing restore deliberately preserves interrupted destinations for inspection.
+
+Rotation is manual: generate and safeguard a new key, create and verify new packages under it, and retain old keys for as long as old packages must remain recoverable. This phase has no key wrapping, automated rotation, revocation, key escrow, trusted timestamp or rollback protection. Encryption at rest for live files, retention and secure deletion, target-host durability, key management, independent security review and a production restore drill remain release gates. Hosted mode stays disabled.
+
+Verification used the pinned [Python Cryptographic Authority release](https://pypi.org/project/cryptography/51.0.1/) and its [Fernet implementation](https://cryptography.io/en/latest/fernet/). On this macOS ARM64 test environment, the downloaded wheel's SHA-256 matched PyPI's published digest and all 113 installed package files matched that wheel. This is a local dependency check, not an independent security audit or a verification of other platforms' installations.
+
+The following commands ran sequentially with local socket and Docker access:
+
+```sh
+.venv313/bin/python -m pytest -q tests/test_encrypted_backup.py tests/test_restore.py tests/test_backup.py tests/test_documents.py tests/test_accounts.py tests/test_upload_recovery.py tests/test_delete_recovery.py
+.venv313/bin/python -m pytest -q -rs
+```
+
+The focused run passed **112 tests**, and the full run passed **344 tests**, with **30 skipped** and **3 deprecation warnings**. Skips comprise six disposable Linux boundary tests, six pinned Docker worker tests, one disposable Linux root integration test, ten opt-in synthetic Docker probes, six opt-in image tests and one test requiring Tesseract Persian and English data. The tests include wrong keys, corrupt and truncated ciphertext, malformed archives, missing source files, collisions, process termination leaving plaintext staging, command-line use, and a synthetic two-account restore and recovery. They do not prove power-loss durability or production security.
