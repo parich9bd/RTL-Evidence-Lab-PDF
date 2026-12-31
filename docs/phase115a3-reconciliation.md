@@ -1,6 +1,6 @@
 # Phase 11.5a-3a: durable upload intent and explicit recovery
 
-Upload journalling and explicit upload-only recovery are implemented for the trusted local environment described below. **Delete recovery is not implemented.** Hosted mode remains disabled; do not process private documents. The original design draft is retained below as historical background; its statements about implementation status are superseded by this section.
+Upload journalling and explicit upload-only recovery are implemented for the trusted local environment described below. Delete intent recovery is implemented as described in Phase 11.5a-3b2 below. Hosted mode remains disabled; do not process private documents. The original design draft is retained below as historical background; its statements about implementation status are superseded by this section.
 
 ## Upload protocol and guarantees
 
@@ -27,7 +27,7 @@ The command takes the shared lock and handles at most `--limit` intents (1–100
 
 Focused document, upload recovery and account tests: **49 passed**. The full backend suite, run afterwards with local socket and Docker access, completed with **274 passed and 30 skipped**. Synthetic subprocess tests used `SIGKILL` after reservation, file creation before identity recording, identity recording, publication before metadata commit, metadata commit, and staging cleanup. Recovery was repeated for each state; unrecorded-identity and incomplete-content cases remained blocked. Other tests cover cross-process lock exclusion, concurrent quota enforcement, collisions, corrupt intents, unknown files, symlinks, SQLite mode validation, concurrent schema migration and missing databases. These are process-interruption tests, not power-loss or target-host security tests.
 
-## Phase 11.5a-3b1: coordinated normal deletion
+## Phase 11.5a-3b1: coordinated normal deletion (historical status)
 
 Schema version 4 adds version 1 delete intents containing the operation, owner and document IDs, original and tombstone names, verified digest and byte count, device, inode and state. Under the existing upload coordination lock, deletion verifies ownership and content, commits a `pending` intent before filesystem mutation, creates an exclusive hard-link tombstone and syncs the directory, then removes the verified original and syncs again. A single SQLite transaction deletes the document metadata and changes the intent to `committed`, releasing its quota at that commit. The verified tombstone is removed and the directory synced before clearing the intent. Delete does not attempt to restore the original on failure.
 
@@ -37,11 +37,11 @@ The named test checkpoints are `intent`, `linked`, `unlinked`, `committed`, and 
 
 Focused document, upload recovery and account tests: **57 passed**. The full backend suite subsequently completed with **282 passed and 30 skipped** with local socket and Docker access. Injected failures cover each named boundary, a metadata transaction failure and replacement of a tombstone; these tests do not establish power-loss durability.
 
-### Proposed delete recovery protocol (not implemented)
+### Delete recovery transition table
 
-The following is a design outline, not a recovery procedure. Do not apply it manually to existing files. A versioned intent must durably record the operation and account IDs, document ID, storage name, expected digest and byte count, and the verified original device and inode before any filesystem mutation. Its generated tombstone name must be linked exclusively relative to the pinned storage directory. All participants must hold the existing cross-process lock across each document operation, including access, metadata mutation, quota accounting, deletion, upload and reconciliation. Async request bodies should be read before taking the lock, followed by a fresh ownership and state check under the lock.
+The following table describes the supported transitions. A versioned intent must durably record the operation and account IDs, document ID, storage name, expected digest and byte count, and the verified original device and inode before any filesystem mutation. Its generated tombstone name must be linked exclusively relative to the pinned storage directory. All participants must hold the existing cross-process lock across each document operation, including access, metadata mutation, quota accounting, deletion, upload and reconciliation. Async request bodies should be read before taking the lock, followed by a fresh ownership and state check under the lock.
 
-| Durable intent state | Filesystem state after interruption | Proposed recovery action |
+| Durable intent state | Filesystem state after interruption | Recovery action |
 | --- | --- | --- |
 | pending | Original verified; tombstone absent | Create and sync the attributed tombstone, then continue deletion. |
 | pending | Original and tombstone both match the recorded identity and content | Sync the directory, unlink the verified original and sync again, then commit metadata deletion. |
@@ -51,6 +51,21 @@ The following is a design outline, not a recovery procedure. Do not apply it man
 | any | Invalid intent, conflicting record, unexpected identity or content, missing required artifact, or unexpected original after commit | Preserve all artifacts and report unresolved. |
 
 Before metadata deletion commits, the document remains charged to account and global quotas, even when only its verified tombstone remains; access and conflicting mutations are denied. The metadata deletion and committed intent state must be one SQLite transaction. Once committed, recovery must never restore the record or original name. It must validate the account, intent version, record relationships, names, inode identity and content before mutation; unknown entries and symlinks are preserved. The full implementation must explicitly handle collisions, absent or corrupt records, normal errors and cancellation, and bound its scans. File and directory sync ordering remains subject to the operating assumptions above; process-kill tests cannot prove power-loss durability.
+
+## Phase 11.5a-3b2: explicit delete recovery
+
+Use the same trusted local database and document directory configuration as the API. From the repository root, run:
+
+```sh
+RTL_ACCOUNT_DB=/absolute/path/accounts.sqlite3 RTL_DOCUMENT_DIR=/absolute/path/documents \
+  .venv313/bin/python -m api.delete_recovery --limit 100
+```
+
+The default limit is 100 intents; the allowed range is 1–1000. The command takes the same cross-process lock as document operations and returns a nonzero status when intents remain unresolved. Repeat it until no intents remain. A pending intent completes deletion; a committed intent is never restored. Metadata removal and the committed state share one transaction, so quota is released only at that commit. Recovery can itself be interrupted and repeated. Upload recovery remains a separate command and does not perform delete recovery.
+
+Preserve the database, lock and storage directory for operator investigation if an intent is invalid, its account or required file is missing, records conflict, a name is occupied by an unexpected file or symlink, file identity or digest differs, or an original exists after commit. Unattributed files are never removed by this command. Errors may occur after a transition has committed; inspect the report and repeat only after the cause is understood. The protocol assumes cooperating processes and an operator-controlled storage directory; it does not protect against direct external modification. Hosted mode remains disabled.
+
+Focused document, account and recovery suites: **73 passed**. The full backend suite subsequently completed with **317 passed and 18 skipped**, using local socket and Docker access. Tests kill subprocesses at each deletion and recovery boundary, then restart and repeat recovery.
 
 ## Original design draft (historical)
 
