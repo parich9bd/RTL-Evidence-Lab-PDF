@@ -57,3 +57,7 @@ A trusted local operator can recover one explicitly disabled account after indep
 ## Phase 11.5b-2a encrypted local packages
 
 Opt-in encrypted packages for verified synthetic snapshots are available; see [key custody, commands and staging limitations](phase115b-backup.md#phase-115b-2a-encrypted-local-packages). Plaintext snapshots and temporary staging remain sensitive. Live-storage encryption, target-host key management and durability, independent review and a production restore drill remain release gates.
+
+### Phase 11.5b-2b backup capacity
+
+The operator command `python -m api.backup_capacity` fails closed and blocks production readiness: the existing 64 MiB encrypted package cannot cover the configured PDF budget and snapshot database/manifest limits. The live database is not bounded by the PDF quota. See [capacity readiness and staging risks](phase115b-backup.md#phase-115b-2b-capacity-readiness-gate). Hosted mode remains disabled.
