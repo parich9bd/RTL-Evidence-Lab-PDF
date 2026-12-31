@@ -2,6 +2,8 @@
 
 **PRELIMINARY AND INCOMPLETE — Decision: BLOCKED.** Assessment on 2026-12-31 UTC of commit `88dc7367fd1022f6d67d18d774d83dc00b5c93b1`; synthetic data only. Results are point-in-time findings, not proof of security. Hosted startup remains disabled in `api/main.py`.
 
+The frontend findings below are historical. See [Phase 11.6b-1](phase116b1-frontend-remediation.md) for the subsequent npm remediation, verification and remaining provenance limitation. Python and other release gaps remain open.
+
 ## Scope and provenance
 
 - Backend: `requirements-web-lock.txt` (SHA-256 `378b66dde5a72ca9c87634ebbd1b35aa6079420c62f4c39454c48f5405d50e12`), 31 pinned entries. `requirements.txt` is included by `requirements-web.txt`; the web lock is the audit input. `requirements-phase07-lock.txt` adds six ML packages; its audit returned the same findings, with the coverage gap below. The worker's `sandbox/pdf/requirements.txt` pins eight packages also present in the web lock; its OS packages and native libraries were not audited.
