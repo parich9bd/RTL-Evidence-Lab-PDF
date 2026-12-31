@@ -1,11 +1,12 @@
-import { dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { FlatCompat } from '@eslint/eslintrc';
+import nextVitals from 'eslint-config-next/core-web-vitals';
+import nextTypescript from 'eslint-config-next/typescript';
 
-const compat = new FlatCompat({ baseDirectory: dirname(fileURLToPath(import.meta.url)) });
 const config = [
   { ignores: ['.next/**', '.next-*/**', 'node_modules/**', 'public/pdf.worker.min.mjs', 'next-env.d.ts'] },
-  ...compat.extends('next/core-web-vitals', 'next/typescript'),
+  ...nextVitals,
+  ...nextTypescript,
+  // Preserve the previous lint baseline while existing effect state resets are reviewed separately.
+  { rules: { 'react-hooks/set-state-in-effect': 'off' } },
 ];
 
 export default config;
