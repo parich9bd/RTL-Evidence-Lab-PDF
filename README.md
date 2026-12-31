@@ -247,10 +247,11 @@ cd frontend
 npm run lint
 npm run typecheck
 NEXT_DIST_DIR=.next-build npm run build
-PLAYWRIGHT_CHROME=1 npm run test:e2e
+npx playwright install chromium --only-shell
+npm run test:e2e
 ```
 
-The full Python run requires Tesseract and the `fas` and `eng` language data described in Phase 03 above; without them the OCR integration case is skipped. The browser test starts both services and requires ports 13000 and 18000 to be free. The command above uses an installed Google Chrome, as in the verified setup. Alternatively run `npx playwright install chromium` once and use `npm run test:e2e` to use Playwright's Chromium. The Python lock captures the tested environment; `requirements-web.txt` remains the top-level dependency specification.
+The full Python run requires Tesseract and the `fas` and `eng` language data described in Phase 03 above; without them the OCR integration case is skipped. The browser test starts both services and requires ports 13000 and 18000 to be free. The command above installs and uses the Chromium headless shell matched to the locked Playwright version. To check installed system Chrome instead, use `PLAYWRIGHT_CHROME=1 npm run test:e2e`. Run tests through this npm script so the launcher can create a private canonical temporary directory for both the test database and document storage. After a successful run it removes that directory only after Playwright exits and the test ports are free. On failure or interruption the directory is retained for inspection; check for remaining test processes before removing it. The Python lock captures the tested environment; `requirements-web.txt` remains the top-level dependency specification.
 Only run these development services on loopback. The API accepts PDFs up to 10 MiB and 30 pages, rejects rotated or cropped pages, and processes bytes in memory. The API classifies pages with both text and detected PDF images as mixed, and image-only pages as scanned. Neither is extracted or eligible for reviewed export. This conservative heuristic can flag ordinary logos and can miss raster content not represented as a detected PDF image. OCR is experimental and is not run here; mixed and scanned pages require human review. Extraction is limited to the supported layouts and can omit or misassociate values; verify every result against the source. This is a local foundation, not a hardened public multi-user service.
 
 ## Phase 05 · Human review and local exports
@@ -261,7 +262,7 @@ Each cell ID combines the SHA-256 fingerprint of the original PDF bytes, one-bas
 
 Scanned and mixed pages remain unsupported for extraction: OCR is experimental and no values on those pages can be approved in this workspace. Image detection is conservative but incomplete; all evidence still requires human verification. Exports are local files selected by the user and are not an authentication or tamper-proof audit system. The application is intended for a single local user; do not expose either service on the network.
 
-The browser tests use separate loopback ports 13000 and 18000; keep those ports free when running `PLAYWRIGHT_CHROME=1 npm run test:e2e`. The frontend's optional `NEXT_PUBLIC_API_PORT` changes only the loopback API port and must be set at build time for production builds.
+The browser tests use separate loopback ports 13000 and 18000; keep those ports free when running `npm run test:e2e`. The frontend's optional `NEXT_PUBLIC_API_PORT` changes only the loopback API port and must be set at build time for production builds.
 
 ## Phase 06 · Renderer-transfer evaluation
 
