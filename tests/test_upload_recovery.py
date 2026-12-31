@@ -178,5 +178,5 @@ def test_concurrent_schema_migration(tmp_path):
         assert process.returncode == 0, stderr
     import sqlite3
     with sqlite3.connect(path) as db:
-        assert db.execute('PRAGMA user_version').fetchone()[0] == 3
+        assert db.execute('PRAGMA user_version').fetchone()[0] == 4
         assert db.execute("SELECT count(*) FROM sqlite_master WHERE name='upload_intents'").fetchone()[0] == 1

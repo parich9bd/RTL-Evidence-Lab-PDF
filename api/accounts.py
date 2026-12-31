@@ -37,7 +37,7 @@ def migrate():
         # Read and migrate under the same cross-process write lock.
         db.execute('BEGIN IMMEDIATE')
         version = db.execute('PRAGMA user_version').fetchone()[0]
-        if version > 3:
+        if version > 4:
             raise RuntimeError('Account database is newer than this application')
         if version == 0:
             db.execute('CREATE TABLE users (id INTEGER PRIMARY KEY, email TEXT NOT NULL UNIQUE, password TEXT NOT NULL)')
@@ -70,6 +70,16 @@ def migrate():
                     state TEXT NOT NULL, device INTEGER, inode INTEGER
                 )''')
             db.execute('PRAGMA user_version=3')
+            version = 3
+        if version == 3:
+            db.execute('''CREATE TABLE delete_intents (
+                    op_id TEXT PRIMARY KEY, version INTEGER NOT NULL,
+                    owner_id INTEGER NOT NULL REFERENCES users(id), document_id TEXT NOT NULL UNIQUE,
+                    storage_name TEXT NOT NULL UNIQUE, tombstone TEXT NOT NULL UNIQUE,
+                    digest TEXT NOT NULL, byte_count INTEGER NOT NULL,
+                    device INTEGER NOT NULL, inode INTEGER NOT NULL, state TEXT NOT NULL
+                )''')
+            db.execute('PRAGMA user_version=4')
     os.chmod(DB, 0o600)
 
 

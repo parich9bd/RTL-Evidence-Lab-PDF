@@ -237,7 +237,9 @@ def test_delete_tombstone_collision_preserves_existing_file(client, monkeypatch)
     monkeypatch.setattr(documents.secrets, 'token_hex', lambda _: 'a' * 64)
     assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
     assert collision.read_bytes() == b'leave this alone'
-    assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).content == PDF
+    assert client.get(f'/api/documents/{doc}/download', headers=ORIGIN).status_code == 404
+    with accounts.connect() as db:
+        assert db.execute("SELECT state FROM delete_intents WHERE document_id=?", (doc,)).fetchone() == ('pending',)
 
 
 def test_quota_limits_and_delete(client, monkeypatch):
@@ -366,3 +368,88 @@ def test_cancelled_write_releases_capacity(client, monkeypatch):
     assert list((accounts.DB.parent / 'documents').iterdir()) == []
     monkeypatch.setattr(documents.os, 'fsync', original)
     assert upload(client).status_code == 201
+
+
+@pytest.mark.parametrize('boundary,state,record_present,original_present,tombstone_present', [
+    ('intent', 'pending', True, True, False),
+    ('linked', 'pending', True, True, True),
+    ('unlinked', 'pending', True, False, True),
+    ('committed', 'committed', False, False, True),
+    ('cleaned', 'committed', False, False, False),
+])
+def test_delete_interruption_preserves_intent_and_blocks_access(client, monkeypatch, boundary, state, record_present, original_present, tombstone_present):
+    signup(client, 'interrupted@example.com')
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_COUNT', '1')
+    doc = upload(client).json()['id']
+    def interrupt(name):
+        if name == boundary:
+            raise OSError('injected interruption')
+    monkeypatch.setattr(documents, 'delete_checkpoint', interrupt)
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    with accounts.connect() as db:
+        intent = db.execute('SELECT version, owner_id, document_id, storage_name, tombstone, digest, byte_count, device, inode, state FROM delete_intents').fetchone()
+        assert intent[0] == 1 and intent[2] == doc and intent[5] == hashlib.sha256(PDF).hexdigest()
+        assert intent[6] == len(PDF) and intent[7] >= 0 and intent[8] > 0 and intent[9] == state
+        assert bool(db.execute('SELECT 1 FROM documents WHERE id=?', (doc,)).fetchone()) == record_present
+    directory = accounts.DB.parent / 'documents'
+    assert (directory / intent[3]).exists() == original_present
+    assert (directory / intent[4]).exists() == tombstone_present
+    for method, suffix, kwargs in [('get', '', {}), ('get', '/download', {}),
+                                    ('patch', '', {'json': {'filename': 'other.pdf'}}),
+                                    ('put', '/session', {'json': {}}), ('delete', '', {})]:
+        assert getattr(client, method)(f'/api/documents/{doc}' + suffix, headers=ORIGIN, **kwargs).status_code == 404
+    assert client.get('/api/documents', headers=ORIGIN).json() == {'documents': []}
+    assert upload(client).status_code == 409
+    if state == 'pending':
+        assert upload(client, PDF + b'other').status_code in (413, 500)
+    from api import upload_recovery
+    assert any('delete intents require manual investigation' in status for _, status in upload_recovery.reconcile())
+    with accounts.connect() as db:
+        assert db.execute('SELECT state FROM delete_intents').fetchone() == (state,)
+
+
+def test_delete_tombstone_replacement_is_preserved(client, monkeypatch, tmp_path):
+    signup(client, 'tombstone@example.com')
+    doc = upload(client).json()['id']
+    def replace(name):
+        if name == 'committed':
+            with accounts.connect() as db:
+                tombstone = db.execute('SELECT tombstone FROM delete_intents').fetchone()[0]
+            path = accounts.DB.parent / 'documents' / tombstone
+            path.unlink()
+            path.write_bytes(b'unknown')
+    monkeypatch.setattr(documents, 'delete_checkpoint', replace)
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    with accounts.connect() as db:
+        tombstone, state = db.execute('SELECT tombstone, state FROM delete_intents').fetchone()
+    assert state == 'committed'
+    assert (accounts.DB.parent / 'documents' / tombstone).read_bytes() == b'unknown'
+
+
+def test_delete_database_failure_never_restores_original(client):
+    signup(client, 'dbfailure@example.com')
+    doc = upload(client).json()['id']
+    with accounts.connect() as db:
+        db.execute("CREATE TRIGGER deny_delete BEFORE DELETE ON documents BEGIN SELECT RAISE(ABORT, 'injected'); END")
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    with accounts.connect() as db:
+        name, tombstone, state = db.execute('SELECT storage_name, tombstone, state FROM delete_intents').fetchone()
+        assert state == 'pending'
+        assert db.execute('SELECT 1 FROM documents WHERE id=?', (doc,)).fetchone()
+    directory = accounts.DB.parent / 'documents'
+    assert not (directory / name).exists()
+    assert (directory / tombstone).read_bytes() == PDF
+
+
+def test_committed_delete_releases_quota_before_cleanup(client, monkeypatch):
+    signup(client, 'committed-quota@example.com')
+    monkeypatch.setenv('RTL_DOCUMENT_ACCOUNT_COUNT', '1')
+    doc = upload(client).json()['id']
+    def fail_after_commit(name):
+        if name == 'committed':
+            raise OSError('injected')
+    monkeypatch.setattr(documents, 'delete_checkpoint', fail_after_commit)
+    assert client.delete(f'/api/documents/{doc}', headers=ORIGIN).status_code == 500
+    assert upload(client, PDF + b'new').status_code == 201
+    with accounts.connect() as db:
+        assert db.execute('SELECT state FROM delete_intents').fetchone() == ('committed',)

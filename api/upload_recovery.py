@@ -190,6 +190,8 @@ def reconcile(limit=100):
                     break
                 if item.name not in known:
                     report.append((item.name, 'unattributed: preserved'))
+        if db.execute('SELECT 1 FROM delete_intents LIMIT 1').fetchone():
+            report.append(('', 'unresolved: delete intents require manual investigation'))
         if db.execute('SELECT count(*) FROM upload_intents').fetchone()[0] > 0:
             report.append(('', 'unresolved intents remain; review and repeat'))
     return report
@@ -236,6 +238,8 @@ def store(db, owner, name, data, pages, digest, document_id, storage_name, now, 
         try:
             db.execute('BEGIN IMMEDIATE')
             if db.execute('SELECT 1 FROM documents WHERE owner_id=? AND source_sha256=?', (owner, digest)).fetchone():
+                raise DuplicateDocument
+            if db.execute('SELECT 1 FROM delete_intents WHERE owner_id=? AND digest=?', (owner, digest)).fetchone():
                 raise DuplicateDocument
             if db.execute('SELECT 1 FROM upload_intents WHERE owner_id=? AND digest=?', (owner, digest)).fetchone():
                 raise DuplicateDocument

@@ -14,7 +14,7 @@ from urllib.parse import unquote_to_bytes
 from fastapi import APIRouter, Request
 from fastapi.responses import JSONResponse, Response
 
-from api import accounts
+from api import accounts, upload_recovery
 from api.pdf_backend import run_pdf
 from api.pdf_process import PDFError
 
@@ -115,7 +115,7 @@ def check(request, db):
 def row(db, user, document_id):
     if not re.fullmatch(r'[0-9a-f]{32}', document_id):
         return None
-    return db.execute('SELECT id, filename, storage_name, source_sha256, page_count, created_at, updated_at, session_json FROM documents WHERE id=? AND owner_id=?', (document_id, user)).fetchone()
+    return db.execute('SELECT id, filename, storage_name, source_sha256, page_count, created_at, updated_at, session_json FROM documents WHERE id=? AND owner_id=? AND NOT EXISTS (SELECT 1 FROM delete_intents WHERE document_id=documents.id)', (document_id, user)).fetchone()
 
 
 def read_verified(directory, record):
@@ -223,10 +223,10 @@ def session_data(raw, source, pages):
 
 @router.get('')
 def list_documents(request: Request):
-    with accounts.connect() as db:
+    with upload_recovery.upload_lock(), accounts.connect() as db:
         user = check(request, db)
         if not isinstance(user, int): return user
-        records = db.execute('SELECT id, filename, storage_name, source_sha256, page_count, created_at, updated_at, session_json FROM documents WHERE owner_id=? ORDER BY updated_at DESC', (user,)).fetchall()
+        records = db.execute('SELECT id, filename, storage_name, source_sha256, page_count, created_at, updated_at, session_json FROM documents WHERE owner_id=? AND NOT EXISTS (SELECT 1 FROM delete_intents WHERE document_id=documents.id) ORDER BY updated_at DESC', (user,)).fetchall()
         for record in records:
             failure = integrity_error(record)
             if failure: return failure
@@ -271,12 +271,12 @@ async def upload(request: Request):
             return error('Document already saved', 409)
         except (OSError, ValueError, sqlite3.Error):
             return error('Unable to save document', 500)
-        return JSONResponse(public(row(db, user, document_id)), status_code=201)
+        return JSONResponse(public((document_id, name, storage_name, source, pages, now, now, session)), status_code=201)
 
 
 @router.get('/{document_id}')
 def get_document(document_id: str, request: Request):
-    with accounts.connect() as db:
+    with upload_recovery.upload_lock(), accounts.connect() as db:
         user = check(request, db)
         if not isinstance(user, int): return user
         record = row(db, user, document_id)
@@ -298,7 +298,7 @@ def get_document(document_id: str, request: Request):
 
 @router.get('/{document_id}/download')
 def download(document_id: str, request: Request):
-    with accounts.connect() as db:
+    with upload_recovery.upload_lock(), accounts.connect() as db:
         user = check(request, db)
         if not isinstance(user, int): return user
         record = row(db, user, document_id)
@@ -315,15 +315,20 @@ async def save_session(document_id: str, request: Request):
     with accounts.connect() as db:
         user = check(request, db)
         if not isinstance(user, int): return user
+    try:
+        raw_body = await body(request, MAX_SESSION)
+    except OverflowError:
+        return error('Session exceeds 2 MiB', 413)
+    with upload_recovery.upload_lock(), accounts.connect() as db:
+        user = check(request, db)
+        if not isinstance(user, int): return user
         record = row(db, user, document_id)
         if not record: return error('Not found', 404)
         failure = integrity_error(record)
         if failure: return failure
         if request.headers.get('content-type', '').split(';')[0] != 'application/json': return error('Invalid content type', 400)
         try:
-            raw = await body(request, MAX_SESSION)
-            data = session_data(raw, record[3], record[4])
-        except OverflowError: return error('Session exceeds 2 MiB', 413)
+            data = session_data(raw_body, record[3], record[4])
         except (ValueError, TypeError, UnicodeError, RecursionError): return error('Invalid session', 400)
         db.execute('UPDATE documents SET session_json=?, updated_at=? WHERE id=? AND owner_id=?', (json.dumps(data, ensure_ascii=True, allow_nan=False), datetime.now(timezone.utc).isoformat(), document_id, user))
         return {'ok': True}
@@ -334,56 +339,77 @@ async def rename(document_id: str, request: Request):
     with accounts.connect() as db:
         user = check(request, db)
         if not isinstance(user, int): return user
+    try:
+        raw_body = await body(request, 4096)
+    except OverflowError:
+        return error('Invalid filename', 400)
+    with upload_recovery.upload_lock(), accounts.connect() as db:
+        user = check(request, db)
+        if not isinstance(user, int): return user
         record = row(db, user, document_id)
         if not record: return error('Not found', 404)
         failure = integrity_error(record)
         if failure: return failure
         if request.headers.get('content-type', '').split(';')[0] != 'application/json': return error('Invalid content type', 400)
         try:
-            data = json.loads(await body(request, 4096))
+            data = json.loads(raw_body)
             if not isinstance(data, dict) or set(data) != {'filename'} or not filename(data['filename']): raise ValueError()
         except (ValueError, UnicodeError, OverflowError, RecursionError): return error('Invalid filename', 400)
         db.execute('UPDATE documents SET filename=?, updated_at=? WHERE id=? AND owner_id=?', (data['filename'], datetime.now(timezone.utc).isoformat(), document_id, user))
         return public(row(db, user, document_id))
 
 
+def delete_checkpoint(_name):
+    """Named boundaries for interruption tests."""
+
+
 @router.delete('/{document_id}')
 def delete(document_id: str, request: Request):
-    with accounts.connect() as db:
-        user = check(request, db)
-        if not isinstance(user, int): return user
-        db.execute('BEGIN IMMEDIATE')
-        record = row(db, user, document_id)
-        if not record: return error('Not found', 404)
-        try:
+    try:
+        with upload_recovery.upload_lock(), accounts.connect() as db:
+            user = check(request, db)
+            if not isinstance(user, int): return user
+            record = row(db, user, document_id)
+            if not record: return error('Not found', 404)
+            if db.execute('SELECT 1 FROM upload_intents WHERE document_id=?', (document_id,)).fetchone():
+                return error('Document unavailable', 409)
             with storage_directory() as directory:
-                _, info = read_verified(directory, record)
+                data, info = read_verified(directory, record)
                 name = record[2]
+                op = secrets.token_hex(16)
                 tombstone = secrets.token_hex(32) + '.deleting'
-                # The directory must be private to the service identity. Identity checks
-                # also detect replacement by cooperating callers and accidental changes.
+                db.execute('BEGIN IMMEDIATE')
+                db.execute('INSERT INTO delete_intents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+                           (op, 1, user, document_id, name, tombstone, record[3], len(data), info.st_dev, info.st_ino, 'pending'))
+                db.commit()
+                delete_checkpoint('intent')
                 if not current_file(directory, name, info):
                     raise ValueError('Document file replaced')
-                # link() fails if the destination exists, unlike portable rename().
                 os.link(name, tombstone, src_dir_fd=directory, dst_dir_fd=directory, follow_symlinks=False)
                 if not current_file(directory, tombstone, info) or not current_file(directory, name, info):
                     raise ValueError('Document file replaced during deletion')
+                os.fsync(directory)
+                delete_checkpoint('linked')
+                if not current_file(directory, name, info) or not current_file(directory, tombstone, info):
+                    raise ValueError('Document file replaced during deletion')
                 os.unlink(name, dir_fd=directory)
-                try:
-                    db.execute('DELETE FROM documents WHERE id=? AND owner_id=?', (document_id, user))
-                    db.commit()
-                except sqlite3.Error:
-                    db.rollback()
-                    # Do not overwrite another entry during rollback.
-                    try:
-                        os.link(tombstone, name, src_dir_fd=directory, dst_dir_fd=directory, follow_symlinks=False)
-                        os.unlink(tombstone, dir_fd=directory)
-                    except OSError:
-                        pass
-                    raise
-                if not current_file(directory, tombstone, info):
-                    raise ValueError('Document file replaced during cleanup')
+                os.fsync(directory)
+                delete_checkpoint('unlinked')
+                db.execute('BEGIN IMMEDIATE')
+                if db.execute('DELETE FROM documents WHERE id=? AND owner_id=?', (document_id, user)).rowcount != 1:
+                    raise ValueError('Document record changed')
+                db.execute("UPDATE delete_intents SET state='committed' WHERE op_id=?", (op,))
+                db.commit()
+                delete_checkpoint('committed')
+                saved, opened = upload_recovery.read_stage(directory, tombstone, record[3])
+                if len(saved) != len(data) or not same_file(opened, info) or not current_file(directory, tombstone, info):
+                    raise ValueError('Tombstone verification failed')
                 os.unlink(tombstone, dir_fd=directory)
-        except (OSError, ValueError, sqlite3.Error):
-            return error('Unable to delete document', 500)
+                os.fsync(directory)
+                delete_checkpoint('cleaned')
+                db.execute('BEGIN IMMEDIATE')
+                db.execute('DELETE FROM delete_intents WHERE op_id=?', (op,))
+                db.commit()
         return {'ok': True}
+    except (OSError, ValueError, sqlite3.Error):
+        return error('Unable to delete document', 500)

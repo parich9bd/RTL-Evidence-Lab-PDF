@@ -71,7 +71,7 @@ def test_v1_database_migrates_without_losing_accounts(tmp_path, monkeypatch):
     accounts.migrate()
     accounts.migrate()  # Running the migration again must be harmless.
     with accounts.connect() as db:
-        assert db.execute('PRAGMA user_version').fetchone()[0] == 3
+        assert db.execute('PRAGMA user_version').fetchone()[0] == 4
         assert db.execute('SELECT id, email, password FROM users').fetchone() == (42, 'existing@example.com', 'existing-hash')
         assert db.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='documents'").fetchone()
         with pytest.raises(sqlite3.IntegrityError):

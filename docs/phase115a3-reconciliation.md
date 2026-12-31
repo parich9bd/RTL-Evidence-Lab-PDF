@@ -27,9 +27,30 @@ The command takes the shared lock and handles at most `--limit` intents (1–100
 
 Focused document, upload recovery and account tests: **49 passed**. The full backend suite, run afterwards with local socket and Docker access, completed with **274 passed and 30 skipped**. Synthetic subprocess tests used `SIGKILL` after reservation, file creation before identity recording, identity recording, publication before metadata commit, metadata commit, and staging cleanup. Recovery was repeated for each state; unrecorded-identity and incomplete-content cases remained blocked. Other tests cover cross-process lock exclusion, concurrent quota enforcement, collisions, corrupt intents, unknown files, symlinks, SQLite mode validation, concurrent schema migration and missing databases. These are process-interruption tests, not power-loss or target-host security tests.
 
-## Delete remains a release blocker
+## Phase 11.5a-3b1: coordinated normal deletion
 
-Delete still uses the Phase 11.5a-1/2 tombstone path and has no durable intent or recovery. A crash can leave a missing file or orphan/tombstone; the upload reconciler reports unknown files but cannot repair delete operations. Durable delete, backups and restore, PDF isolation, target-host security and independent review remain outstanding. No hosted mode or deployment change is included.
+Schema version 4 adds version 1 delete intents containing the operation, owner and document IDs, original and tombstone names, verified digest and byte count, device, inode and state. Under the existing upload coordination lock, deletion verifies ownership and content, commits a `pending` intent before filesystem mutation, creates an exclusive hard-link tombstone and syncs the directory, then removes the verified original and syncs again. A single SQLite transaction deletes the document metadata and changes the intent to `committed`, releasing its quota at that commit. The verified tombstone is removed and the directory synced before clearing the intent. Delete does not attempt to restore the original on failure.
+
+Document listing, reads, downloads and metadata edits share the lock; request bodies for edits are read before locking and ownership is rechecked inside the lock. A document with an outstanding intent is inaccessible and cannot be changed or deleted again; uploading the same content for its owner is blocked. Before metadata commits, its record remains charged to quota. If the original is missing, quota verification fails closed until investigation. Once the metadata commit succeeds, capacity is released, even if tombstone cleanup remains pending. A generic error may occur after the deletion committed.
+
+The named test checkpoints are `intent`, `linked`, `unlinked`, `committed`, and `cleaned`. They represent the durable boundaries above, not proof of power-loss behaviour. On any error or interruption, the intent and remaining artifacts are retained; no unknown or unverifiable entry is deliberately removed. A collision or an identity or content mismatch requires investigation. **Pending deletion requires manual investigation until the next phase.** The upload-only reconciler reports outstanding delete intents and never reconciles them; preserve the database, lock and storage directory for a qualified operator. There is no automated delete reconciliation or manual cleanup procedure in this phase. Hosted mode remains disabled.
+
+Focused document, upload recovery and account tests: **57 passed**. The full backend suite subsequently completed with **282 passed and 30 skipped** with local socket and Docker access. Injected failures cover each named boundary, a metadata transaction failure and replacement of a tombstone; these tests do not establish power-loss durability.
+
+### Proposed delete recovery protocol (not implemented)
+
+The following is a design outline, not a recovery procedure. Do not apply it manually to existing files. A versioned intent must durably record the operation and account IDs, document ID, storage name, expected digest and byte count, and the verified original device and inode before any filesystem mutation. Its generated tombstone name must be linked exclusively relative to the pinned storage directory. All participants must hold the existing cross-process lock across each document operation, including access, metadata mutation, quota accounting, deletion, upload and reconciliation. Async request bodies should be read before taking the lock, followed by a fresh ownership and state check under the lock.
+
+| Durable intent state | Filesystem state after interruption | Proposed recovery action |
+| --- | --- | --- |
+| pending | Original verified; tombstone absent | Create and sync the attributed tombstone, then continue deletion. |
+| pending | Original and tombstone both match the recorded identity and content | Sync the directory, unlink the verified original and sync again, then commit metadata deletion. |
+| pending | Original absent; tombstone matches the recorded identity and content | Sync the directory and commit metadata deletion. |
+| committed | Document record absent; original absent; tombstone matches the recorded identity and content | Unlink the verified tombstone, sync the directory and clear the intent. |
+| committed | Document record absent; both names absent | Sync the directory and clear the intent. |
+| any | Invalid intent, conflicting record, unexpected identity or content, missing required artifact, or unexpected original after commit | Preserve all artifacts and report unresolved. |
+
+Before metadata deletion commits, the document remains charged to account and global quotas, even when only its verified tombstone remains; access and conflicting mutations are denied. The metadata deletion and committed intent state must be one SQLite transaction. Once committed, recovery must never restore the record or original name. It must validate the account, intent version, record relationships, names, inode identity and content before mutation; unknown entries and symlinks are preserved. The full implementation must explicitly handle collisions, absent or corrupt records, normal errors and cancellation, and bound its scans. File and directory sync ordering remains subject to the operating assumptions above; process-kill tests cannot prove power-loss durability.
 
 ## Original design draft (historical)
 
