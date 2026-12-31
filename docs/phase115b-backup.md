@@ -1,6 +1,6 @@
-# Phase 11.5b-1a: local snapshot and verification
+# Phase 11.5b: local snapshot, verification and isolated restore
 
-This operator-only feature is for the trusted local synthetic environment. Hosted mode remains disabled. **Restore is not implemented or tested**; a verified snapshot is not evidence of recoverability. Do not use it for private documents or production readiness.
+This operator-only feature is for the trusted local synthetic environment. Hosted mode remains disabled. An isolated synthetic restore drill is implemented; it does not establish production recoverability. Do not use it for private documents or production readiness.
 
 ## Commands
 
@@ -20,7 +20,7 @@ The command holds the same cross-process upload lock used by document operations
 
 The SQLite snapshot contains **all database state**, including account identifiers, password hashes, session token hashes, review history and possibly remnants in database pages. Treat the entire backup as sensitive. The snapshot does not copy application environment files, unrelated files or logs. It is not encrypted, and the manifest is not authenticated: someone able to alter both data and manifest can recalculate hashes. Verification detects accidental damage and inconsistent state, not a malicious operator or a forged backup. It does not validate PDF rendering or independently establish reviewer identity. Do not commit, upload, email or transfer backups to third parties.
 
-The parent, database, lock and storage directories and their ancestors must remain stable and operator-controlled. All writers must cooperate with the same physical database, lock and storage configuration; filesystem aliasing, uncooperative writes and network filesystems are unsupported. File and directory syncs are subject to OS, filesystem and hardware guarantees; power-loss durability and the target host have not been validated. A crash can leave partial output. Encryption at rest and key management, retention and secure deletion, scheduled backups, target-host durability, independent security review, and an isolated restore implementation and drill remain release gates. No backup is automatically uploaded or scheduled.
+The parent, database, lock and storage directories and their ancestors must remain stable and operator-controlled. All writers must cooperate with the same physical database, lock and storage configuration; filesystem aliasing, uncooperative writes and network filesystems are unsupported. File and directory syncs are subject to OS, filesystem and hardware guarantees; power-loss durability and the target host have not been validated. A crash can leave partial output. Encryption at rest and key management, retention and secure deletion, scheduled backups, target-host durability, independent security review, supported account recovery, and a production restore drill remain release gates. No backup is automatically uploaded or scheduled.
 
 ## Verification evidence
 
@@ -32,3 +32,28 @@ Run sequentially with local sockets and Docker available:
 ```
 
 The focused suite passed **85**, with **0 skipped and 0 failed**. The full backend suite passed **317**, with **30 skipped and 0 failed**. The skips comprise six disposable Linux boundary tests, six pinned Docker worker tests, one disposable Linux root integration test, ten opt-in synthetic Docker probe tests, six opt-in image tests, and one test requiring Tesseract Persian and English data. Tests use synthetic accounts and PDFs and cover separate-process lock contention and mutation, integrity failures, unresolved intents, manifest tampering and cleanup. They do not constitute a restore or power-loss test.
+
+
+## Phase 11.5b-1b: isolated restore
+
+Set the same document quota settings used for verification. The source must be a complete version 1 backup; the destination parent must already exist, be operator-owned and private (no group or other permissions). Both paths must be absolute, contain no `..` or symlink components, and the destination must be new and outside the source backup and configured live database and document directory. For example:
+
+```sh
+RTL_ACCOUNT_DB=/absolute/private/accounts.sqlite3 RTL_DOCUMENT_DIR=/absolute/private/documents \
+  .venv313/bin/python -m api.restore /absolute/private-backups/snapshot-001 /absolute/private-restores/drill-001
+```
+
+The command verifies the source first, reserves a new private destination exclusively, copies bounded files into private staging, then verifies the copied manifest, hashes, sizes, schema, SQLite integrity, ownership, intents, quotas and PDFs again. It publishes only into the reserved directory using exclusive directory creation and hard links; it does not overwrite existing entries. On success the destination contains `accounts.sqlite3` and `documents`. No source or live data is modified. If an error or interruption occurs after reservation, the destination and any staging or partially published files are **preserved** for operator inspection. Do not treat them as a completed restore. Retry using a different new destination; investigate before removing any artifacts. A successful command is not evidence that power-loss ordering is durable.
+
+**Credentials and sessions:** the snapshot can contain sessions and old password hashes that were subsequently revoked or changed. Restore deletes all active login session rows and replaces every password hash with an independently generated random value, so neither backed-up session tokens nor previous passwords can be used to sign in. The application currently has no supported account recovery or password reset flow: restored accounts cannot sign in until a future supported recovery mechanism is implemented. Do not improvise one for real data. Deleted SQLite content or original hashes may remain in database free pages, and the source backup remains sensitive; this is not secure erasure. Restored review data is preserved, but the existing document API returns prior approvals as historical and requires explicit reconfirmation against freshly extracted evidence. No stored approval establishes reviewer identity.
+
+The drill uses two synthetic accounts and synthetic PDFs. It checks account/document ownership, counts and bytes against quota accounting, PDF hashes, saved review history, session revocation and password invalidation. The test rekeys one synthetic account directly solely to exercise the API and demonstrate ownership and review reconfirmation; it is not an operator recovery procedure. Other tests cover corrupt manifest, altered database and PDF, missing file, symlinks, path traversal, unexpected entries, unresolved intents, existing targets and injected interruptions with retry to a new destination. These are exception-injection tests, not process-kill or power-loss tests. Uncooperative writers, path aliases, malicious modification and network filesystems remain outside the trusted operator assumptions above; the manifest is not authenticated.
+
+Focused and full backend suites were run sequentially with local socket and Docker access:
+
+```sh
+.venv313/bin/python -m pytest -q tests/test_restore.py tests/test_backup.py tests/test_documents.py tests/test_accounts.py tests/test_upload_recovery.py tests/test_delete_recovery.py
+.venv313/bin/python -m pytest -q -rs
+```
+
+The focused suite passed **98**, with **0 failed and 0 skipped**. The full suite passed **330**, with **0 failed and 30 skipped**. The skips have the same categories listed in the earlier evidence above. Encryption at rest, key management, retention, scheduled backups, supported account recovery, target-host durability, independent review and a production restore drill remain release gates. Hosted mode stays disabled.
