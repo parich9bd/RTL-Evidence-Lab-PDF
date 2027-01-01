@@ -1,7 +1,5 @@
 """Loopback-only API for the local document workspace."""
-import os
-
-from api import accounts, documents, pdf_backend
+from api import accounts, documents, pdf_backend, release_preflight
 
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
@@ -22,7 +20,7 @@ async def local_only(request: Request, call_next):
     if host not in ('127.0.0.1', 'localhost', 'testserver') or (request.client and request.client.host not in ('127.0.0.1', '::1', 'testclient')):
         return JSONResponse({'error': 'Local access only'}, status_code=403)
     response = await call_next(request)
-    if request.url.path.startswith('/api/documents'):
+    if request.url.path.startswith(('/api/documents', '/api/account')):
         response.headers['Cache-Control'] = 'no-store'
     return response
 
@@ -31,8 +29,10 @@ app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET", 
 
 @app.on_event('startup')
 def startup():
-    if os.environ.get('RTL_HOSTED_MODE', '').lower() not in ('', '0', 'false'):
-        raise RuntimeError('Hosted mode is disabled pending security hardening')
+    if release_preflight.hosted_requested():
+        gates = release_preflight.report()
+        raise RuntimeError('Hosted mode is disabled; release preflight blocked: ' + ', '.join(
+            name for name, result in gates.items() if result != 'valid'))
     try:
         pdf_backend.configuration()
     except PDFError as exc:

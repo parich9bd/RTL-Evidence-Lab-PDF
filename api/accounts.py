@@ -84,7 +84,13 @@ def migrate():
 
 
 def valid_password(password):
-    return isinstance(password, str) and 12 <= len(password) <= 128
+    if not isinstance(password, str) or not 12 <= len(password) <= 128:
+        return False
+    try:
+        password.encode('utf-8')
+    except UnicodeEncodeError:
+        return False
+    return True
 
 
 def password_hash(password, salt=None):
@@ -154,7 +160,8 @@ async def account(action: str, request: Request):
         password = data['password']
         if not isinstance(email, str) or not isinstance(password, str) or not 3 <= len(email) <= 254 or email.count('@') != 1 or any(c.isspace() for c in email) or not valid_password(password):
             return reject()
-    except (ValueError, KeyError, TypeError, AttributeError):
+        email.encode('utf-8')
+    except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
         return reject()
     now = int(time.time())
     ip = request.client.host if request.client else 'unknown'

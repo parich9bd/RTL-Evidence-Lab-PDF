@@ -77,3 +77,24 @@ def test_v1_database_migrates_without_losing_accounts(tmp_path, monkeypatch):
         with pytest.raises(sqlite3.IntegrityError):
             db.execute('INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
                        ('id', 999, 'a.pdf', 'storage', 'hash', 1, 'now', 'now', '{}'))
+
+
+@pytest.mark.parametrize('payload', [
+    b'{"email":"\\ud800@example.com","password":"valid password"}',
+    b'{"email":"valid@example.com","password":"valid password\\ud800"}',
+    b'[' * 1100 + b'0' + b']' * 1100,
+])
+def test_malformed_unicode_and_nested_json_are_rejected(client, payload):
+    response = client.post('/api/account/signup', content=payload,
+                           headers={**ORIGIN, 'Content-Type': 'application/json'})
+    assert response.status_code == 400
+    assert response.json() == {'error': 'Unable to authenticate'}
+
+
+def test_account_responses_are_not_cacheable(client):
+    response = post(client, 'signup')
+    assert response.headers['cache-control'] == 'no-store'
+    assert 'httponly' in response.headers['set-cookie'].lower()
+    assert 'samesite=strict' in response.headers['set-cookie'].lower()
+    assert client.get('/api/account/status').headers['cache-control'] == 'no-store'
+    assert post(client, 'logout').headers['cache-control'] == 'no-store'

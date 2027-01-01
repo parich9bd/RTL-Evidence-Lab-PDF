@@ -9,11 +9,11 @@ import sys
 import warnings
 from pathlib import Path
 
-from api import accounts, backup
+from api import accounts, backup, release_preflight
 
 
 def recover(root, user_id, email, password):
-    if os.environ.get('RTL_HOSTED_MODE') == '1':
+    if release_preflight.hosted_requested():
         raise ValueError('Hosted mode is not supported')
     if type(user_id) is not int or user_id <= 0 or not isinstance(email, str) or not accounts.valid_password(password):
         raise ValueError('Invalid recovery input')
