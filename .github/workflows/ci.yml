@@ -1,0 +1,106 @@
+name: CI verification
+
+on:
+  pull_request:
+    branches: [feature/production-workspace]
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      CI: 'true'
+      TMPDIR: ${{ runner.temp }}/rtl-ci-tmp
+      RTL_HOSTED_MODE: '0'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.13'
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - name: Prepare temporary directory
+        run: mkdir -m 700 "$TMPDIR"
+      - name: Install Python dependencies
+        timeout-minutes: 10
+        run: |
+          python -m venv .venv313
+          .venv313/bin/python -m pip install -r requirements-phase07-lock.txt
+          .venv313/bin/python -m pip check
+      - name: Backend regression tests
+        timeout-minutes: 15
+        run: .venv313/bin/python -m pytest -q -rs tests
+      - name: Clean frontend install
+        working-directory: frontend
+        timeout-minutes: 10
+        run: npm ci
+      - name: Frontend lint
+        working-directory: frontend
+        timeout-minutes: 5
+        run: npm run lint
+      - name: Frontend typecheck
+        working-directory: frontend
+        timeout-minutes: 5
+        run: npm run typecheck
+      - name: Webpack production build
+        working-directory: frontend
+        timeout-minutes: 10
+        run: NEXT_DIST_DIR=.next-build npm run build
+      - name: Install matched Chromium
+        working-directory: frontend
+        timeout-minutes: 10
+        run: npx playwright install --with-deps chromium --only-shell
+      - name: Full browser tests
+        id: e2e
+        working-directory: frontend
+        timeout-minutes: 15
+        run: |
+          unset PLAYWRIGHT_CHROME
+          npm run test:e2e
+      - name: Inspect E2E cleanup
+        if: ${{ always() && (steps.e2e.outcome == 'success' || steps.e2e.outcome == 'failure') }}
+        timeout-minutes: 2
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import socket
+
+          failed = False
+          remaining = list(Path(os.environ['TMPDIR']).glob('rtl-e2e-*'))
+          print(f'E2E run directories remaining: {len(remaining)}')
+          failed |= bool(remaining)
+          for port in (13000, 18000):
+              with socket.socket() as sock:
+                  try:
+                      sock.bind(('127.0.0.1', port))
+                  except OSError as error:
+                      print(f'Port {port}: unavailable ({error})')
+                      failed = True
+                  else:
+                      print(f'Port {port}: free')
+          processes = []
+          for proc in Path('/proc').iterdir():
+              if not proc.name.isdigit():
+                  continue
+              try:
+                  args = (proc / 'cmdline').read_bytes().split(b'\0')
+              except (OSError, PermissionError):
+                  continue
+              if any(b'uvicorn' in arg and b'api.main:app' in b' '.join(args) for arg in args) or any(b'next-server' in arg for arg in args):
+                  processes.append(proc.name)
+          print(f'Remaining matching server processes: {len(processes)}')
+          failed |= bool(processes)
+          if failed:
+              raise SystemExit(1)
+          PY
