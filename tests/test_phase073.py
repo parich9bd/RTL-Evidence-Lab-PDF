@@ -15,6 +15,39 @@ exp = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(exp)
 
 
+def assert_reproduced(actual, expected, path=()):
+    """Allow numerical solver round-off only in the fitted logistic parameters."""
+    assert type(actual) is type(expected)
+    if isinstance(expected, dict):
+        assert actual.keys() == expected.keys()
+        for key in expected:
+            assert_reproduced(actual[key], expected[key], path + (key,))
+    elif isinstance(expected, list):
+        assert len(actual) == len(expected)
+        for item, reference in zip(actual, expected):
+            assert_reproduced(item, reference, path)
+    elif isinstance(expected, float) and path in {
+        ('models', 'logistic', 'fitted', 'coefficients'),
+        ('models', 'logistic', 'fitted', 'intercept'),
+    }:
+        assert actual == pytest.approx(expected, rel=1e-10, abs=1e-12)
+    else:
+        assert actual == expected
+
+
+def test_reproduction_comparison_is_strict():
+    path = ('models', 'logistic', 'fitted', 'coefficients')
+    assert_reproduced([1.0], [1.0 + 1e-12], path)
+    with pytest.raises(AssertionError):
+        assert_reproduced([1.0], [1.0 + 1e-12])
+    for actual, expected in [({'value': 1.001}, {'value': 1.0}),
+                             ({'value': 1}, {'value': 1.0}),
+                             ({'other': 1}, {'value': 1}),
+                             ([1, 2], [1])]:
+        with pytest.raises(AssertionError):
+            assert_reproduced(actual, expected)
+
+
 def test_heldout_guard_runs_before_any_io(monkeypatch):
     monkeypatch.setattr(exp, 'read_json', lambda _: pytest.fail('guard must precede all manifest access'))
     for name in ('heldout', 'test', '../heldout', ''):
@@ -61,7 +94,8 @@ def test_reproduce_without_opening_heldout(tmp_path, monkeypatch):
     monkeypatch.setattr(sys, 'argv', [str(PATH), '--output-dir', str(tmp_path)])
     exp.main()
     for name in ('config.json', 'feature-schema.json', 'report.json'):
-        assert (tmp_path / name).read_bytes() == (PATH.parent / name).read_bytes()
+        assert_reproduced(json.loads((tmp_path / name).read_text()),
+                          json.loads((PATH.parent / name).read_text()))
     report = json.loads((tmp_path / 'report.json').read_text())
     config = json.loads((tmp_path / 'config.json').read_text())
     assert config['selected'] == report['selected']

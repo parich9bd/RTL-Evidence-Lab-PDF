@@ -41,6 +41,21 @@ jobs:
           python -m venv .venv313
           .venv313/bin/python -m pip install -r requirements-phase07-lock.txt
           .venv313/bin/python -m pip check
+      - name: Install backend system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng tesseract-ocr-fas
+          tesseract --list-langs | grep -Fx eng
+          tesseract --list-langs | grep -Fx fas
+          docker info > /dev/null
+      - name: Build and identify CI PDF worker
+        timeout-minutes: 10
+        run: |
+          docker build --pull -f sandbox/pdf/Dockerfile -t rtl-pdf-worker:ci .
+          image_id="$(docker image inspect --format '{{.Id}}' rtl-pdf-worker:ci)"
+          [[ "$image_id" =~ ^sha256:[0-9a-f]{64}$ ]]
+          test "$(docker image inspect --format '{{.Os}}/{{.Architecture}}' "$image_id")" = linux/amd64
+          echo "RTL_TEST_PDF_IMAGE_ID=$image_id" >> "$GITHUB_ENV"
       - name: Backend regression tests
         timeout-minutes: 15
         run: .venv313/bin/python -m pytest -q -rs tests
