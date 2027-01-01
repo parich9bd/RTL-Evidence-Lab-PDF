@@ -70,7 +70,7 @@ Supported digital pages and table layouts are limited; PDF text mappings, page g
 
 ## Roadmap
 
-Private accounts and document management, isolated untrusted PDF processing, retention and deletion, security audits and reproducible deployment remain future work. The [hardening backlog](docs/phase104-deployment-hardening.md) lists release prerequisites. No hosted deployment is claimed.
+Local accounts and document management are implemented, but they are not production account controls. Isolation for untrusted PDFs, independently verified security and reproducible deployment remain release prerequisites. See the [current release audit](docs/phase117d-release-gates.md) and [hardening backlog](docs/phase104-deployment-hardening.md). No hosted deployment is claimed.
 
 ## Research history
 
@@ -255,7 +255,7 @@ The supported production build is `npm run build`, which uses Next.js’s bundle
 
 The full Python run requires Tesseract and the `fas` and `eng` language data described in Phase 03 above; without them the OCR integration case is skipped. The browser test starts both services and requires ports 13000 and 18000 to be free. The command above installs and uses the Chromium headless shell matched to the locked Playwright version. To check installed system Chrome instead, use `PLAYWRIGHT_CHROME=1 npm run test:e2e`. Run tests through this npm script so the launcher can create a private canonical temporary directory for both the test database and document storage. After a successful run it removes that directory only after Playwright exits and the test ports are free. On failure or interruption the directory is retained for inspection; check for remaining test processes before removing it. The Python lock captures the tested environment; `requirements-web.txt` remains the top-level dependency specification.
 
-CI also requires a working local Docker daemon. It builds the PDF worker for the runner, checks its architecture and image ID, and supplies that ID only to the container tests. This test candidate does not replace the launcher's pinned image or certify it for deployment; the Dockerfile pins dependency versions but does not verify wheel hashes.
+CI also requires a working Docker daemon on its runner. It builds the PDF worker for the runner, checks its architecture and image ID, and supplies that ID only to the container tests. This test candidate does not replace the launcher's pinned image or certify it for deployment; the Dockerfile pins dependency versions but does not verify wheel hashes.
 Only run these development services on loopback. The API accepts PDFs up to 10 MiB and 30 pages, rejects rotated or cropped pages, and processes bytes in memory. The API classifies pages with both text and detected PDF images as mixed, and image-only pages as scanned. Neither is extracted or eligible for reviewed export. This conservative heuristic can flag ordinary logos and can miss raster content not represented as a detected PDF image. OCR is experimental and is not run here; mixed and scanned pages require human review. Extraction is limited to the supported layouts and can omit or misassociate values; verify every result against the source. This is a local foundation, not a hardened public multi-user service.
 
 ## Phase 05 · Human review and local exports
@@ -307,4 +307,4 @@ Synthetic My Documents and resumed-review screenshots (automated review decision
 | My Documents, desktop | ![My Documents in English](docs/screenshots/phase112-documents-en-desktop.png) | ![My Documents in Persian](docs/screenshots/phase112-documents-fa-desktop.png) |
 | Resumed review, mobile | ![Resumed review in English](docs/screenshots/phase112-resumed-en-mobile.png) | ![Resumed review in Persian](docs/screenshots/phase112-resumed-fa-mobile.png) |
 
-Hosted mode is deliberately disabled (`RTL_HOSTED_MODE=1` fails startup). Public registration needs verified email or secure invites, HTTPS-only cookies, deployment-specific origin and proxy controls, distributed abuse protection and an independent security review before it can be enabled. There is no production bypass or billing. Dependency audit remains blocked by unavailable registry access as recorded in the readiness checklist.
+Hosted mode is deliberately disabled (`RTL_HOSTED_MODE=1` fails startup). Public registration needs verified email or secure invites, HTTPS-only cookies, deployment-specific origin and proxy controls, distributed abuse protection and an independent security review before it can be enabled. There is no production bypass or billing. The latest dependency audit could not be refreshed because registry access was unavailable; known findings and provenance gaps remain open. See the [release audit](docs/phase117d-release-gates.md).
