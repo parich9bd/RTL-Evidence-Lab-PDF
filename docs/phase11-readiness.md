@@ -61,3 +61,7 @@ Opt-in encrypted packages for verified synthetic snapshots are available; see [k
 ### Phase 11.5b-2b backup capacity
 
 The operator command `python -m api.backup_capacity` fails closed and blocks production readiness: the existing 64 MiB encrypted package cannot cover the configured PDF budget and snapshot database/manifest limits. The live database is not bounded by the PDF quota. See [capacity readiness and staging risks](phase115b-backup.md#phase-115b-2b-capacity-readiness-gate). Hosted mode remains disabled.
+
+## Phase 11.7b isolated Linux staging proposal
+
+Opt-in systemd units, a basic host acceptance script and operational prerequisites are described in [the staging guide](phase117b-linux-staging.md). They have not been deployed or verified on an actual target host. The units preserve loopback-only operation and hosted mode remains disabled. The existing Linux container harness uses a mock Docker endpoint and is not target-host or real-daemon evidence. Target systemd identities, real Docker denial and worker end-to-end, cancellation and crash recovery, encrypted storage, capacity and restore drills remain open. The encrypted backup capacity gate, unresolved CVEs and provenance gates remain blocked.

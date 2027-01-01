@@ -1,0 +1,29 @@
+[Unit]
+Description=RTL synthetic staging loopback API
+After=rtl-broker.service
+Requires=rtl-broker.service
+
+[Service]
+Type=simple
+User=rtl-api
+Group=rtl-api
+SupplementaryGroups=rtl-pdf
+WorkingDirectory=/opt/rtl-evidence-lab
+Environment=RTL_PDF_MODE=broker RTL_PDF_BROKER_SOCKET=/run/rtl-pdf-broker/broker.sock RTL_PDF_BROKER_UID=21001
+Environment=RTL_ACCOUNT_DB=/var/lib/rtl-api/accounts.sqlite3 RTL_DOCUMENT_DIR=/var/lib/rtl-api/documents PYTHONNOUSERSITE=1
+UMask=0077
+ExecStart=/opt/rtl-evidence-lab/.venv/bin/python -m uvicorn api.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers
+Restart=no
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/lib/rtl-api
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=512M
+CPUQuota=100%
+TasksMax=64
+LimitNOFILE=256
+
+[Install]
+WantedBy=multi-user.target

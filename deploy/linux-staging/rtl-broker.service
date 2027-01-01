@@ -1,0 +1,28 @@
+[Unit]
+Description=RTL synthetic staging PDF broker
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=simple
+User=rtl-broker
+Group=rtl-broker
+SupplementaryGroups=rtl-pdf docker
+WorkingDirectory=/opt/rtl-evidence-lab
+Environment=HOME=/var/lib/rtl-broker DOCKER_HOST=unix:///var/run/docker.sock PYTHONNOUSERSITE=1
+UMask=0077
+ExecStart=/opt/rtl-evidence-lab/.venv/bin/python -m api.pdf_broker /run/rtl-pdf-broker --peer-mode linux-allowlist --allow-uid 21002 --journal-directory /var/lib/rtl-broker --socket-gid 21004
+Restart=no
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/run/rtl-pdf-broker /var/lib/rtl-broker
+RestrictAddressFamilies=AF_UNIX
+MemoryMax=512M
+CPUQuota=100%
+TasksMax=64
+LimitNOFILE=256
+
+[Install]
+WantedBy=multi-user.target
