@@ -1,5 +1,7 @@
 import asyncio
 import io
+import os
+import re
 import subprocess
 
 import pytest
@@ -12,6 +14,14 @@ from api.pdf_process import PDFError
 @pytest.fixture(autouse=True)
 def private_journal(monkeypatch, tmp_path):
     monkeypatch.setattr(launcher, 'JOURNAL_DIR', tmp_path / 'journal')
+    # CI builds a fresh architecture-specific candidate; the production pin is unchanged.
+    image = os.environ.get('RTL_TEST_PDF_IMAGE_ID')
+    if image:
+        assert re.fullmatch(r'sha256:[0-9a-f]{64}', image)
+        inspected = subprocess.run(['docker', 'image', 'inspect', '--format', '{{.Id}}', image],
+                                   check=True, capture_output=True, text=True).stdout.strip()
+        assert inspected == image
+        monkeypatch.setattr(launcher, 'IMAGE', image)
 
 
 def pdf():
