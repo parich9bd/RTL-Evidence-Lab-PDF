@@ -1,6 +1,8 @@
 name: CI verification
 
 on:
+  push:
+    branches: [feature/production-workspace]
   pull_request:
     branches: [feature/production-workspace]
     types: [opened, synchronize, reopened]
@@ -14,7 +16,6 @@ jobs:
     timeout-minutes: 60
     env:
       CI: 'true'
-      TMPDIR: ${{ runner.temp }}/rtl-ci-tmp
       RTL_HOSTED_MODE: '0'
     steps:
       - name: Checkout
@@ -30,7 +31,10 @@ jobs:
         with:
           node-version: '24'
       - name: Prepare temporary directory
-        run: mkdir -m 700 "$TMPDIR"
+        run: |
+          tmpdir="$RUNNER_TEMP/rtl-ci-tmp"
+          mkdir -m 700 "$tmpdir"
+          echo "TMPDIR=$tmpdir" >> "$GITHUB_ENV"
       - name: Install Python dependencies
         timeout-minutes: 10
         run: |
