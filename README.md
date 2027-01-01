@@ -6,16 +6,24 @@ A bilingual, review-first workspace for inspecting digital PDF glyphs, linking v
 
 > **Status: local synthetic demonstration, v0.1.** PDF bytes are sent to a local FastAPI service; processing is not browser-only. The application is not hardened for public hosting, untrusted files or private multi-user documents. Do not expose it to the internet. See the [deployment hardening backlog](docs/phase104-deployment-hardening.md).
 
-## See the workspace
+## Explore the workspace
+
+Inspect digital PDF evidence, link a value to its physical header and record a human review before exporting. Work in English or Persian; the interface adapts to both reading directions.
 
 | English | فارسی |
 | --- | --- |
-| ![English homepage with synthetic demo](docs/phase104-home-1440-en.png) | ![Persian homepage with synthetic demo](docs/phase104-home-1440-fa.png) |
 | ![English evidence review workspace](docs/phase104-workspace-1440-en.png) | ![Persian evidence review workspace](docs/phase104-workspace-1440-fa.png) |
 
-[Mobile homepage (English)](docs/phase104-home-390-en.png) · [Mobile homepage (Persian)](docs/phase104-home-390-fa.png) · [Mobile review (English)](docs/phase104-workspace-390-en.png) · [Mobile review (Persian)](docs/phase104-workspace-390-fa.png)
+### Your local account
 
-The navigation opens the synthetic demo and explains the workflow. In review, inspect page-scoped glyphs alongside the source PDF, propose a value group, explicitly link its physical header and record a decision. Evidence remains separate from proposed corrections; unresolved associations stay unresolved. The existing extraction mode and its JSON/CSV exports remain separate.
+A local account lets you save PDFs and review sessions on this device and return to them from **My Documents**. Guest review and portable session downloads remain available without an account. These screenshots use synthetic accounts and documents.
+
+| Log in | Create an account | My Documents |
+| --- | --- | --- |
+| ![English login](docs/screenshots/account-login-en-desktop.png) | ![English sign up](docs/screenshots/account-signup-en-desktop.png) | ![English documents](docs/screenshots/account-documents-en-desktop.png) |
+| ![Persian login](docs/screenshots/account-login-fa-desktop.png) | ![Persian sign up](docs/screenshots/account-signup-fa-desktop.png) | ![Persian documents](docs/screenshots/account-documents-fa-desktop.png) |
+
+Mobile: [login EN](docs/screenshots/account-login-en-mobile.png) · [login FA](docs/screenshots/account-login-fa-mobile.png) · [sign up EN](docs/screenshots/account-signup-en-mobile.png) · [sign up FA](docs/screenshots/account-signup-fa-mobile.png) · [documents EN](docs/screenshots/account-documents-en-mobile.png) · [documents FA](docs/screenshots/account-documents-fa-mobile.png)
 
 ## Try the synthetic review
 

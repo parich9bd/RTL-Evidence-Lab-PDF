@@ -1257,3 +1257,44 @@ html { scroll-behavior:smooth; scroll-padding-top:90px; }
 @media (max-width: 560px) {
   .account-popover { position: fixed; inset-inline: 12px; top: 62px; width: auto; max-height: calc(100dvh - 74px); overflow: auto; }
 }
+
+/* Local account and document workspace */
+.account-trigger { display:flex; align-items:center; gap:7px; padding:8px; border-radius:6px; font-weight:650; text-decoration:none !important; }
+.account-trigger:hover { background:#f7eeee; color:#a92529; }
+.account-icon { width:20px; height:20px; flex:none; }
+.account-popover { top:calc(100% + 12px); width:min(24rem, 90vw); padding:24px; border:1px solid #e5dddd; border-radius:10px; box-shadow:0 12px 35px #25161620; color:#25292c; }
+.account-panel-heading { display:flex; align-items:start; justify-content:space-between; gap:16px; }
+.account-panel-heading h2 { font-size:1.45rem; line-height:1.2; margin:7px 0 0; }
+.account-close { font-size:1.5rem; line-height:1; padding:2px 6px; color:#626769; }
+.account-intro { color:#666e70; line-height:1.55; margin:12px 0 20px; }
+.account-popover form { gap:16px; }
+.account-popover label { font-weight:650; gap:6px; }
+.account-popover input { min-height:44px; border:1px solid #b9c0c0; border-radius:6px; padding:10px 12px; font-weight:400; }
+.account-popover input:focus, .documents-toolbar input:focus { outline:2px solid #a92529; outline-offset:1px; border-color:#a92529; }
+.password-field { display:flex; position:relative; }
+.password-field input { padding-inline-end:68px; }
+.password-toggle { position:absolute; inset-inline-end:8px; top:50%; transform:translateY(-50%); color:#a92529; font-size:.8rem; font-weight:700; padding:7px; }
+.field-hint, .account-caption { color:#687272; font-size:.78rem; font-weight:400; }
+.account-submit { width:100%; justify-content:center; min-height:44px; }
+.account-error { color:#9e2025; background:#fff3f3; border-inline-start:3px solid #a92529; padding:10px 12px; line-height:1.45; }
+.account-switch { border-top:1px solid #eee6e6; margin-top:20px; padding-top:16px; }
+.account-switch button, .account-menu button { color:#a92529; font-weight:700; }
+.account-email { font-weight:700; overflow-wrap:anywhere; text-align:start; margin:4px 0 18px; }
+.account-caption { margin-top:20px; }
+.account-menu { border-top:1px solid #eee6e6; display:grid; }
+.account-menu button { text-align:start; padding:13px 0; border-bottom:1px solid #eee6e6; }
+.account-menu button span { float:inline-end; }
+.account-control button:focus-visible, .documents-page button:focus-visible, .upload-control:focus-within { outline:2px solid #a92529; outline-offset:3px; }
+.documents-page { padding:48px 0; }
+.documents-heading h1 { margin:8px 0; letter-spacing:-.03em; }
+.documents-heading p { line-height:1.5; }
+.documents-toolbar { border-block:1px solid #e5e8e7; padding:20px 0; }
+.documents-toolbar label:not(.upload-control) { font-size:.85rem; font-weight:700; }
+.documents-list { gap:0; border-top:1px solid #e5e8e7; }
+.documents-list li { border:0; border-bottom:1px solid #e5e8e7; border-radius:0; padding:20px 0; background:transparent; }
+.documents-list p { font-size:.85rem; margin-top:5px; }
+.document-actions button { text-decoration:none; font-weight:650; padding:6px 0; }
+.document-actions button:hover, .account-switch button:hover { text-decoration:underline; }
+.documents-empty { padding:36px 0; color:#687272; line-height:1.6; }
+@media (max-width:560px) { .account-popover { inset-inline:12px; top:62px; width:auto; padding:20px; } .documents-page { padding:28px 0; } .documents-toolbar label:not(.upload-control), .documents-toolbar input:not([type=file]) { width:100%; min-width:0; } .documents-toolbar .upload-control { justify-content:center; width:100%; } }
+[dir="rtl"] .password-field input { padding-left:68px; padding-right:12px; }
