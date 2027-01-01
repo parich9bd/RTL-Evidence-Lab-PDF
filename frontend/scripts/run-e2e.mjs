@@ -3,7 +3,7 @@ import { lstat, mkdir, mkdtemp, realpath, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import net from 'node:net';
+import { e2ePorts, portIsFree } from './e2e-ports.mjs';
 
 // This process owns the directory. A signal or unsuccessful run leaves it intact,
 // since Playwright may not have had an opportunity to stop its detached servers.
@@ -25,24 +25,15 @@ const result = await new Promise((resolve) => {
   child.once('close', (code, signal) => resolve({ code, signal }));
 });
 
-function portIsFree(port) {
-  return new Promise((resolve, reject) => {
-    const server = net.createServer();
-    server.once('error', (error) => {
-      if (error.code === 'EADDRINUSE') resolve(false);
-      else reject(error);
-    });
-    server.listen({ host: '127.0.0.1', port, exclusive: true }, () => server.close((error) => error ? reject(error) : resolve(true)));
-  });
-}
-
 if (result.code === 0 && !result.signal && !result.error) {
   try {
     const current = await lstat(runDir);
     if (!current.isDirectory() || current.isSymbolicLink() || current.dev !== created.dev || current.ino !== created.ino || await realpath(runDir) !== runDir) {
       throw new Error('run directory identity changed');
     }
-    if (!(await portIsFree(13000)) || !(await portIsFree(18000))) throw new Error('a test port is still in use');
+    for (const port of e2ePorts) {
+      if (!(await portIsFree(port))) throw new Error(`test port ${port} is still in use`);
+    }
     await rm(runDir, { recursive: true });
     console.log(`E2E private run directory removed: ${runDir}`);
   } catch (error) {

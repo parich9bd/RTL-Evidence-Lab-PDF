@@ -90,36 +90,8 @@ jobs:
         if: ${{ always() && (steps.e2e.outcome == 'success' || steps.e2e.outcome == 'failure') }}
         timeout-minutes: 2
         run: |
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          import socket
-
-          failed = False
-          remaining = list(Path(os.environ['TMPDIR']).glob('rtl-e2e-*'))
-          print(f'E2E run directories remaining: {len(remaining)}')
-          failed |= bool(remaining)
-          for port in (13000, 18000):
-              with socket.socket() as sock:
-                  try:
-                      sock.bind(('127.0.0.1', port))
-                  except OSError as error:
-                      print(f'Port {port}: unavailable ({error})')
-                      failed = True
-                  else:
-                      print(f'Port {port}: free')
-          processes = []
-          for proc in Path('/proc').iterdir():
-              if not proc.name.isdigit():
-                  continue
-              try:
-                  args = (proc / 'cmdline').read_bytes().split(b'\0')
-              except (OSError, PermissionError):
-                  continue
-              if any(b'uvicorn' in arg and b'api.main:app' in b' '.join(args) for arg in args) or any(b'next-server' in arg for arg in args):
-                  processes.append(proc.name)
-          print(f'Remaining matching server processes: {len(processes)}')
-          failed |= bool(processes)
-          if failed:
-              raise SystemExit(1)
-          PY
+          status=0
+          node --test frontend/scripts/e2e-ports.test.mjs || status=1
+          node frontend/scripts/inspect-e2e-ports.mjs || status=1
+          python scripts/inspect_e2e_cleanup.py || status=1
+          exit "$status"
